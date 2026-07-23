@@ -1,0 +1,121 @@
+id,tahun,bab,topik,jenis_soalan,soalan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,jawapan,penerangan
+1,3,1,Jobs and Occupations,MCQ,Who treats sick people in a hospital?,Doctor,Teacher,Farmer,Chef,Doctor,A doctor treats sick people.
+2,3,1,Jobs and Occupations,MCQ,Who teaches students in school?,Teacher,Doctor,Pilot,Farmer,Teacher,A teacher teaches students.
+3,3,1,Jobs and Occupations,MCQ,Who cooks food in a restaurant?,Chef,Pilot,Nurse,Farmer,Chef,A chef cooks food in a restaurant.
+4,3,1,Jobs and Occupations,MCQ,Who grows crops and rears animals?,Farmer,Pilot,Nurse,Chef,Farmer,A farmer grows crops and rears animals.
+5,3,1,Jobs and Occupations,MCQ,Who puts out fires?,Firefighter,Teacher,Chef,Farmer,Firefighter,A firefighter puts out fires.
+6,3,1,Jobs and Occupations,Fill in the blank,"""My father ___ as an engineer.""",work,works,working,worked,works,'Works' agrees with the singular subject.
+7,3,1,Jobs and Occupations,MCQ,Who catches criminals and keeps order?,Police officer,Farmer,Chef,Nurse,Police officer,A police officer catches criminals and keeps order.
+8,3,1,Jobs and Occupations,MCQ,Who helps the doctor care for patients?,Nurse,Pilot,Farmer,Chef,Nurse,A nurse helps the doctor care for patients.
+9,3,1,Jobs and Occupations,MCQ,Who flies an aeroplane?,Pilot,Chef,Farmer,Nurse,Pilot,A pilot flies an aeroplane.
+10,3,1,Jobs and Occupations,MCQ,Who builds houses and buildings?,Builder,Nurse,Pilot,Teacher,Builder,A builder constructs houses and buildings.
+11,3,1,Jobs and Occupations,Fill in the blank,"""She wants to ___ a doctor when she grows up.""",be,is,am,are,be,'Wants to be' uses the base form 'be'.
+12,3,1,Jobs and Occupations,MCQ,Who delivers letters and parcels?,Postman,Chef,Nurse,Pilot,Postman,A postman delivers letters and parcels.
+13,3,1,Jobs and Occupations,MCQ,Who fixes broken pipes and taps?,Plumber,Pilot,Teacher,Chef,Plumber,A plumber fixes broken pipes and taps.
+14,3,1,Jobs and Occupations,MCQ,Who designs and draws building plans?,Architect,Farmer,Nurse,Postman,Architect,An architect designs and draws building plans.
+15,3,1,Jobs and Occupations,MCQ,Choose the correct sentence.,He works as a mechanic.,He work as a mechanic.,He working as a mechanic.,He worked as a mechanic now.,He works as a mechanic.,'Works' agrees with the singular subject 'he'.
+16,3,1,Jobs and Occupations,MCQ,Who cuts and styles hair?,Hairdresser,Farmer,Pilot,Nurse,Hairdresser,A hairdresser cuts and styles hair.
+17,3,1,Jobs and Occupations,MCQ,Who drives a taxi to take passengers around?,Taxi driver,Chef,Nurse,Architect,Taxi driver,A taxi driver drives passengers around.
+18,3,1,Jobs and Occupations,MCQ,Who takes care of our teeth?,Dentist,Farmer,Pilot,Postman,Dentist,A dentist takes care of our teeth.
+19,3,1,Jobs and Occupations,MCQ,Which job involves selling goods in a shop?,Shopkeeper,Pilot,Nurse,Firefighter,Shopkeeper,A shopkeeper sells goods in a shop.
+20,3,1,Jobs and Occupations,MCQ,"""I want to be a scientist because I like ___ experiments.""",doing,does,did,do,doing,'Like doing' is the correct verb form after 'like'.
+21,3,2,Sports and Games,MCQ,Which sport uses a racket and shuttlecock?,Badminton,Football,Swimming,Running,Badminton,Badminton uses a racket and shuttlecock.
+22,3,2,Sports and Games,MCQ,Which sport is played in a swimming pool?,Swimming,Football,Badminton,Cycling,Swimming,Swimming is played in a swimming pool.
+23,3,2,Sports and Games,MCQ,How many players are there in a football team on the field?,Eleven,Five,Nine,Fifteen,Eleven,A football team has eleven players on the field.
+24,3,2,Sports and Games,MCQ,Which sport uses a bat and ball similar to rounders?,Baseball,Badminton,Swimming,Diving,Baseball,Baseball uses a bat and ball.
+25,3,2,Sports and Games,Fill in the blank,"""They ___ football every Saturday.""",play,plays,playing,played,play,'Play' is used with the plural subject 'they'.
+26,3,2,Sports and Games,MCQ,Which sport is played on a court with a net and hands?,Volleyball,Swimming,Running,Cycling,Volleyball,Volleyball is played on a court with a net.
+27,3,2,Sports and Games,MCQ,What do we wear to protect our head while cycling?,Helmet,Gloves,Goggles,Cap,Helmet,A helmet protects the head while cycling.
+28,3,2,Sports and Games,MCQ,Which sport involves running around a track?,Athletics,Swimming,Chess,Badminton,Athletics,Athletics involves running around a track.
+29,3,2,Sports and Games,MCQ,Choose the correct sentence.,She is playing tennis now.,She playing tennis now.,She is play tennis now.,She play tennis now.,She is playing tennis now.,'Is playing' is the correct present continuous form.
+30,3,2,Sports and Games,MCQ,"Which board game uses kings, queens, and knights?",Chess,Football,Badminton,Swimming,Chess,"Chess uses pieces like kings, queens, and knights."
+31,3,2,Sports and Games,MCQ,What do we call a group of people playing sports together?,Team,Crowd,Family,Class,Team,A group playing sports together is called a team.
+32,3,2,Sports and Games,Fill in the blank,"We ___ basketball at the court yesterday.",play,plays,played,playing,played,"'Played' is the past tense, matching 'yesterday'."
+33,3,2,Sports and Games,MCQ,Which equipment is used in golf?,Golf club,Racket,Bat,Net,Golf club,A golf club is used in golf.
+34,3,2,Sports and Games,MCQ,Which sport is played on ice?,Ice skating,Swimming,Football,Badminton,Ice skating,Ice skating is played on ice.
+35,3,2,Sports and Games,MCQ,What is the place where football matches are played called?,Stadium,Library,Museum,Bank,Stadium,Football matches are played in a stadium.
+36,3,2,Sports and Games,MCQ,Which sport uses a small white ball hit into holes?,Golf,Football,Badminton,Volleyball,Golf,Golf uses a small ball hit into holes.
+37,3,2,Sports and Games,MCQ,Choose the correct sentence.,He won the race yesterday.,He win the race yesterday.,He winning the race yesterday.,He wins the race yesterday now.,He won the race yesterday.,'Won' is the correct past tense of 'win'.
+38,3,2,Sports and Games,MCQ,What do we call the person who leads a sports team?,Captain,Referee,Coach,Fan,Captain,A captain leads a sports team.
+39,3,2,Sports and Games,MCQ,Who controls and judges a football match?,Referee,Captain,Coach,Fan,Referee,A referee controls and judges a match.
+40,3,2,Sports and Games,MCQ,Which sport uses a ball hit over a net with hands?,Volleyball,Golf,Chess,Athletics,Volleyball,Volleyball uses a ball hit over a net with hands.
+41,3,3,Health and Safety,MCQ,What should we do if there is a fire?,Call for help and leave calmly,Hide under the bed,Play as usual,Ignore it,Call for help and leave calmly,We should call for help and leave calmly during a fire.
+42,3,3,Health and Safety,MCQ,What number do we call for emergency help in Malaysia?,999,123,555,000,999,999 is the emergency number in Malaysia.
+43,3,3,Health and Safety,MCQ,What should we do before crossing a busy road?,Look left and right,Run quickly,Close our eyes,Shout loudly,Look left and right,Looking left and right ensures it is safe to cross.
+44,3,3,Health and Safety,MCQ,Which habit helps prevent germs from spreading?,Washing hands,Sharing food carelessly,Not bathing,Touching everything,Washing hands,Washing hands prevents the spread of germs.
+45,3,3,Health and Safety,Fill in the blank,"""We should ___ our hands before meals.""",wash,washes,washing,washed,wash,'Wash' is used after 'should'.
+46,3,3,Health and Safety,MCQ,What should we wear when riding a motorcycle?,Helmet,Sandals,Cap,Gloves only,Helmet,A helmet is required safety gear for riding a motorcycle.
+47,3,3,Health and Safety,MCQ,What should we do if a stranger offers us a ride?,Say no and tell an adult,Go with them,Ignore and walk away silently,Take the ride quietly,Say no and tell an adult,We should refuse and inform a trusted adult about strangers.
+48,3,3,Health and Safety,MCQ,Which food helps keep our body healthy?,Vegetables,Sweets,Fried snacks,Soft drinks,Vegetables,Vegetables are nutritious and help keep our body healthy.
+49,3,3,Health and Safety,MCQ,What should we do with sharp objects like scissors?,Handle them carefully,Throw them around,Play with them,Point them at friends,Handle them carefully,Sharp objects should be handled carefully to avoid injury.
+50,3,3,Health and Safety,MCQ,Choose the correct sentence.,You must wear a seatbelt in a car.,You must wearing a seatbelt in a car.,You must wears a seatbelt in a car.,You must wore a seatbelt in a car.,You must wear a seatbelt in a car.,'Must' is followed by the base verb 'wear'.
+51,3,3,Health and Safety,MCQ,What should we avoid touching in the kitchen without an adult?,Hot stove,Plate,Spoon,Cup,Hot stove,A hot stove can cause burns and should be avoided without adult supervision.
+52,3,3,Health and Safety,MCQ,What should we do if we feel very sick?,Tell an adult and see a doctor,Keep it a secret,Play outside,Ignore it,Tell an adult and see a doctor,We should inform an adult and seek medical help when sick.
+53,3,3,Health and Safety,MCQ,What do we call medicine and chemicals we should not touch alone?,Dangerous substances,Toys,Food,Books,Dangerous substances,Medicine and chemicals can be dangerous substances if misused.
+54,3,3,Health and Safety,Fill in the blank,"""Firefighters ___ us during a fire emergency.""",help,helps,helping,helped,help,'Help' is used with the plural subject 'firefighters'.
+55,3,3,Health and Safety,MCQ,What is the safest place during an earthquake?,Under a sturdy table,Near a window,On the roof,In an elevator,Under a sturdy table,A sturdy table can protect us from falling objects during an earthquake.
+56,3,3,Health and Safety,MCQ,Choose a healthy daily habit.,Sleeping enough hours,Skipping meals often,Eating only sweets,Staying up very late,Sleeping enough hours,Getting enough sleep supports good health.
+57,3,3,Health and Safety,MCQ,What should we do with rubbish?,Throw it in the bin,Throw it on the floor,Burn it anywhere,Leave it outside,Throw it in the bin,Rubbish should be thrown into a bin to keep the area clean.
+58,3,3,Health and Safety,MCQ,Which of these keeps our surroundings clean and healthy?,Recycling,Littering,Wasting water,Polluting rivers,Recycling,Recycling helps keep our surroundings clean and healthy.
+59,3,3,Health and Safety,MCQ,What should we do before taking any medicine?,Ask an adult,Take it alone,Share it with friends,Guess the amount,Ask an adult,Children should always ask an adult before taking medicine.
+60,3,3,Health and Safety,MCQ,Choose the correct sentence.,Wear your seatbelt when you travel.,Wearing your seatbelt when you travel.,Wear your seatbelt travel when you.,Wears your seatbelt when you travel.,Wear your seatbelt when you travel.,This is a correct imperative sentence giving an instruction.
+61,3,4,Environment and Recycling,MCQ,What do we call reusing materials to make new products?,Recycling,Littering,Polluting,Wasting,Recycling,Recycling means reusing materials to make new products.
+62,3,4,Environment and Recycling,MCQ,Which bin colour is often used for paper recycling?,Blue,Red,Black,Pink,Blue,Blue bins are commonly used for paper recycling in Malaysia.
+63,3,4,Environment and Recycling,MCQ,What should we do to save water?,Turn off the tap when not in use,Leave the tap running,Waste water for fun,Ignore leaking pipes,Turn off the tap when not in use,Turning off the tap saves water.
+64,3,4,Environment and Recycling,MCQ,What should we do to save electricity?,Turn off lights when not needed,Leave all lights on always,Use more machines than needed,Waste electricity,Turn off lights when not needed,Turning off unused lights saves electricity.
+65,3,4,Environment and Recycling,Fill in the blank,"""We should ___ trees to protect the environment.""",plant,plants,planting,planted,plant,'Plant' is used after 'should'.
+66,3,4,Environment and Recycling,MCQ,What is the result of cutting down too many trees?,Deforestation,Recycling,Conservation,Farming,Deforestation,Cutting down too many trees causes deforestation.
+67,3,4,Environment and Recycling,MCQ,Which of these pollutes the air?,Smoke from factories,Fresh air,Clean water,Green trees,Smoke from factories,Smoke from factories pollutes the air.
+68,3,4,Environment and Recycling,MCQ,What can we make from old plastic bottles?,New useful items,Nothing at all,Only rubbish,Poisonous gas,New useful items,Old plastic bottles can be recycled into new useful items.
+69,3,4,Environment and Recycling,MCQ,Choose the correct sentence.,"We must reduce, reuse, and recycle.","We must reduces, reuses, and recycles.","We must reducing, reusing, and recycling.","We must reduced, reused, and recycled.","We must reduce, reuse, and recycle.","This is the correct present-tense form after the modal 'must'."
+70,3,4,Environment and Recycling,MCQ,What do plants absorb that helps clean the air?,Carbon dioxide,Oxygen only,Plastic,Smoke,Carbon dioxide,"Plants absorb carbon dioxide, which helps clean the air."
+71,3,4,Environment and Recycling,MCQ,What happens to rivers when rubbish is thrown into them?,They become polluted,They become cleaner,Nothing changes,They become clearer,They become polluted,Throwing rubbish into rivers causes pollution.
+72,3,4,Environment and Recycling,MCQ,Which action helps protect endangered animals?,Conservation,Hunting,Deforestation,Pollution,Conservation,Conservation helps protect endangered animals.
+73,3,4,Environment and Recycling,Fill in the blank,"They ___ the beach to keep it clean last weekend.",clean,cleans,cleaned,cleaning,cleaned,"'Cleaned' is the correct past tense, matching 'last weekend'."
+74,3,4,Environment and Recycling,MCQ,What is a simple way to reduce plastic waste?,Use reusable bags,Use more plastic bags,Burn plastic everywhere,Throw plastic into rivers,Use reusable bags,Using reusable bags helps reduce plastic waste.
+75,3,4,Environment and Recycling,MCQ,Which of these is a renewable energy source?,Solar energy,Coal,Petrol,Diesel,Solar energy,Solar energy is a renewable energy source from the sun.
+76,3,4,Environment and Recycling,MCQ,What do we call throwing rubbish carelessly in public places?,Littering,Recycling,Composting,Conserving,Littering,Throwing rubbish carelessly in public is called littering.
+77,3,4,Environment and Recycling,MCQ,Choose the correct sentence.,She recycles paper every week.,She recycle paper every week.,She recycling paper every week.,She recycled paper every week now.,She recycles paper every week.,'Recycles' agrees with the singular subject 'she'.
+78,3,4,Environment and Recycling,MCQ,What can we do with leftover food scraps at home?,Make compost,Throw into rivers,Burn indoors,Leave them outside,Make compost,Food scraps can be turned into compost for plants.
+79,3,4,Environment and Recycling,MCQ,Which of these harms sea animals the most?,Plastic waste,Clean water,Sand,Coral reefs,Plastic waste,Plastic waste harms sea animals when they mistake it for food.
+80,3,4,Environment and Recycling,MCQ,What is the main reason to protect forests?,To keep the environment healthy,To build more roads,To sell wood quickly,To reduce animal homes,To keep the environment healthy,Protecting forests keeps the environment healthy for all living things.
+81,3,5,Festivals and Celebrations,MCQ,Which festival celebrates the end of Ramadan for Muslims?,Hari Raya Aidilfitri,Chinese New Year,Deepavali,Christmas,Hari Raya Aidilfitri,Hari Raya Aidilfitri marks the end of Ramadan.
+82,3,5,Festivals and Celebrations,MCQ,Which festival is known as the Festival of Lights for Hindus?,Deepavali,Hari Raya,Christmas,Wesak Day,Deepavali,Deepavali is known as the Festival of Lights.
+83,3,5,Festivals and Celebrations,MCQ,Which festival celebrates the Chinese lunar new year?,Chinese New Year,Hari Raya,Deepavali,Christmas,Chinese New Year,Chinese New Year celebrates the start of the lunar new year.
+84,3,5,Festivals and Celebrations,MCQ,Which festival celebrates the birth of Jesus Christ?,Christmas,Deepavali,Hari Raya,Wesak Day,Christmas,Christmas celebrates the birth of Jesus Christ.
+85,3,5,Festivals and Celebrations,MCQ,Which festival celebrates the birth of Buddha?,Wesak Day,Christmas,Hari Raya,Deepavali,Wesak Day,Wesak Day celebrates the birth of Buddha.
+86,3,5,Festivals and Celebrations,Fill in the blank,"""We ___ new clothes during Hari Raya.""",wear,wears,wearing,wore,wear,'Wear' is used with the plural subject 'we'.
+87,3,5,Festivals and Celebrations,MCQ,What do people give to children during Chinese New Year?,Red packets,Candles,Lanterns,Fireworks only,Red packets,Red packets are given to children during Chinese New Year.
+88,3,5,Festivals and Celebrations,MCQ,What do people light during Deepavali?,Oil lamps,Firecrackers only,Candles for Christmas,Lanterns for Wesak,Oil lamps,Oil lamps are lit during Deepavali celebrations.
+89,3,5,Festivals and Celebrations,MCQ,What do families do together during festivals?,Visit relatives,Stay away from everyone,Avoid celebrations,Work as usual,Visit relatives,Families often visit relatives during festivals.
+90,3,5,Festivals and Celebrations,MCQ,Choose the correct sentence.,We celebrated Hari Raya last month.,We celebrate Hari Raya last month.,We celebrating Hari Raya last month.,We celebrates Hari Raya last month.,We celebrated Hari Raya last month.,'Celebrated' is the correct past tense.
+91,3,5,Festivals and Celebrations,MCQ,What is a common food served during Chinese New Year?,Mandarin oranges,Ketupat,Cookies for Christmas,Rendang only,Mandarin oranges,Mandarin oranges are commonly given during Chinese New Year.
+92,3,5,Festivals and Celebrations,MCQ,What is a traditional food eaten during Hari Raya?,Ketupat,Mandarin oranges,Christmas cake,Moon cake,Ketupat,Ketupat is a traditional food eaten during Hari Raya.
+93,3,5,Festivals and Celebrations,MCQ,What decoration is commonly used during Christmas?,Christmas tree,Lanterns,Oil lamps,Red packets,Christmas tree,A Christmas tree is a common decoration during Christmas.
+94,3,5,Festivals and Celebrations,MCQ,What do we say to greet someone during Hari Raya?,Selamat Hari Raya,Merry Christmas,Happy Deepavali,Gong Xi Fa Cai,Selamat Hari Raya,'Selamat Hari Raya' is the greeting for Hari Raya.
+95,3,5,Festivals and Celebrations,Fill in the blank,"""They ___ fireworks during the festival.""",watch,watches,watching,watched,watch,'Watch' is used with the plural subject 'they'.
+96,3,5,Festivals and Celebrations,MCQ,What is a Malaysian public holiday celebrated by all races together?,Merdeka Day,Only Hari Raya,Only Deepavali,Only Christmas,Merdeka Day,Merdeka Day is celebrated by all Malaysians together.
+97,3,5,Festivals and Celebrations,MCQ,Which colour is often linked with Chinese New Year decorations?,Red,Blue,Black,Grey,Red,Red is a common colour in Chinese New Year decorations.
+98,3,5,Festivals and Celebrations,MCQ,What do people do to welcome guests during open house?,Serve food and drinks,Ignore them,Close the door,Send them away,Serve food and drinks,Serving food and drinks is a way to welcome guests during open house.
+99,3,5,Festivals and Celebrations,MCQ,Choose the correct sentence.,Malaysia has many festivals.,Malaysia have many festivals.,Malaysia having many festivals.,Malaysia had many festivals now.,Malaysia has many festivals.,'Has' agrees with the singular subject 'Malaysia'.
+100,3,5,Festivals and Celebrations,MCQ,What is the purpose of celebrating festivals together?,To strengthen unity and friendship,To compete with others,To stay indoors alone,To avoid other races,To strengthen unity and friendship,Celebrating festivals together strengthens unity and friendship among Malaysians.
+101,3,6,Adventures and Storytelling,MCQ,"""Once upon a ___, there lived a princess.""",time,place,day,story,time,'Once upon a time' is a common story opening.
+102,3,6,Adventures and Storytelling,MCQ,What do we call the main character in a story?,Protagonist,Setting,Plot,Title,Protagonist,The main character in a story is called the protagonist.
+103,3,6,Adventures and Storytelling,MCQ,What do we call where and when a story happens?,Setting,Plot,Character,Ending,Setting,The setting is where and when a story happens.
+104,3,6,Adventures and Storytelling,MCQ,Choose the correct sentence in past tense.,She walked into the forest.,She walk into the forest.,She walking into the forest.,She walks into the forest yesterday.,She walked into the forest.,'Walked' is the correct simple past tense.
+105,3,6,Adventures and Storytelling,Fill in the blank,"""Yesterday, the boy ___ a magic key in the garden.""",find,finds,found,finding,found,'Found' is the correct past tense of 'find'.
+106,3,6,Adventures and Storytelling,MCQ,What do we call the problem in a story that the character must solve?,Conflict,Setting,Title,Author,Conflict,The conflict is the main problem in a story.
+107,3,6,Adventures and Storytelling,MCQ,What is the last part of a story called?,Ending,Beginning,Setting,Title,Ending,The ending is the last part of a story.
+108,3,6,Adventures and Storytelling,MCQ,Choose the correct sentence.,They found a treasure map yesterday.,They find a treasure map yesterday.,They finding a treasure map yesterday.,They founds a treasure map yesterday.,They found a treasure map yesterday.,'Found' is the correct past tense of 'find'.
+109,3,6,Adventures and Storytelling,MCQ,Who writes a story or book?,Author,Reader,Character,Illustrator,Author,An author writes a story or book.
+110,3,6,Adventures and Storytelling,MCQ,What do we call a person who draws pictures for a story book?,Illustrator,Author,Publisher,Editor,Illustrator,An illustrator draws pictures for a story book.
+111,3,6,Adventures and Storytelling,Fill in the blank,"""The explorers ___ through the thick jungle.""",travel,travels,travelled,travelling,travelled,'Travelled' is the correct simple past tense.
+112,3,6,Adventures and Storytelling,MCQ,What is a story with animals that talk and teach a lesson called?,Fable,Biography,News report,Diary,Fable,A fable is a story with talking animals that teaches a lesson.
+113,3,6,Adventures and Storytelling,MCQ,Choose the correct sentence about an adventure.,He climbed the tall mountain.,He climb the tall mountain.,He climbing the tall mountain.,He climbs the tall mountain yesterday.,He climbed the tall mountain.,'Climbed' is the correct simple past tense.
+114,3,6,Adventures and Storytelling,MCQ,What do we call the series of events in a story?,Plot,Setting,Character,Moral,Plot,The plot is the series of events in a story.
+115,3,6,Adventures and Storytelling,MCQ,What is the lesson learned at the end of a story often called?,Moral,Setting,Plot,Title,Moral,The moral is the lesson learned at the end of a story.
+116,3,6,Adventures and Storytelling,Fill in the blank,"""The pirates ___ a hidden treasure on the island.""",discover,discovers,discovered,discovering,discovered,'Discovered' is the correct simple past tense.
+117,3,6,Adventures and Storytelling,MCQ,Choose the correct sentence.,We sailed across the ocean.,We sail across the ocean yesterday.,We sailing across the ocean.,We sails across the ocean yesterday.,We sailed across the ocean.,'Sailed' is the correct simple past tense.
+118,3,6,Adventures and Storytelling,MCQ,What do we call a made-up story that is not true?,Fiction,Biography,News,Diary,Fiction,Fiction refers to made-up stories that are not true.
+119,3,6,Adventures and Storytelling,MCQ,What phrase often ends a traditional fairy tale?,They lived happily ever after,The end is near,Once upon a time,To be continued,They lived happily ever after,This is a common ending phrase for fairy tales.
+120,3,6,Adventures and Storytelling,MCQ,Choose the correct sentence about a brave character.,The knight saved the village.,The knight save the village.,The knight saving the village.,The knight saves the village yesterday.,The knight saved the village.,'Saved' is the correct simple past tense.
