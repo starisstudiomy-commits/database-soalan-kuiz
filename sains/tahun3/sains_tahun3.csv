@@ -1,0 +1,201 @@
+id,tahun,bab,topik,jenis_soalan,soalan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,jawapan,penerangan
+1,3,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah kemahiran proses sains?,Bermain,Membuat hipotesis,Menyanyi,Melukis,Membuat hipotesis,Membuat hipotesis ialah kemahiran proses sains iaitu membuat andaian awal sebelum eksperimen.
+2,3,1,Kemahiran Saintifik,MCQ,Aktiviti mengumpul maklumat melalui deria dipanggil...,Mengelas,Memerhati,Mengukur,Membuat hipotesis,Memerhati,Memerhati ialah mengumpul maklumat menggunakan deria yang sesuai.
+3,3,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah alat untuk mengukur isi padu cecair?,Neraca,Silinder penyukat,Termometer,Pembaris,Silinder penyukat,Silinder penyukat digunakan untuk mengukur isi padu cecair.
+4,3,1,Kemahiran Saintifik,MCQ,Membuat andaian awal yang perlu diuji melalui eksperimen dipanggil...,Memerhati,Membuat inferens,Membuat hipotesis,Mengukur,Membuat hipotesis,Hipotesis ialah andaian awal yang perlu diuji melalui eksperimen.
+5,3,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah pemboleh ubah dalam eksperimen?,Pemboleh ubah dimanipulasi,Pemboleh ubah bergerak balas,Pemboleh ubah dimalarkan,Semua di atas,Semua di atas,Dalam eksperimen terdapat tiga jenis pemboleh ubah iaitu dimanipulasi bergerak balas dan dimalarkan.
+6,3,1,Kemahiran Saintifik,MCQ,Pemboleh ubah yang diubah dalam eksperimen dipanggil...,Pemboleh ubah dimalarkan,Pemboleh ubah dimanipulasi,Pemboleh ubah bergerak balas,Pemboleh ubah tetap,Pemboleh ubah dimanipulasi,Pemboleh ubah dimanipulasi ialah pemboleh ubah yang diubah oleh kita dalam eksperimen.
+7,3,1,Kemahiran Saintifik,MCQ,Pemboleh ubah yang diperhatikan dan diukur dalam eksperimen dipanggil...,Pemboleh ubah dimalarkan,Pemboleh ubah dimanipulasi,Pemboleh ubah bergerak balas,Pemboleh ubah tetap,Pemboleh ubah bergerak balas,Pemboleh ubah bergerak balas ialah pemboleh ubah yang diperhatikan dan diukur sebagai hasil eksperimen.
+8,3,1,Kemahiran Saintifik,MCQ,Pemboleh ubah yang dimalarkan bermaksud...,Pemboleh ubah yang diubah,Pemboleh ubah yang diukur,Pemboleh ubah yang ditetapkan sama,Pemboleh ubah yang diperhatikan,Pemboleh ubah yang ditetapkan sama,Pemboleh ubah dimalarkan ialah pemboleh ubah yang ditetapkan sama sepanjang eksperimen.
+9,3,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah cara untuk membentangkan data?,Jadual,Graf,Gambar rajah,Semua di atas,Semua di atas,Data boleh dibentangkan dalam bentuk jadual graf atau gambar rajah.
+10,3,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah BUKAN kemahiran proses sains?,Memerhati,Membuat inferens,Bermain,Mengukur,Bermain,Bermain bukan kemahiran proses sains.
+11,3,1,Kemahiran Saintifik,BP,Membuat hipotesis ialah membuat andaian awal yang perlu diuji.,Benar,Palsu,,,Benar,Hipotesis ialah andaian awal yang perlu diuji melalui eksperimen.
+12,3,1,Kemahiran Saintifik,BP,Silinder penyukat digunakan untuk mengukur jisim.,Benar,Palsu,,,Palsu,Silinder penyukat digunakan untuk mengukur isi padu cecair. Neraca digunakan untuk mengukur jisim.
+13,3,1,Kemahiran Saintifik,BP,Pemboleh ubah dimanipulasi ialah pemboleh ubah yang diubah dalam eksperimen.,Benar,Palsu,,,Benar,Pemboleh ubah dimanipulasi diubah oleh kita untuk melihat kesannya.
+14,3,1,Kemahiran Saintifik,BP,Pemboleh ubah bergerak balas ialah pemboleh ubah yang diukur.,Benar,Palsu,,,Benar,Pemboleh ubah bergerak balas diperhatikan dan diukur sebagai hasil eksperimen.
+15,3,1,Kemahiran Saintifik,BP,Pemboleh ubah dimalarkan ditetapkan sama sepanjang eksperimen.,Benar,Palsu,,,Benar,Pemboleh ubah dimalarkan ditetapkan sama untuk memastikan eksperimen adil.
+16,3,1,Kemahiran Saintifik,BP,Data boleh dibentangkan dalam bentuk jadual dan graf.,Benar,Palsu,,,Benar,Data boleh dibentangkan dalam pelbagai bentuk termasuk jadual graf dan gambar rajah.
+17,3,1,Kemahiran Saintifik,ITK,Andaian awal yang perlu diuji melalui eksperimen dipanggil ______.,hipotesis,,,,hipotesis,Hipotesis ialah andaian awal yang perlu diuji melalui eksperimen.
+18,3,1,Kemahiran Saintifik,ITK,Alat untuk mengukur isi padu cecair ialah ______ penyukat.,silinder,,,,silinder,Silinder penyukat digunakan untuk mengukur isi padu cecair.
+19,3,1,Kemahiran Saintifik,ITK,Pemboleh ubah yang diubah dalam eksperimen dipanggil pemboleh ubah ______.,dimanipulasi,,,,dimanipulasi,Pemboleh ubah dimanipulasi diubah oleh kita untuk melihat kesannya.
+20,3,1,Kemahiran Saintifik,ITK,Pemboleh ubah yang diukur sebagai hasil eksperimen dipanggil pemboleh ubah ______.,bergerak balas,,,,bergerak balas,Pemboleh ubah bergerak balas diperhatikan dan diukur sebagai hasil eksperimen.
+21,3,2,Manusia (Sistem Pencernaan),MCQ,Proses pencernaan bermula di...,Perut,Mulut,Usus kecil,Usus besar,Mulut,Pencernaan bermula di mulut di mana makanan dikunyah dan dicampur dengan air liur.
+22,3,2,Manusia (Sistem Pencernaan),MCQ,Antara berikut yang manakah urutan sistem pencernaan yang betul?,Mulut-Esofagus-Perut-Usus kecil-Usus besar,Mulut-Perut-Esofagus-Usus kecil-Usus besar,Mulut-Usus kecil-Perut-Esofagus-Usus besar,Mulut-Esofagus-Usus kecil-Perut-Usus besar,Mulut-Esofagus-Perut-Usus kecil-Usus besar,Urutan yang betul ialah mulut esofagus perut usus kecil dan usus besar.
+23,3,2,Manusia (Sistem Pencernaan),MCQ,Air liur mengandungi ______ yang membantu mencerna makanan.,asid,enzim,hempedu,air,enzim,Air liur mengandungi enzim amilase yang membantu mencerna kanji.
+24,3,2,Manusia (Sistem Pencernaan),MCQ,Di perut makanan dicerna dengan bantuan...,Enzim air liur,Asid dan enzim perut,Hempedu,Air,Asid dan enzim perut,Asid dan enzim perut membantu mencerna makanan menjadi lebih kecil.
+25,3,2,Manusia (Sistem Pencernaan),MCQ,Proses penyerapan nutrien berlaku di...,Mulut,Perut,Usus kecil,Usus besar,Usus kecil,Usus kecil menyerap nutrien dari makanan ke dalam darah.
+26,3,2,Manusia (Sistem Pencernaan),MCQ,Usus besar berfungsi untuk...,Mencerna makanan,Menyerap nutrien,Menyerap air dari sisa,Menghasilkan enzim,Menyerap air dari sisa,Usus besar menyerap air dari sisa makanan sebelum dikeluarkan.
+27,3,2,Manusia (Sistem Pencernaan),MCQ,Sisa makanan yang tidak dicerna akan dikeluarkan melalui...,Mulut,Perut,Usus kecil,Dubur,Dubur,Sisa makanan yang tidak dicerna dikeluarkan dari badan melalui dubur.
+28,3,2,Manusia (Sistem Pencernaan),MCQ,Hati menghasilkan ______ untuk membantu pencernaan lemak.,air liur,asid perut,hempedu,enzim,hempedu,Hati menghasilkan hempedu yang disimpan di pundi hempedu dan membantu mencerna lemak.
+29,3,2,Manusia (Sistem Pencernaan),MCQ,Pankreas menghasilkan ______ untuk membantu pencernaan.,air liur,asid perut,enzim pencernaan,hempedu,enzim pencernaan,Pankreas menghasilkan enzim pencernaan yang membantu mencerna makanan di usus kecil.
+30,3,2,Manusia (Sistem Pencernaan),MCQ,Antara berikut yang manakah BUKAN bahagian sistem pencernaan?,Mulut,Perut,Jantung,Usus kecil,Jantung,Jantung bukan bahagian sistem pencernaan. Ia bahagian sistem peredaran darah.
+31,3,2,Manusia (Sistem Pencernaan),MCQ,Kita perlu mengunyah makanan dengan halus kerana...,Untuk menjimatkan masa,Untuk memudahkan pencernaan,Untuk rasa lebih enak,Untuk kenyang lebih lama,Untuk memudahkan pencernaan,Mengunyah makanan dengan halus membantu memudahkan proses pencernaan.
+32,3,2,Manusia (Sistem Pencernaan),MCQ,Esofagus ialah...,Bahagian mulut,Bahagian perut,Tiub yang menghubungkan mulut ke perut,Bahagian usus,Tiub yang menghubungkan mulut ke perut,Esofagus ialah tiub yang menghubungkan mulut ke perut.
+33,3,2,Manusia (Sistem Pencernaan),BP,Proses pencernaan bermula di mulut.,Benar,Palsu,,,Benar,Pencernaan bermula di mulut di mana makanan dikunyah dan dicampur dengan air liur.
+34,3,2,Manusia (Sistem Pencernaan),BP,Air liur mengandungi enzim yang membantu mencerna kanji.,Benar,Palsu,,,Benar,Air liur mengandungi enzim amilase yang membantu mencerna kanji.
+35,3,2,Manusia (Sistem Pencernaan),BP,Usus besar menyerap nutrien dari makanan.,Benar,Palsu,,,Palsu,Usus kecil yang menyerap nutrien. Usus besar menyerap air dari sisa makanan.
+36,3,2,Manusia (Sistem Pencernaan),BP,Hati menghasilkan hempedu untuk pencernaan lemak.,Benar,Palsu,,,Benar,Hati menghasilkan hempedu yang membantu mencerna lemak.
+37,3,2,Manusia (Sistem Pencernaan),BP,Pankreas menghasilkan enzim pencernaan.,Benar,Palsu,,,Benar,Pankreas menghasilkan enzim pencernaan yang membantu mencerna makanan.
+38,3,2,Manusia (Sistem Pencernaan),BP,Esofagus menghubungkan mulut ke perut.,Benar,Palsu,,,Benar,Esofagus ialah tiub yang menghubungkan mulut ke perut.
+39,3,2,Manusia (Sistem Pencernaan),ITK,Air liur mengandungi ______ yang membantu mencerna kanji.,enzim,,,,enzim,Air liur mengandungi enzim amilase yang membantu mencerna kanji.
+40,3,2,Manusia (Sistem Pencernaan),ITK,Di perut makanan dicerna dengan bantuan asid dan ______ perut.,enzim,,,,enzim,Asid dan enzim perut membantu mencerna makanan menjadi lebih kecil.
+41,3,2,Manusia (Sistem Pencernaan),ITK,Usus kecil menyerap ______ dari makanan ke dalam darah.,nutrien,,,,nutrien,Usus kecil menyerap nutrien dari makanan ke dalam darah.
+42,3,2,Manusia (Sistem Pencernaan),ITK,Usus besar menyerap ______ dari sisa makanan.,air,,,,air,Usus besar menyerap air dari sisa makanan sebelum dikeluarkan.
+43,3,2,Manusia (Sistem Pencernaan),ITK,Hati menghasilkan ______ untuk membantu pencernaan lemak.,hempedu,,,,hempedu,Hati menghasilkan hempedu yang membantu mencerna lemak.
+44,3,2,Manusia (Sistem Pencernaan),ITK,Pankreas menghasilkan ______ pencernaan.,enzim,,,,enzim,Pankreas menghasilkan enzim pencernaan yang membantu mencerna makanan.
+45,3,3,Haiwan (Pemakanan),MCQ,Haiwan yang makan tumbuhan sahaja dipanggil...,Karnivor,Herbivor,Omnivor,Dekomposer,Herbivor,Herbivor ialah haiwan yang makan tumbuhan sahaja.
+46,3,3,Haiwan (Pemakanan),MCQ,Haiwan yang makan daging sahaja dipanggil...,Herbivor,Karnivor,Omnivor,Produser,Karnivor,Karnivor ialah haiwan yang makan daging sahaja.
+47,3,3,Haiwan (Pemakanan),MCQ,Haiwan yang makan tumbuhan dan daging dipanggil...,Herbivor,Karnivor,Omnivor,Produser,Omnivor,Omnivor ialah haiwan yang makan kedua-dua tumbuhan dan daging.
+48,3,3,Haiwan (Pemakanan),MCQ,Antara berikut yang manakah herbivor?,Harimau,Arnab,Helang,Kucing,Arnab,Arnab ialah herbivor yang makan tumbuhan sahaja.
+49,3,3,Haiwan (Pemakanan),MCQ,Antara berikut yang manakah karnivor?,Lembu,Harimau,Kambing,Arnab,Harimau,Harimau ialah karnivor yang makan daging sahaja.
+50,3,3,Haiwan (Pemakanan),MCQ,Antara berikut yang manakah omnivor?,Harimau,Ayam,Kucing,Arnab,Ayam,Ayam ialah omnivor yang makan tumbuhan dan haiwan kecil.
+51,3,3,Haiwan (Pemakanan),MCQ,Rantai makanan bermula dengan...,Haiwan,Tumbuhan,Matahari,Tanah,Tumbuhan,Rantai makanan bermula dengan tumbuhan yang menghasilkan makanan melalui fotosintesis.
+52,3,3,Haiwan (Pemakanan),MCQ,Antara berikut yang manakah dekomposer?,Arnab,Harimau,Kulat,Helang,Kulat,Kulat ialah dekomposer yang menguraikan organisma mati.
+53,3,3,Haiwan (Pemakanan),MCQ,Tumbuhan dalam rantai makanan dipanggil...,Pengguna,Produser,Dekomposer,Pemangsa,Produser,Tumbuhan dipanggil produser kerana menghasilkan makanan sendiri.
+54,3,3,Haiwan (Pemakanan),MCQ,Antara berikut yang manakah rantai makanan yang betul?,Tumbuhan-Arnab-Helang,Tumbuhan-Helang-Arnab,Helang-Tumbuhan-Arnab,Arnab-Tumbuhan-Helang,Tumbuhan-Arnab-Helang,Rantai makanan yang betul bermula dari tumbuhan dimakan oleh arnab dan arnab dimakan oleh helang.
+55,3,3,Haiwan (Pemakanan),MCQ,Jika semua tumbuhan mati apa yang akan berlaku?,Haiwan akan bertambah,Haiwan akan mati,Haiwan akan berpindah,Tiada perubahan,Haiwan akan mati,Tumbuhan ialah produser. Jika semua tumbuhan mati haiwan akan kekurangan makanan.
+56,3,3,Haiwan (Pemakanan),MCQ,Antara berikut yang manakah pemangsa?,Arnab,Harimau,Rumput,Padi,Harimau,Harimau ialah pemangsa yang memburu haiwan lain untuk makanan.
+57,3,3,Haiwan (Pemakanan),BP,Arnab ialah herbivor.,Benar,Palsu,,,Benar,Arnab makan tumbuhan sahaja dan merupakan herbivor.
+58,3,3,Haiwan (Pemakanan),BP,Harimau ialah omnivor.,Benar,Palsu,,,Palsu,Harimau ialah karnivor yang makan daging sahaja.
+59,3,3,Haiwan (Pemakanan),BP,Kulat ialah dekomposer.,Benar,Palsu,,,Benar,Kulat menguraikan organisma mati dan merupakan dekomposer.
+60,3,3,Haiwan (Pemakanan),BP,Tumbuhan dipanggil produser dalam rantai makanan.,Benar,Palsu,,,Benar,Tumbuhan menghasilkan makanan sendiri melalui fotosintesis.
+61,3,3,Haiwan (Pemakanan),BP,Rantai makanan bermula dengan haiwan.,Benar,Palsu,,,Palsu,Rantai makanan bermula dengan tumbuhan yang merupakan produser.
+62,3,3,Haiwan (Pemakanan),BP,Ayam ialah omnivor.,Benar,Palsu,,,Benar,Ayam makan tumbuhan dan haiwan kecil jadi ia omnivor.
+63,3,3,Haiwan (Pemakanan),ITK,Haiwan yang makan tumbuhan sahaja dipanggil ______.,herbivor,,,,herbivor,Herbivor ialah haiwan yang makan tumbuhan sahaja.
+64,3,3,Haiwan (Pemakanan),ITK,Haiwan yang makan daging sahaja dipanggil ______.,karnivor,,,,karnivor,Karnivor ialah haiwan yang makan daging sahaja.
+65,3,3,Haiwan (Pemakanan),ITK,Haiwan yang makan tumbuhan dan daging dipanggil ______.,omnivor,,,,omnivor,Omnivor makan kedua-dua tumbuhan dan daging.
+66,3,3,Haiwan (Pemakanan),ITK,Tumbuhan dalam rantai makanan dipanggil ______.,produser,,,,produser,Tumbuhan menghasilkan makanan sendiri melalui fotosintesis.
+67,3,3,Haiwan (Pemakanan),ITK,Kulat dan bakteria ialah contoh ______.,dekomposer,,,,dekomposer,Dekomposer menguraikan organisma mati.
+68,3,3,Haiwan (Pemakanan),ITK,Harimau ialah ______ yang memburu haiwan lain.,pemangsa,,,,pemangsa,Pemangsa ialah haiwan yang memburu haiwan lain untuk makanan.
+69,3,4,Tumbuhan (Pembiakan),MCQ,Tumbuhan membiak melalui...,Biji benih,Ranub,Batang,Daun,Biji benih,Kebanyakan tumbuhan membiak melalui biji benih.
+70,3,4,Tumbuhan (Pembiakan),MCQ,Biji benih terdapat di dalam...,Akar,Batang,Daun,Buah,Buah,Buah mengandungi biji benih yang boleh ditanam.
+71,3,4,Tumbuhan (Pembiakan),MCQ,Proses pemindahan debunga dari anter ke stigma dipanggil...,Fotosintesis,Pendebungaan,Pencernaan,Pernafasan,Pendebungaan,Pendebungaan ialah proses pemindahan debunga dari anter ke stigma.
+72,3,4,Tumbuhan (Pembiakan),MCQ,Antara berikut yang manakah agen pendebungaan?,Serangga,Angin,Air,Semua di atas,Semua di atas,Agen pendebungaan termasuk serangga angin air dan haiwan.
+73,3,4,Tumbuhan (Pembiakan),MCQ,Bunga yang menarik serangga biasanya...,Berwarna cerah dan berbau harum,Berwarna gelap dan tidak berbau,Kecil dan tidak menarik,Besar dan tidak berbau,Berwarna cerah dan berbau harum,Bunga yang menarik serangga biasanya berwarna cerah dan berbau harum.
+74,3,4,Tumbuhan (Pembiakan),MCQ,Bunga yang didebungakan oleh angin biasanya...,Berwarna cerah dan berbau harum,Kecil tidak berwarna dan tidak berbau,Besar dan berwarna merah,Besar dan berbau harum,Kecil tidak berwarna dan tidak berbau,Bunga yang didebungakan oleh angin biasanya kecil tidak berwarna dan tidak berbau.
+75,3,4,Tumbuhan (Pembiakan),MCQ,Antara berikut yang manakah BUKAN agen pendebungaan?,Serangga,Angin,Matahari,Air,Matahari,Matahari bukan agen pendebungaan. Agen pendebungaan termasuk serangga angin air dan haiwan.
+76,3,4,Tumbuhan (Pembiakan),MCQ,Selepas pendebungaan bunga akan menghasilkan...,Daun,Akar,Buah dan biji benih,Batang,Buah dan biji benih,Selepas pendebungaan bunga akan menghasilkan buah dan biji benih.
+77,3,4,Tumbuhan (Pembiakan),MCQ,Antara berikut yang manakah tumbuhan yang membiak melalui ranub?,Padi,Pisang,Tebu,Kedua-dua pisang dan tebu,Kedua-dua pisang dan tebu,Pisang dan tebu membiak melalui ranub.
+78,3,4,Tumbuhan (Pembiakan),MCQ,Antara berikut yang manakah tumbuhan yang membiak melalui batang keratan?,Tebu,Padi,Kacang,Bunga ros,Bunga ros,Bunga ros boleh membiak melalui batang keratan.
+79,3,4,Tumbuhan (Pembiakan),MCQ,Antara berikut yang manakah BUKAN kaedah pembiakan tumbuhan?,Biji benih,Ranub,Batang keratan,Menyanyi,Menyanyi,Menyanyi bukan kaedah pembiakan tumbuhan.
+80,3,4,Tumbuhan (Pembiakan),BP,Kebanyakan tumbuhan membiak melalui biji benih.,Benar,Palsu,,,Benar,Kebanyakan tumbuhan membiak melalui biji benih yang terdapat di dalam buah.
+81,3,4,Tumbuhan (Pembiakan),BP,Pendebungaan ialah proses pemindahan debunga dari anter ke stigma.,Benar,Palsu,,,Benar,Pendebungaan ialah proses pemindahan debunga dari anter (bahagian jantan) ke stigma (bahagian betina).
+82,3,4,Tumbuhan (Pembiakan),BP,Serangga ialah agen pendebungaan.,Benar,Palsu,,,Benar,Serangga seperti lebah dan rama-rama membantu proses pendebungaan.
+83,3,4,Tumbuhan (Pembiakan),BP,Bunga yang didebungakan oleh angin biasanya berwarna cerah.,Benar,Palsu,,,Palsu,Bunga yang didebungakan oleh angin biasanya kecil tidak berwarna dan tidak berbau.
+84,3,4,Tumbuhan (Pembiakan),BP,Pisang membiak melalui ranub.,Benar,Palsu,,,Benar,Pisang membiak melalui ranub yang tumbuh dari pangkal pokok.
+85,3,4,Tumbuhan (Pembiakan),BP,Bunga ros boleh membiak melalui batang keratan.,Benar,Palsu,,,Benar,Bunga ros boleh membiak melalui batang keratan yang ditanam di tanah.
+86,3,4,Tumbuhan (Pembiakan),ITK,Tumbuhan membiak melalui ______ yang terdapat di dalam buah.,biji benih,,,,biji benih,Kebanyakan tumbuhan membiak melalui biji benih.
+87,3,4,Tumbuhan (Pembiakan),ITK,Proses pemindahan debunga dari anter ke stigma dipanggil ______.,pendebungaan,,,,pendebungaan,Pendebungaan ialah proses pemindahan debunga dari anter ke stigma.
+88,3,4,Tumbuhan (Pembiakan),ITK,Serangga seperti lebah dan ______ membantu pendebungaan.,rama-rama,,,,rama-rama,Rama-rama dan lebah membantu pendebungaan dengan membawa debunga dari satu bunga ke bunga lain.
+89,3,4,Tumbuhan (Pembiakan),ITK,Bunga yang didebungakan oleh angin biasanya kecil tidak berwarna dan tidak ______.,berbau,,,,berbau,Bunga yang didebungakan oleh angin tidak perlu menarik serangga jadi tidak berwarna dan tidak berbau.
+90,3,4,Tumbuhan (Pembiakan),ITK,Pisang membiak melalui ______.,ranub,,,,ranub,Pisang membiak melalui ranub yang tumbuh dari pangkal pokok.
+91,3,4,Tumbuhan (Pembiakan),ITK,Bunga ros boleh membiak melalui batang ______.,keratan,,,,keratan,Batang keratan ialah kaedah pembiakan tumbuhan dengan menanam batang yang dipotong.
+92,3,5,Suhu dan Perubahan Bahan,MCQ,Suhu diukur menggunakan...,Neraca,Pembaris,Termometer,Jam randik,Termometer,Termometer digunakan untuk mengukur suhu.
+93,3,5,Suhu dan Perubahan Bahan,MCQ,Unit untuk mengukur suhu ialah...,Kilogram,Meter,Darjah Celsius,Liter,Darjah Celsius,Suhu diukur dalam darjah Celsius (°C).
+94,3,5,Suhu dan Perubahan Bahan,MCQ,Air membeku pada suhu...,0°C,50°C,100°C,200°C,0°C,Air membeku pada suhu 0°C dan menjadi ais.
+95,3,5,Suhu dan Perubahan Bahan,MCQ,Air mendidih pada suhu...,0°C,50°C,100°C,200°C,100°C,Air mendidih pada suhu 100°C dan menjadi wap air.
+96,3,5,Suhu dan Perubahan Bahan,MCQ,Apabila bahan dipanaskan ia akan...,Mengecut,Mengembang,Tiada perubahan,Menjadi sejuk,Mengembang,Apabila bahan dipanaskan ia akan mengembang kerana zarah-zarah bergerak lebih cepat.
+97,3,5,Suhu dan Perubahan Bahan,MCQ,Apabila bahan disejukkan ia akan...,Mengembang,Mengecut,Tiada perubahan,Menjadi panas,Mengecut,Apabila bahan disejukkan ia akan mengecut kerana zarah-zarah bergerak lebih perlahan.
+98,3,5,Suhu dan Perubahan Bahan,MCQ,Proses perubahan dari pepejal ke cecair dipanggil...,Pembekuan,Peleburan,Pengewapan,Kondensasi,Peleburan,Peleburan ialah proses perubahan dari pepejal ke cecair apabila dipanaskan.
+99,3,5,Suhu dan Perubahan Bahan,MCQ,Proses perubahan dari cecair ke pepejal dipanggil...,Peleburan,Pembekuan,Pengewapan,Kondensasi,Pembekuan,Pembekuan ialah proses perubahan dari cecair ke pepejal apabila disejukkan.
+100,3,5,Suhu dan Perubahan Bahan,MCQ,Proses perubahan dari cecair ke gas dipanggil...,Pembekuan,Peleburan,Pengewapan,Kondensasi,Pengewapan,Pengewapan ialah proses perubahan dari cecair ke gas apabila dipanaskan.
+101,3,5,Suhu dan Perubahan Bahan,MCQ,Proses perubahan dari gas ke cecair dipanggil...,Pembekuan,Peleburan,Pengewapan,Kondensasi,Kondensasi,Kondensasi ialah proses perubahan dari gas ke cecair apabila disejukkan.
+102,3,5,Suhu dan Perubahan Bahan,MCQ,Antara berikut yang manakah contoh peleduran?,Ais menjadi air,Air menjadi ais,Air menjadi wap,Wap menjadi air,Ais menjadi air,Ais menjadi air apabila dipanaskan. Ini ialah contoh peleburan.
+103,3,5,Suhu dan Perubahan Bahan,MCQ,Antara berikut yang manakah contoh pembekuan?,Ais menjadi air,Air menjadi ais,Air menjadi wap,Wap menjadi air,Air menjadi ais,Air menjadi ais apabila disejukkan. Ini ialah contoh pembekuan.
+104,3,5,Suhu dan Perubahan Bahan,BP,Termometer digunakan untuk mengukur suhu.,Benar,Palsu,,,Benar,Termometer digunakan untuk mengukur suhu.
+105,3,5,Suhu dan Perubahan Bahan,BP,Suhu diukur dalam darjah Celsius.,Benar,Palsu,,,Benar,Suhu diukur dalam darjah Celsius (°C).
+106,3,5,Suhu dan Perubahan Bahan,BP,Air membeku pada suhu 100°C.,Benar,Palsu,,,Palsu,Air membeku pada suhu 0°C. Air mendidih pada suhu 100°C.
+107,3,5,Suhu dan Perubahan Bahan,BP,Air mendidih pada suhu 100°C.,Benar,Palsu,,,Benar,Air mendidih pada suhu 100°C pada tekanan atmosfera biasa.
+108,3,5,Suhu dan Perubahan Bahan,BP,Bahan mengembang apabila dipanaskan.,Benar,Palsu,,,Benar,Apabila bahan dipanaskan zarah-zarah bergerak lebih cepat dan bahan mengembang.
+109,3,5,Suhu dan Perubahan Bahan,BP,Bahan mengecut apabila disejukkan.,Benar,Palsu,,,Benar,Apabila bahan disejukkan zarah-zarah bergerak lebih perlahan dan bahan mengecut.
+110,3,5,Suhu dan Perubahan Bahan,ITK,Suhu diukur menggunakan ______.,termometer,,,,termometer,Termometer digunakan untuk mengukur suhu.
+111,3,5,Suhu dan Perubahan Bahan,ITK,Unit untuk mengukur suhu ialah darjah ______.,Celsius,,,,Celsius,Suhu diukur dalam darjah Celsius (°C).
+112,3,5,Suhu dan Perubahan Bahan,ITK,Air membeku pada suhu ______°C.,sifar,,,,sifar,Air membeku pada suhu 0°C dan menjadi ais.
+113,3,5,Suhu dan Perubahan Bahan,ITK,Air mendidih pada suhu ______°C.,seratus,,,,seratus,Air mendidih pada suhu 100°C dan menjadi wap air.
+114,3,5,Suhu dan Perubahan Bahan,ITK,Apabila bahan dipanaskan ia akan ______.,mengembang,,,,mengembang,Bahan mengembang apabila dipanaskan kerana zarah-zarah bergerak lebih cepat.
+115,3,5,Suhu dan Perubahan Bahan,ITK,Apabila bahan disejukkan ia akan ______.,mengecut,,,,mengecut,Bahan mengecut apabila disejukkan kerana zarah-zarah bergerak lebih perlahan.
+116,3,5,Suhu dan Perubahan Bahan,ITK,Proses perubahan dari pepejal ke cecair dipanggil ______.,peleburan,,,,peleburan,Peleburan ialah proses perubahan dari pepejal ke cecair apabila dipanaskan.
+117,3,5,Suhu dan Perubahan Bahan,ITK,Proses perubahan dari cecair ke gas dipanggil ______.,pengewapan,,,,pengewapan,Pengewapan ialah proses perubahan dari cecair ke gas apabila dipanaskan.
+118,3,5,Suhu dan Perubahan Bahan,ITK,Proses perubahan dari gas ke cecair dipanggil ______.,kondensasi,,,,kondensasi,Kondensasi ialah proses perubahan dari gas ke cecair apabila disejukkan.
+119,3,6,Tenaga,MCQ,Tenaga yang membolehkan kita melihat ialah...,Tenaga bunyi,Tenaga cahaya,Tenaga haba,Tenaga kinetik,Tenaga cahaya,Tenaga cahaya membolehkan kita melihat objek di sekeliling.
+120,3,6,Tenaga,MCQ,Tenaga yang membolehkan kita mendengar bunyi ialah...,Tenaga cahaya,Tenaga bunyi,Tenaga haba,Tenaga kinetik,Tenaga bunyi,Tenaga bunyi membolehkan kita mendengar bunyi di sekeliling.
+121,3,6,Tenaga,MCQ,Tenaga yang membolehkan kita merasai panas dan sejuk ialah...,Tenaga cahaya,Tenaga bunyi,Tenaga haba,Tenaga kinetik,Tenaga haba,Tenaga haba membolehkan kita merasai panas dan sejuk.
+122,3,6,Tenaga,MCQ,Tenaga gerakan dipanggil juga...,Tenaga cahaya,Tenaga bunyi,Tenaga haba,Tenaga kinetik,Tenaga kinetik,Tenaga kinetik ialah tenaga yang dimiliki oleh objek yang bergerak.
+123,3,6,Tenaga,MCQ,Antara berikut yang manakah sumber tenaga?,Matahari,Angin,Air,Semua di atas,Semua di atas,Matahari angin dan air ialah sumber tenaga yang boleh digunakan.
+124,3,6,Tenaga,MCQ,Matahari membekalkan tenaga ______ dan ______ kepada Bumi.,bunyi dan haba,cahaya dan haba,cahaya dan bunyi,haba dan bunyi,cahaya dan haba,Matahari membekalkan tenaga cahaya dan haba kepada Bumi.
+125,3,6,Tenaga,MCQ,Antara berikut yang manakah BUKAN bentuk tenaga?,Tenaga cahaya,Tenaga bunyi,Tenaga haba,Tenaga batu,Tenaga batu,Tenaga batu bukan bentuk tenaga. Bentuk tenaga termasuk cahaya bunyi haba dan kinetik.
+126,3,6,Tenaga,MCQ,Antara berikut yang manakah contoh tenaga kinetik?,Bola yang sedang bergerak,Bola yang diam di atas meja,Batu di atas tanah,Ais di dalam peti sejuk,Bola yang sedang bergerak,Tenaga kinetik ialah tenaga gerakan. Bola yang sedang bergerak mempunyai tenaga kinetik.
+127,3,6,Tenaga,MCQ,Antara berikut yang manakah contoh tenaga haba?,Lampu yang menyala,Seterika yang panas,Radio yang berbunyi,Kipas yang berputar,Seterika yang panas,Seterika yang panas mempunyai tenaga haba yang digunakan untuk menggosok pakaian.
+128,3,6,Tenaga,MCQ,Antara berikut yang manakah contoh tenaga bunyi?,Lampu yang menyala,Seterika yang panas,Radio yang berbunyi,Kipas yang berputar,Radio yang berbunyi,Radio yang berbunyi menghasilkan tenaga bunyi yang boleh kita dengar.
+129,3,6,Tenaga,MCQ,Tenaga boleh berubah dari satu bentuk ke bentuk lain. Ini dipanggil...,Penjanaan tenaga,Transformasi tenaga,Pemindahan tenaga,Pemusnahan tenaga,Transformasi tenaga,Transformasi tenaga ialah proses perubahan tenaga dari satu bentuk ke bentuk lain.
+130,3,6,Tenaga,BP,Matahari membekalkan tenaga cahaya dan haba kepada Bumi.,Benar,Palsu,,,Benar,Matahari ialah sumber utama tenaga cahaya dan haba untuk Bumi.
+131,3,6,Tenaga,BP,Tenaga kinetik ialah tenaga gerakan.,Benar,Palsu,,,Benar,Tenaga kinetik ialah tenaga yang dimiliki oleh objek yang bergerak.
+132,3,6,Tenaga,BP,Tenaga boleh dimusnahkan.,Benar,Palsu,,,Palsu,Tenaga tidak boleh dimusnahkan tetapi boleh berubah dari satu bentuk ke bentuk lain.
+133,3,6,Tenaga,BP,Seterika yang panas mempunyai tenaga haba.,Benar,Palsu,,,Benar,Seterika yang panas mempunyai tenaga haba yang digunakan untuk menggosok pakaian.
+134,3,6,Tenaga,BP,Radio yang berbunyi menghasilkan tenaga bunyi.,Benar,Palsu,,,Benar,Radio menukar tenaga elektrik kepada tenaga bunyi.
+135,3,6,Tenaga,BP,Tenaga boleh berubah dari satu bentuk ke bentuk lain.,Benar,Palsu,,,Benar,Tenaga boleh berubah dari satu bentuk ke bentuk lain melalui transformasi tenaga.
+136,3,6,Tenaga,ITK,Tenaga yang membolehkan kita melihat ialah tenaga ______.,cahaya,,,,cahaya,Tenaga cahaya membolehkan kita melihat objek di sekeliling.
+137,3,6,Tenaga,ITK,Tenaga yang membolehkan kita mendengar bunyi ialah tenaga ______.,bunyi,,,,bunyi,Tenaga bunyi membolehkan kita mendengar bunyi di sekeliling.
+138,3,6,Tenaga,ITK,Tenaga gerakan dipanggil tenaga ______.,kinetik,,,,kinetik,Tenaga kinetik ialah tenaga yang dimiliki oleh objek yang bergerak.
+139,3,6,Tenaga,ITK,Matahari membekalkan tenaga cahaya dan ______ kepada Bumi.,haba,,,,haba,Matahari ialah sumber utama tenaga cahaya dan haba untuk Bumi.
+140,3,6,Tenaga,ITK,Proses perubahan tenaga dari satu bentuk ke bentuk lain dipanggil ______ tenaga.,transformasi,,,,transformasi,Transformasi tenaga ialah proses perubahan tenaga dari satu bentuk ke bentuk lain.
+141,3,6,Tenaga,ITK,Seterika yang panas mempunyai tenaga ______.,haba,,,,haba,Seterika menukar tenaga elektrik kepada tenaga haba.
+142,3,6,Tenaga,ITK,Tenaga tidak boleh dimusnahkan tetapi boleh ______ dari satu bentuk ke bentuk lain.,berubah,,,,berubah,Tenaga tidak boleh dimusnahkan tetapi boleh berubah dari satu bentuk ke bentuk lain.
+143,3,7,Cuaca,MCQ,Antara berikut yang manakah jenis cuaca?,Panas,Hujan,Berawan,Semua di atas,Semua di atas,Cuaca boleh berubah-ubah seperti panas hujan berawan dan ribut.
+144,3,7,Cuaca,MCQ,Antara berikut yang manakah BUKAN jenis cuaca?,Panas,Hujan,Berawan,Gelap,Gelap,Gelap bukan jenis cuaca. Jenis cuaca termasuk panas hujan berawan dan ribut.
+145,3,7,Cuaca,MCQ,Awan hitam menandakan cuaca...,Panas,Hujan,Berawan,Cerah,Hujan,Awan hitam menandakan hujan akan turun.
+146,3,7,Cuaca,MCQ,Antara berikut yang manakah aktiviti yang sesuai pada cuaca hujan?,Bermain layang-layang,Mengjemur pakaian,Membaca di dalam rumah,Berenang di pantai,Membaca di dalam rumah,Membaca di dalam rumah ialah aktiviti yang sesuai pada cuaca hujan.
+147,3,7,Cuaca,MCQ,Cuaca yang sesuai untuk bermain layang-layang ialah...,Hujan,Ribut,Panas dan berangin,Panas terik,Panas dan berangin,Cuaca panas dan berangin sesuai untuk bermain layang-layang.
+148,3,7,Cuaca,MCQ,Kita perlu ______ apabila cuaca ribut.,bermain di luar,berteduh di dalam rumah,bermain layang-layang,mengjemur pakaian,berteduh di dalam rumah,Kita perlu berteduh di dalam rumah semasa cuaca ribut untuk keselamatan.
+149,3,7,Cuaca,MCQ,Kita perlu minum banyak air pada cuaca ______ untuk mengelakkan dehidrasi.,hujan,panas,berawan,sejuk,panas,Kita perlu minum banyak air pada cuaca panas untuk mengelakkan dehidrasi.
+150,3,7,Cuaca,MCQ,Antara berikut yang manakah tanda cuaca ribut?,Langit cerah,Awan hitam dan kilat,Matahari terik,Angin sepoi-sepoi,Awan hitam dan kilat,Cuaca ribut ditandai dengan awan hitam kilat dan petir.
+151,3,7,Cuaca,MCQ,Cuaca di Malaysia biasanya...,Salji,Panas dan hujan,Sejuk sepanjang tahun,Bersalji,Panas dan hujan,Malaysia mempunyai cuaca tropika yang panas dan hujan sepanjang tahun.
+152,3,7,Cuaca,MCQ,Alat yang digunakan untuk mengukur suhu udara ialah...,Barometer,Termometer,Higrometer,Anemometer,Termometer,Termometer digunakan untuk mengukur suhu udara.
+153,3,7,Cuaca,MCQ,Alat yang digunakan untuk mengukur kelajuan angin ialah...,Barometer,Termometer,Higrometer,Anemometer,Anemometer,Anemometer digunakan untuk mengukur kelajuan angin.
+154,3,7,Cuaca,MCQ,Alat yang digunakan untuk mengukur kelembapan udara ialah...,Barometer,Termometer,Higrometer,Anemometer,Higrometer,Higrometer digunakan untuk mengukur kelembapan udara.
+155,3,7,Cuaca,MCQ,Alat yang digunakan untuk mengukur tekanan udara ialah...,Barometer,Termometer,Higrometer,Anemometer,Barometer,Barometer digunakan untuk mengukur tekanan udara.
+156,3,7,Cuaca,BP,Cuaca boleh berubah-ubah dari semasa ke semasa.,Benar,Palsu,,,Benar,Cuaca boleh berubah-ubah seperti panas hujan berawan dan ribut.
+157,3,7,Cuaca,BP,Kita boleh bermain layang-layang semasa cuaca ribut.,Benar,Palsu,,,Palsu,Bermain layang-layang semasa ribut sangat berbahaya kerana risiko disambar petir.
+158,3,7,Cuaca,BP,Awan hitam menandakan hujan akan turun.,Benar,Palsu,,,Benar,Awan hitam menandakan bahawa hujan akan turun tidak lama lagi.
+159,3,7,Cuaca,BP,Cuaca di Malaysia ialah cuaca tropika.,Benar,Palsu,,,Benar,Malaysia mempunyai cuaca tropika yang panas dan hujan sepanjang tahun.
+160,3,7,Cuaca,BP,Anemometer digunakan untuk mengukur kelajuan angin.,Benar,Palsu,,,Benar,Anemometer digunakan untuk mengukur kelajuan angin.
+161,3,7,Cuaca,BP,Higrometer digunakan untuk mengukur kelembapan udara.,Benar,Palsu,,,Benar,Higrometer digunakan untuk mengukur kelembapan udara.
+162,3,7,Cuaca,ITK,Cuaca yang sesuai untuk bermain layang-layang ialah panas dan ______.,berangin,,,,berangin,Angin yang kuat membantu menerbangkan layang-layang.
+163,3,7,Cuaca,ITK,Awan ______ menandakan hujan akan turun.,hitam,,,,hitam,Awan hitam menandakan hujan akan turun tidak lama lagi.
+164,3,7,Cuaca,ITK,Kita perlu berteduh di dalam rumah semasa cuaca ______.,ribut,,,,ribut,Cuaca ribut berbahaya dan kita perlu berteduh di dalam rumah.
+165,3,7,Cuaca,ITK,Alat untuk mengukur kelajuan angin ialah ______.,anemometer,,,,anemometer,Anemometer digunakan untuk mengukur kelajuan angin.
+166,3,7,Cuaca,ITK,Alat untuk mengukur kelembapan udara ialah ______.,higrometer,,,,higrometer,Higrometer digunakan untuk mengukur kelembapan udara.
+167,3,7,Cuaca,ITK,Alat untuk mengukur tekanan udara ialah ______.,barometer,,,,barometer,Barometer digunakan untuk mengukur tekanan udara.
+168,3,7,Cuaca,ITK,Cuaca di Malaysia ialah cuaca ______.,tropika,,,,tropika,Malaysia mempunyai cuaca tropika yang panas dan hujan sepanjang tahun.
+169,3,8,Sistem Suria,MCQ,Sistem suria terdiri daripada ______ dan planet-planet yang mengorbitnya.,Bulan,Matahari,Bintang,Asteroid,Matahari,Sistem suria terdiri daripada Matahari dan planet-planet yang mengorbitnya.
+170,3,8,Sistem Suria,MCQ,Berapakah bilangan planet dalam sistem suria?,6,7,8,9,8,Terdapat 8 planet dalam sistem suria.
+171,3,8,Sistem Suria,MCQ,Planet yang paling hampir dengan Matahari ialah...,Zuharah,Bumi,Utarid,Marikh,Utarid,Utarid ialah planet yang paling hampir dengan Matahari.
+172,3,8,Sistem Suria,MCQ,Planet yang kita diami ialah...,Matahari,Bulan,Bumi,Marikh,Bumi,Bumi ialah planet yang kita diami dan mempunyai kehidupan.
+173,3,8,Sistem Suria,MCQ,Planet yang paling besar dalam sistem suria ialah...,Bumi,Marikh,Musytari,Zuhal,Musytari,Musytari ialah planet yang paling besar dalam sistem suria.
+174,3,8,Sistem Suria,MCQ,Planet yang mempunyai cincin ialah...,Bumi,Marikh,Musytari,Zuhal,Zuhal,Zuhal terkenal dengan cincinnya yang cantik.
+175,3,8,Sistem Suria,MCQ,Bulan mengorbit...,Matahari,Bumi,Marikh,Musytari,Bumi,Bulan mengorbit Bumi dan merupakan satelit semula jadi Bumi.
+176,3,8,Sistem Suria,MCQ,Antara berikut yang manakah BUKAN planet dalam sistem suria?,Utarid,Zuhrah,Bulan,Bumi,Bulan,Bulan bukan planet. Ia ialah satelit semula jadi Bumi.
+177,3,8,Sistem Suria,MCQ,Planet yang dipanggil Planet Merah ialah...,Utarid,Zuhrah,Bumi,Marikh,Marikh,Marikh dipanggil Planet Merah kerana permukaannya berwarna merah.
+178,3,8,Sistem Suria,MCQ,Matahari ialah sebuah...,Planet,Bintang,Satelit,Asteroid,Bintang,Matahari ialah bintang yang membebaskan haba dan cahaya.
+179,3,8,Sistem Suria,MCQ,Planet yang paling panas dalam sistem suria ialah...,Utarid,Zuhrah,Bumi,Marikh,Zuhrah,Zuhrah ialah planet yang paling panas kerana mempunyai atmosfera yang tebal.
+180,3,8,Sistem Suria,MCQ,Planet yang paling jauh dari Matahari ialah...,Uranus,Neptun,Zuhal,Musytari,Neptun,Neptun ialah planet yang paling jauh dari Matahari.
+181,3,8,Sistem Suria,MCQ,Antara berikut yang manakah planet dalam?,Utarid Zuhrah Bumi Marikh,Musytari Zuhal Uranus Neptun,Utarid Zuhrah Bumi Musytari,Bumi Marikh Musytari Zuhal,Utarid Zuhrah Bumi Marikh,Planet dalam ialah Utarid Zuhrah Bumi dan Marikh.
+182,3,8,Sistem Suria,MCQ,Antara berikut yang manakah planet luar?,Utarid Zuhrah Bumi Marikh,Musytari Zuhal Uranus Neptun,Utarid Zuhrah Bumi Musytari,Bumi Marikh Musytari Zuhal,Musytari Zuhal Uranus Neptun,Planet luar ialah Musytari Zuhal Uranus dan Neptun.
+183,3,8,Sistem Suria,BP,Sistem suria terdiri daripada Matahari dan planet-planet.,Benar,Palsu,,,Benar,Sistem suria terdiri daripada Matahari dan 8 planet yang mengorbitnya.
+184,3,8,Sistem Suria,BP,Terdapat 9 planet dalam sistem suria.,Benar,Palsu,,,Palsu,Terdapat 8 planet dalam sistem suria. Pluto bukan lagi diklasifikasikan sebagai planet.
+185,3,8,Sistem Suria,BP,Utarid ialah planet yang paling hampir dengan Matahari.,Benar,Palsu,,,Benar,Utarid ialah planet yang paling hampir dengan Matahari.
+186,3,8,Sistem Suria,BP,Musytari ialah planet yang paling besar.,Benar,Palsu,,,Benar,Musytari ialah planet yang paling besar dalam sistem suria.
+187,3,8,Sistem Suria,BP,Bulan mengorbit Matahari.,Benar,Palsu,,,Palsu,Bulan mengorbit Bumi bukan Matahari.
+188,3,8,Sistem Suria,BP,Matahari ialah sebuah bintang.,Benar,Palsu,,,Benar,Matahari ialah bintang yang membebaskan haba dan cahaya.
+189,3,8,Sistem Suria,BP,Zuhrah ialah planet yang paling panas.,Benar,Palsu,,,Benar,Zuhrah ialah planet yang paling panas kerana mempunyai atmosfera yang tebal.
+190,3,8,Sistem Suria,BP,Neptun ialah planet yang paling jauh dari Matahari.,Benar,Palsu,,,Benar,Neptun ialah planet yang paling jauh dari Matahari.
+191,3,8,Sistem Suria,ITK,Sistem suria terdiri daripada ______ dan planet-planet.,Matahari,,,,Matahari,Matahari ialah pusat sistem suria.
+192,3,8,Sistem Suria,ITK,Bilangan planet dalam sistem suria ialah ______.,lapan,,,,lapan,Terdapat 8 planet dalam sistem suria.
+193,3,8,Sistem Suria,ITK,Planet yang paling hampir dengan Matahari ialah ______.,Utarid,,,,Utarid,Utarid ialah planet yang paling hampir dengan Matahari.
+194,3,8,Sistem Suria,ITK,Planet yang paling besar ialah ______.,Musytari,,,,Musytari,Musytari ialah planet yang paling besar dalam sistem suria.
+195,3,8,Sistem Suria,ITK,Planet yang mempunyai cincin ialah ______.,Zuhal,,,,Zuhal,Zuhal terkenal dengan cincinnya yang cantik.
+196,3,8,Sistem Suria,ITK,Marikh dipanggil Planet ______.,Merah,,,,Merah,Marikh dipanggil Planet Merah kerana permukaannya berwarna merah.
+197,3,8,Sistem Suria,ITK,Planet yang paling panas ialah ______.,Zuhrah,,,,Zuhrah,Zuhrah ialah planet yang paling panas kerana atmosfera tebal.
+198,3,8,Sistem Suria,ITK,Planet yang paling jauh dari Matahari ialah ______.,Neptun,,,,Neptun,Neptun ialah planet yang paling jauh dari Matahari.
+199,3,8,Sistem Suria,ITK,Planet dalam ialah Utarid Zuhrah Bumi dan ______.,Marikh,,,,Marikh,Planet dalam ialah empat planet yang paling hampir dengan Matahari.
+200,3,8,Sistem Suria,ITK,Planet luar ialah Musytari Zuhal Uranus dan ______.,Neptun,,,,Neptun,Planet luar ialah empat planet yang paling jauh dari Matahari.

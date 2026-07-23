@@ -1,0 +1,1072 @@
+{
+  "tahun": 2,
+  "subjek": "Matematik",
+  "kurikulum": "KSSR Semakan - Kementerian Pendidikan Malaysia",
+  "deskripsi": "Database soalan Matematik Tahun 2 mengikut bab berdasarkan DSKP terkini",
+  "bab": {
+    "bab1_nombor_bulat_hingga_1000": {
+      "tajuk": "Nombor Bulat hingga 1000",
+      "topik": [
+        "Nyatakan nombor hingga 1000",
+        "Baca dan tulis nombor",
+        "Susun nombor menaik dan menurun",
+        "Nilai tempat dan nilai digit",
+        "Bundarkan nombor",
+        "Pola nombor"
+      ],
+      "soalan": [
+        {
+          "id": "T2-B1-Q1",
+          "soalan": "Tulis nombor 456 dalam perkataan.",
+          "jawapan": "empat ratus lima puluh enam",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q2",
+          "soalan": "Tulis 'tujuh ratus lapan puluh sembilan' dalam angka.",
+          "jawapan": "789",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q3",
+          "soalan": "Susun nombor berikut dalam urutan menaik: 345, 123, 567, 234, 456",
+          "jawapan": "123, 234, 345, 456, 567",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q4",
+          "soalan": "Susun nombor berikut dalam urutan menurun: 890, 654, 789, 432, 567",
+          "jawapan": "890, 789, 654, 567, 432",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q5",
+          "soalan": "Apakah nilai tempat bagi digit 5 dalam nombor 523?",
+          "jawapan": "ratus",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q6",
+          "soalan": "Apakah nilai digit 7 dalam nombor 374?",
+          "jawapan": "70",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q7",
+          "soalan": "Tulis 635 dalam bentuk nilai tempat.",
+          "jawapan": "6 ratus + 3 puluh + 5 sa = 600 + 30 + 5",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q8",
+          "soalan": "Bundarkan 247 kepada puluh terdekat.",
+          "jawapan": "250",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q9",
+          "soalan": "Bundarkan 683 kepada puluh terdekat.",
+          "jawapan": "680",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q10",
+          "soalan": "Bundarkan 456 kepada ratus terdekat.",
+          "jawapan": "500",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q11",
+          "soalan": "Bundarkan 728 kepada ratus terdekat.",
+          "jawapan": "700",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q12",
+          "soalan": "Lengkapkan: 4 ratus + 7 puluh + 2 sa = ___",
+          "jawapan": "472",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q13",
+          "soalan": "Kira secara lonjakan 5 bermula dari 125 hingga 175.",
+          "jawapan": "125, 130, 135, 140, 145, 150, 155, 160, 165, 170, 175",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q14",
+          "soalan": "Kira secara lonjakan 100 bermula dari 100 hingga 1000.",
+          "jawapan": "100, 200, 300, 400, 500, 600, 700, 800, 900, 1000",
+          "tahap": "Mudah",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q15",
+          "soalan": "Apakah nombor genap selepas 456?",
+          "jawapan": "458",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q16",
+          "soalan": "Apakah nombor ganjil sebelum 321?",
+          "jawapan": "319",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q17",
+          "soalan": "Bandingkan: 567 ___ 657 (isi dengan >, < atau =)",
+          "jawapan": "<",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q18",
+          "soalan": "Bandingkan: 890 ___ 809 (isi dengan >, < atau =)",
+          "jawapan": ">",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q19",
+          "soalan": "Lengkapkan pola nombor: 150, 200, 250, ___, ___",
+          "jawapan": "300, 350",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q20",
+          "soalan": "Lengkapkan pola nombor: 900, 800, 700, ___, ___",
+          "jawapan": "600, 500",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q21",
+          "soalan": "Tulis nombor 1000 dalam perkataan.",
+          "jawapan": "seribu",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q22",
+          "soalan": "Apakah nombor terbesar yang boleh dibentuk menggunakan digit 3, 7, 2?",
+          "jawapan": "732",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q23",
+          "soalan": "Apakah nombor terkecil yang boleh dibentuk menggunakan digit 5, 1, 8?",
+          "jawapan": "158",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B1-Q24",
+          "soalan": "Berapakah 100 lebih daripada 450?",
+          "jawapan": "550",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B1-Q25",
+          "soalan": "Berapakah 100 kurang daripada 830?",
+          "jawapan": "730",
+          "tahap": "Mudah",
+          "markah": 1
+        }
+      ]
+    },
+    "bab2_operasi_asas_aritmetik": {
+      "tajuk": "Operasi Asas Aritmetik",
+      "topik": [
+        "Operasi tambah hingga 1000",
+        "Operasi tolak hingga 1000",
+        "Operasi darab",
+        "Operasi bahagi",
+        "Operasi bercampur"
+      ],
+      "soalan": [
+        {
+          "id": "T2-B2-Q1",
+          "soalan": "125 + 234 = ?",
+          "jawapan": "359",
+          "tahap": "Mudah",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q2",
+          "soalan": "456 + 378 = ?",
+          "jawapan": "834",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q3",
+          "soalan": "567 + 289 = ?",
+          "jawapan": "856",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q4",
+          "soalan": "Sebuah sekolah mempunyai 345 orang murid lelaki dan 289 orang murid perempuan. Berapakah jumlah murid?",
+          "jawapan": "634 orang",
+          "tahap": "Sederhana",
+          "markah": 3
+        },
+        {
+          "id": "T2-B2-Q5",
+          "soalan": "456 - 234 = ?",
+          "jawapan": "222",
+          "tahap": "Mudah",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q6",
+          "soalan": "789 - 456 = ?",
+          "jawapan": "333",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q7",
+          "soalan": "600 - 347 = ?",
+          "jawapan": "253",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q8",
+          "soalan": "Sebuah kedai mempunyai 500 biji epal. 234 biji telah dijual. Berapakah epal yang tinggal?",
+          "jawapan": "266 biji",
+          "tahap": "Sederhana",
+          "markah": 3
+        },
+        {
+          "id": "T2-B2-Q9",
+          "soalan": "6 × 4 = ?",
+          "jawapan": "24",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B2-Q10",
+          "soalan": "7 × 8 = ?",
+          "jawapan": "56",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B2-Q11",
+          "soalan": "9 × 6 = ?",
+          "jawapan": "54",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B2-Q12",
+          "soalan": "8 × 7 = ?",
+          "jawapan": "56",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B2-Q13",
+          "soalan": "Sebuah kotak mengandungi 6 pensel. Berapakah pensel dalam 8 kotak?",
+          "jawapan": "48 batang",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q14",
+          "soalan": "24 ÷ 6 = ?",
+          "jawapan": "4",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B2-Q15",
+          "soalan": "42 ÷ 7 = ?",
+          "jawapan": "6",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B2-Q16",
+          "soalan": "56 ÷ 8 = ?",
+          "jawapan": "7",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B2-Q17",
+          "soalan": "45 biji gula-gula dibahagikan sama rata kepada 9 orang kanak-kanak. Berapakah setiap seorang?",
+          "jawapan": "5 biji",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q18",
+          "soalan": "150 + 250 - 100 = ?",
+          "jawapan": "300",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q19",
+          "soalan": "500 - 200 + 150 = ?",
+          "jawapan": "450",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q20",
+          "soalan": "5 × 6 + 30 = ?",
+          "jawapan": "60",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q21",
+          "soalan": "8 × 3 - 10 = ?",
+          "jawapan": "14",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q22",
+          "soalan": "Ahmad ada 300 keping setem. Dia dapat 150 keping lagi daripada abangnya. Kemudian dia memberi 100 keping kepada adiknya. Berapakah setem Ahmad sekarang?",
+          "jawapan": "350 keping",
+          "tahap": "Sukar",
+          "markah": 3
+        },
+        {
+          "id": "T2-B2-Q23",
+          "soalan": "Dalam sebuah bas ada 45 penumpang. Di hentian pertama, 12 orang turun dan 8 orang naik. Di hentian kedua, 15 orang turun dan 5 orang naik. Berapakah penumpang sekarang?",
+          "jawapan": "31 orang",
+          "tahap": "Sukar",
+          "markah": 3
+        },
+        {
+          "id": "T2-B2-Q24",
+          "soalan": "36 ÷ 4 + 20 = ?",
+          "jawapan": "29",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B2-Q25",
+          "soalan": "Sebuah kilang menghasilkan 120 biji roti setiap hari. Berapakah biji roti dalam 5 hari?",
+          "jawapan": "600 biji",
+          "tahap": "Sederhana",
+          "markah": 2
+        }
+      ]
+    },
+    "bab3_pecahan": {
+      "tajuk": "Pecahan",
+      "topik": [
+        "Pecahan wajar",
+        "Pecahan setara",
+        "Membandingkan pecahan",
+        "Tambah dan tolak pecahan berpenyebut sama"
+      ],
+      "soalan": [
+        {
+          "id": "T2-B3-Q1",
+          "soalan": "Tulis pecahan bagi 3 bahagian yang diwarnakan daripada 8 bahagian sama besar.",
+          "jawapan": "3/8",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B3-Q2",
+          "soalan": "Sebuah pizza dibahagikan kepada 6 bahagian sama. Ali makan 2 bahagian. Tulis pecahan pizza yang dimakan.",
+          "jawapan": "2/6",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B3-Q3",
+          "soalan": "Tulis satu pecahan yang setara dengan 1/3.",
+          "jawapan": "2/6",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B3-Q4",
+          "soalan": "Tulis satu pecahan yang setara dengan 2/4.",
+          "jawapan": "1/2",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B3-Q5",
+          "soalan": "Bandarkan: 3/5 ___ 2/5 (isi dengan >, < atau =)",
+          "jawapan": ">",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B3-Q6",
+          "soalan": "Bandarkan: 1/6 ___ 1/3 (isi dengan >, < atau =)",
+          "jawapan": "<",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B3-Q7",
+          "soalan": "Hitungkan: 2/7 + 3/7 = ?",
+          "jawapan": "5/7",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B3-Q8",
+          "soalan": "Hitungkan: 5/8 - 2/8 = ?",
+          "jawapan": "3/8",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B3-Q9",
+          "soalan": "Hitungkan: 1/5 + 2/5 = ?",
+          "jawapan": "3/5",
+          "tahap": "Mudah",
+          "markah": 2
+        },
+        {
+          "id": "T2-B3-Q10",
+          "soalan": "Hitungkan: 7/9 - 4/9 = ?",
+          "jawapan": "3/9",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B3-Q11",
+          "soalan": "Siti makan 1/4 daripada sebuah kek. Berapakah pecahan kek yang tinggal?",
+          "jawapan": "3/4",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B3-Q12",
+          "soalan": "Ahmad membaca 2/5 daripada sebuah buku. Berapakah pecahan buku yang belum dibaca?",
+          "jawapan": "3/5",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B3-Q13",
+          "soalan": "Bandarkan: 4/6 ___ 5/6 (isi dengan >, < atau =)",
+          "jawapan": "<",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B3-Q14",
+          "soalan": "Hitungkan: 3/10 + 4/10 = ?",
+          "jawapan": "7/10",
+          "tahap": "Mudah",
+          "markah": 2
+        },
+        {
+          "id": "T2-B3-Q15",
+          "soalan": "Daripada 12 biji epal, 4 biji telah rosak. Berapakah pecahan epal yang rosak dalam bentuk termudah?",
+          "jawapan": "1/3",
+          "tahap": "Sukar",
+          "markah": 2
+        }
+      ]
+    },
+    "bab4_wang": {
+      "tajuk": "Wang",
+      "topik": [
+        "Mengenal dan menukar wang",
+        "Nilai keseluruhan wang",
+        "Operasi tambah dan tolak wang",
+        "Penyelesaian masalah wang"
+      ],
+      "soalan": [
+        {
+          "id": "T2-B4-Q1",
+          "soalan": "Berapakah nilai 5 keping syiling 20 sen?",
+          "jawapan": "RM1.00",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B4-Q2",
+          "soalan": "Berapakah nilai 10 keping syiling 10 sen?",
+          "jawapan": "RM1.00",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B4-Q3",
+          "soalan": "Tukarkan RM5 kepada sen.",
+          "jawapan": "500 sen",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B4-Q4",
+          "soalan": "Ali mempunyai 3 keping wang RM1 dan 4 keping syiling 50 sen. Berapakah jumlah wangnya?",
+          "jawapan": "RM5.00",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B4-Q5",
+          "soalan": "Siti membeli buku berharga RM3.50 dan pensel berharga RM1.20. Berapakah jumlah yang perlu dibayar?",
+          "jawapan": "RM4.70",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B4-Q6",
+          "soalan": "Ahmad memberi RM10 untuk membeli barang berharga RM6.80. Berapakah baki wangnya?",
+          "jawapan": "RM3.20",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B4-Q7",
+          "soalan": "Sebuah roti berharga RM2.50. Berapakah harga 3 biji roti?",
+          "jawapan": "RM7.50",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B4-Q8",
+          "soalan": "Kakak ada RM20. Adik ada RM15. Berapakah jumlah wang mereka?",
+          "jawapan": "RM35",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B4-Q9",
+          "soalan": "Sebuah mainan berharga RM12.90. Aisyah ada RM10. Berapakah lagi wang yang diperlukan?",
+          "jawapan": "RM2.90",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B4-Q10",
+          "soalan": "Ali menabung RM5 setiap minggu. Berapakah jumlah tabungannya selepas 4 minggu?",
+          "jawapan": "RM20",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B4-Q11",
+          "soalan": "Harga sekilo beras ialah RM15.50. Harga sekilo gula ialah RM2.80. Berapakah beza harga mereka?",
+          "jawapan": "RM12.70",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B4-Q12",
+          "soalan": "Seorang murid mempunyai 2 keping RM5, 3 keping RM1, dan 5 keping syiling 20 sen. Berapakah jumlah wangnya?",
+          "jawapan": "RM14.00",
+          "tahap": "Sukar",
+          "markah": 3
+        },
+        {
+          "id": "T2-B4-Q13",
+          "soalan": "Harga sebatang pen ialah RM2.30. Harga sebuah pemadam ialah RM0.80. Abu membeli 2 batang pen dan 1 pemadam. Berapakah jumlah yang perlu dibayar?",
+          "jawapan": "RM5.40",
+          "tahap": "Sukar",
+          "markah": 3
+        },
+        {
+          "id": "T2-B4-Q14",
+          "soalan": "Siti menjual 5 biji kuih pada harga RM1.50 setiap satu. Berapakah jumlah hasil jualannya?",
+          "jawapan": "RM7.50",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B4-Q15",
+          "soalan": "Ahmad ada RM50. Dia membeli baju RM25 dan seluar RM18. Berapakah baki wangnya?",
+          "jawapan": "RM7",
+          "tahap": "Sukar",
+          "markah": 3
+        }
+      ]
+    },
+    "bab5_panjang_jisim_isipadu_cecair": {
+      "tajuk": "Panjang, Jisim dan Isipadu Cecair",
+      "topik": [
+        "Ukuran panjang (cm, m)",
+        "Ukuran jisim (g, kg)",
+        "Isipadu cecair (ml, l)",
+        "Operasi ukuran"
+      ],
+      "soalan": [
+        {
+          "id": "T2-B5-Q1",
+          "soalan": "Tukar 2 m kepada cm.",
+          "jawapan": "200 cm",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B5-Q2",
+          "soalan": "Tukar 3 kg kepada g.",
+          "jawapan": "3000 g",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B5-Q3",
+          "soalan": "Tukar 2 l kepada ml.",
+          "jawapan": "2000 ml",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B5-Q4",
+          "soalan": "Panjang tali A ialah 150 cm. Panjang tali B ialah 80 cm. Berapakah beza panjang mereka?",
+          "jawapan": "70 cm",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B5-Q5",
+          "soalan": "Jisim sebiji durian ialah 2 kg 500 g. Berapakah jisim dalam gram?",
+          "jawapan": "2500 g",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B5-Q6",
+          "soalan": "Sebuah botol mengandungi 750 ml air. Berapakah ml air yang perlu ditambah untuk penuh 1 l?",
+          "jawapan": "250 ml",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B5-Q7",
+          "soalan": "Panjang meja ialah 1 m 20 cm. Berapakah panjang dalam cm?",
+          "jawapan": "120 cm",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B5-Q8",
+          "soalan": "Jisim 3 biji tembikai ialah 6 kg. Berapakah jisim purata sebiji?",
+          "jawapan": "2 kg",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B5-Q9",
+          "soalan": "Sebuah jag mengandungi 1 l 500 ml jus. Berapakah ml jus?",
+          "jawapan": "1500 ml",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B5-Q10",
+          "soalan": "Panjang pita A ialah 2 m 30 cm. Panjang pita B ialah 1 m 50 cm. Berapakah jumlah panjang mereka?",
+          "jawapan": "3 m 80 cm",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B5-Q11",
+          "soalan": "Jisim sekawan ayam ialah 1 kg 200 g. Jisim sekawan ikan ialah 800 g. Berapakah beza jisim mereka?",
+          "jawapan": "400 g",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B5-Q12",
+          "soalan": "Sebuah baldi berisi 3 l air. 1 l 200 ml digunakan. Berapakah baki air?",
+          "jawapan": "1 l 800 ml",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B5-Q13",
+          "soalan": "Tukar 500 cm kepada m.",
+          "jawapan": "5 m",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B5-Q14",
+          "soalan": "Tukar 4000 g kepada kg.",
+          "jawapan": "4 kg",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B5-Q15",
+          "soalan": "Tukar 3500 ml kepada l dan ml.",
+          "jawapan": "3 l 500 ml",
+          "tahap": "Sukar",
+          "markah": 2
+        }
+      ]
+    },
+    "bab6_masa": {
+      "tajuk": "Masa",
+      "topik": [
+        "Baca dan tulis masa",
+        "Hubungan jam, minit, saat",
+        "Tempoh masa",
+        "Operasi masa"
+      ],
+      "soalan": [
+        {
+          "id": "T2-B6-Q1",
+          "soalan": "1 jam = ___ minit",
+          "jawapan": "60 minit",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B6-Q2",
+          "soalan": "1 minit = ___ saat",
+          "jawapan": "60 saat",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B6-Q3",
+          "soalan": "Tulis 'pukul dua belas tengah hari' dalam format 12 jam.",
+          "jawapan": "12:00 tengah hari",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B6-Q4",
+          "soalan": "Sekolah bermula pukul 7:30 pagi dan berakhir pukul 1:00 petang. Berapakah tempoh persekolahan?",
+          "jawapan": "5 jam 30 minit",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B6-Q5",
+          "soalan": "Ali mula belajar pukul 8:00 pagi dan belajar selama 2 jam 30 minit. Pukul berapakah dia selesai?",
+          "jawapan": "10:30 pagi",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B6-Q6",
+          "soalan": "Berapakah minit dalam 2 jam?",
+          "jawapan": "120 minit",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B6-Q7",
+          "soalan": "Berapakah saat dalam 3 minit?",
+          "jawapan": "180 saat",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B6-Q8",
+          "soalan": "Filem bermula pukul 3:15 petang dan tamat pukul 5:00 petang. Berapakah tempoh filem?",
+          "jawapan": "1 jam 45 minit",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B6-Q9",
+          "soalan": "Siti sampai ke sekolah pukul 7:20 pagi. Sekolah bermula pukul 7:30 pagi. Berapakah minit awal dia sampai?",
+          "jawapan": "10 minit",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B6-Q10",
+          "soalan": "Ahmad mengambil masa 45 minit untuk menyiapkan kerja rumah. Dia mula pukul 4:15 petang. Pukul berapakah dia selesai?",
+          "jawapan": "5:00 petang",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B6-Q11",
+          "soalan": "Berapakah jam dalam 180 minit?",
+          "jawapan": "3 jam",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B6-Q12",
+          "soalan": "Perjalanan dari Kuala Lumpur ke Melaka mengambil masa 2 jam. Jika bertolak pukul 9:00 pagi, pukul berapakah tiba?",
+          "jawapan": "11:00 pagi",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B6-Q13",
+          "soalan": "Sebuah pertandingan bermula pukul 9:30 pagi dan berlangsung selama 1 jam 45 minit. Pukul berapakah tamat?",
+          "jawapan": "11:15 pagi",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B6-Q14",
+          "soalan": "Berapakah minit dalam setengah jam?",
+          "jawapan": "30 minit",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B6-Q15",
+          "soalan": "Siti memasak selama 1 jam 20 minit. Dia mula pukul 5:30 petang. Pukul berapakah dia selesai?",
+          "jawapan": "6:50 petang",
+          "tahap": "Sukar",
+          "markah": 2
+        }
+      ]
+    },
+    "bab7_bentuk_dan_ruang": {
+      "tajuk": "Bentuk dan Ruang",
+      "topik": [
+        "Ciri-ciri bentuk 2D",
+        "Ciri-ciri bentuk 3D",
+        "Corak dan simetri",
+        "Susunan bentuk"
+      ],
+      "soalan": [
+        {
+          "id": "T2-B7-Q1",
+          "soalan": "Berapakah sisi dan bucu bagi segi empat sama?",
+          "jawapan": "4 sisi dan 4 bucu",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B7-Q2",
+          "soalan": "Berapakah sisi dan bucu bagi segi lima?",
+          "jawapan": "5 sisi dan 5 bucu",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B7-Q3",
+          "soalan": "Berapakah sisi dan bucu bagi segi enam?",
+          "jawapan": "6 sisi dan 6 bucu",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B7-Q4",
+          "soalan": "Namakan bentuk 3D yang mempunyai 6 permukaan segi empat sama.",
+          "jawapan": "kubus",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B7-Q5",
+          "soalan": "Berapakah permukaan, tepi dan bucu bagi kubus?",
+          "jawapan": "6 permukaan, 12 tepi, 8 bucu",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B7-Q6",
+          "soalan": "Namakan bentuk 3D yang mempunyai 2 permukaan bulat dan 1 permukaan melengkung.",
+          "jawapan": "silinder",
+          "tahap": "Sederhana",
+          "markah": 1
+        },
+        {
+          "id": "T2-B7-Q7",
+          "soalan": "Berapakah permukaan bagi sfera?",
+          "jawapan": "1 permukaan melengkung",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B7-Q8",
+          "soalan": "Lengkapkan corak: segi tiga, segi empat, segi lima, segi tiga, segi empat, ___",
+          "jawapan": "segi lima",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B7-Q9",
+          "soalan": "Berapakah garis simetri bagi segi empat sama?",
+          "jawapan": "4",
+          "tahap": "Sukar",
+          "markah": 1
+        },
+        {
+          "id": "T2-B7-Q10",
+          "soalan": "Berapakah garis simetri bagi bulatan?",
+          "jawapan": "tak terhingga",
+          "tahap": "Sukar",
+          "markah": 1
+        },
+        {
+          "id": "T2-B7-Q11",
+          "soalan": "Namakan bentuk 3D yang mempunyai tapak segi tiga dan 3 permukaan segi tiga.",
+          "jawapan": "piramid segi tiga",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B7-Q12",
+          "soalan": "Berapakah bucu bagi piramid segi empat?",
+          "jawapan": "5 bucu",
+          "tahap": "Sukar",
+          "markah": 1
+        },
+        {
+          "id": "T2-B7-Q13",
+          "soalan": "Apakah beza antara kubus dan kuboid?",
+          "jawapan": "Kubus mempunyai 6 permukaan segi empat sama yang sama saiz, kuboid mempunyai permukaan segi empat tepat yang berbeza saiz",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B7-Q14",
+          "soalan": "Lengkapkan corak: bulatan, bulatan, segi tiga, bulatan, bulatan, ___",
+          "jawapan": "segi tiga",
+          "tahap": "Sederhana",
+          "markah": 2
+        }
+      ]
+    },
+    "bab8_pengurusan_data": {
+      "tajuk": "Pengurusan Data",
+      "topik": [
+        "Mengumpul dan menyusun data",
+        "Membaca dan membina piktograf",
+        "Carta palang",
+        "Menafsir data"
+      ],
+      "soalan": [
+        {
+          "id": "T2-B8-Q1",
+          "soalan": "Dalam satu kelas, 15 orang murid suka warna merah, 12 orang suka warna biru, 8 orang suka warna hijau, dan 10 orang suka warna kuning. Berapakah jumlah murid?",
+          "jawapan": "45 orang",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B8-Q2",
+          "soalan": "Berdasarkan soalan 1, warna apakah yang paling digemari?",
+          "jawapan": "merah",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B8-Q3",
+          "soalan": "Berdasarkan soalan 1, berapakah beza bilangan murid yang suka warna merah dan hijau?",
+          "jawapan": "7 orang",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B8-Q4",
+          "soalan": "Dalam satu tinjauan, 20 orang murid suka makan nasi lemak, 15 orang suka roti canai, 12 orang suka mee goreng, dan 8 orang suka nasi goreng. Berapakah jumlah murid?",
+          "jawapan": "55 orang",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B8-Q5",
+          "soalan": "Berdasarkan soalan 4, makanan apakah yang paling kurang digemari?",
+          "jawapan": "nasi goreng",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B8-Q6",
+          "soalan": "Berdasarkan soalan 4, berapakah lebih ramai murid yang suka nasi lemak berbanding mee goreng?",
+          "jawapan": "8 orang",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B8-Q7",
+          "soalan": "Dalam satu piktograf, setiap gambar buku mewakili 5 orang murid. Jika terdapat 6 gambar buku, berapakah murid yang diwakili?",
+          "jawapan": "30 orang",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B8-Q8",
+          "soalan": "Ali mengutip 25 biji batu, Siti 18 biji, Abu 12 biji, dan Mei Ling 20 biji. Siapakah yang mengutip paling sedikit?",
+          "jawapan": "Abu",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B8-Q9",
+          "soalan": "Berdasarkan soalan 8, berapakah jumlah biji batu yang dikutip oleh keempat-empat mereka?",
+          "jawapan": "75 biji",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B8-Q10",
+          "soalan": "Dalam satu carta palang, bilangan murid yang naik bas ialah 15, naik kereta 25, dan berjalan kaki 10. Berapakah jumlah murid?",
+          "jawapan": "50 orang",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B8-Q11",
+          "soalan": "Berdasarkan soalan 10, berapakah lebih ramai murid yang naik kereta berbanding berjalan kaki?",
+          "jawapan": "15 orang",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B8-Q12",
+          "soalan": "Dalam satu kelas, 8 orang mendapat A, 12 orang mendapat B, 6 orang mendapat C, dan 4 orang mendapat D. Berapakah jumlah murid?",
+          "jawapan": "30 orang",
+          "tahap": "Mudah",
+          "markah": 1
+        },
+        {
+          "id": "T2-B8-Q13",
+          "soalan": "Berdasarkan soalan 12, berapakah peratusan murid yang mendapat A?",
+          "jawapan": "26.67% atau 8/30",
+          "tahap": "Sukar",
+          "markah": 2
+        },
+        {
+          "id": "T2-B8-Q14",
+          "soalan": "Dalam satu piktograf, setiap gambar bintang mewakili 3 orang. Berapakah gambar bintang yang diperlukan untuk mewakili 21 orang?",
+          "jawapan": "7 gambar",
+          "tahap": "Sederhana",
+          "markah": 2
+        },
+        {
+          "id": "T2-B8-Q15",
+          "soalan": "Jumlah jualan kedai: Isnin RM100, Selasa RM150, Rabu RM120, Khamis RM180, Jumaat RM200. Pada hari manakah jualan paling tinggi?",
+          "jawapan": "Jumaat",
+          "tahap": "Mudah",
+          "markah": 1
+        }
+      ]
+    }
+  }
+}

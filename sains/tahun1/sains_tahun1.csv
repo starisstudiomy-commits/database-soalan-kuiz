@@ -1,0 +1,187 @@
+id,tahun,bab,topik,jenis_soalan,soalan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,jawapan,penerangan
+1,1,1,Kemahiran Saintifik,MCQ,Kemahiran saintifik yang pertama kali digunakan sebelum menjalankan eksperimen ialah...,Memerhati,Membuat inferens,Membuat hipotesis,Mengukur,Memerhati,Kemahiran memerhati adalah asas dalam sains di mana kita menggunakan deria untuk mengumpul maklumat tentang sesuatu objek atau fenomena.
+2,1,1,Kemahiran Saintifik,MCQ,Deria manakah yang digunakan untuk mengetahui bau sesuatu objek?,Deria penglihatan,Deria pendengaran,Deria penciuman,Deria sentuhan,Deria penciuman,Deria penciuman terletak di hidung dan digunakan untuk mengesan bau.
+3,1,1,Kemahiran Saintifik,MCQ,Alat yang sesuai untuk mengukur jisim objek ialah...,Pembaris,Meter pita,Neraca,Termometer,Neraca,Neraca digunakan untuk mengukur jisim sesuatu objek.
+4,1,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah BUKAN kemahiran proses sains?,Membuat inferens,Mengelas,Bermain,Mengukur,Bermain,Bermain bukan kemahiran proses sains. Kemahiran proses sains termasuk memerhati, mengukur, mengelas dan membuat inferens.
+5,1,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah deria yang digunakan untuk melihat?,Deria sentuhan,Deria penglihatan,Deria penciuman,Deria rasa,Deria penglihatan,Deria penglihatan terletak di mata dan digunakan untuk melihat.
+6,1,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah alat pengukur panjang?,Neraca,Termometer,Pembaris,Jam randik,Pembaris,Pembaris digunakan untuk mengukur panjang sesuatu objek.
+7,1,1,Kemahiran Saintifik,MCQ,Kita menggunakan deria sentuhan untuk mengetahui...,Warna objek,Suhu dan tekstur objek,Bau objek,Bunyi objek,Suhu dan tekstur objek,Deria sentuhan pada kulit dapat mengesan suhu dan tekstur sesuatu objek.
+8,1,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah alat untuk mengukur suhu?,Neraca,Pembaris,Termometer,Meter pita,Termometer,Termometer digunakan untuk mengukur suhu.
+9,1,1,Kemahiran Saintifik,MCQ,Aktiviti mengasingkan objek mengikut ciri tertentu dipanggil...,Mengukur,Mengelas,Memerhati,Membuat hipotesis,Mengelas,Mengelas ialah aktiviti mengasingkan atau mengumpulkan objek mengikut ciri-ciri tertentu seperti saiz warna atau bentuk.
+10,1,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah deria yang digunakan untuk mendengar?,Deria pendengaran,Deria penglihatan,Deria sentuhan,Deria penciuman,Deria pendengaran,Deria pendengaran terletak di telinga dan digunakan untuk mendengar bunyi.
+11,1,1,Kemahiran Saintifik,BP,Kita menggunakan mata untuk mendengar bunyi.,Benar,Palsu,,,Palsu,Kita menggunakan telinga untuk mendengar bunyi bukan mata.
+12,1,1,Kemahiran Saintifik,BP,Neraca digunakan untuk mengukur jisim objek.,Benar,Palsu,,,Benar,Neraca ialah alat yang digunakan untuk mengukur jisim sesuatu objek.
+13,1,1,Kemahiran Saintifik,BP,Deria penciuman terletak di hidung.,Benar,Palsu,,,Benar,Deria penciuman terletak di rongga hidung dan digunakan untuk mengesan bau.
+14,1,1,Kemahiran Saintifik,BP,Kemahiran membuat inferens bermaksud membuat kesimpulan berdasarkan pemerhatian.,Benar,Palsu,,,Benar,Membuat inferens ialah membuat kesimpulan atau tafsiran berdasarkan pemerhatian yang dibuat.
+15,1,1,Kemahiran Saintifik,BP,Termometer digunakan untuk mengukur panjang.,Benar,Palsu,,,Palsu,Termometer digunakan untuk mengukur suhu. Pembaris atau meter pita digunakan untuk mengukur panjang.
+16,1,1,Kemahiran Saintifik,ITK,Antara lima deria deria yang terletak di telinga ialah deria ______.,pendengaran,,,,pendengaran,Deria pendengaran terletak di telinga dan digunakan untuk mendengar bunyi.
+17,1,1,Kemahiran Saintifik,ITK,Alat yang digunakan untuk mengukur suhu badan ialah ______.,termometer,,,,termometer,Termometer ialah alat yang digunakan untuk mengukur suhu termasuk suhu badan.
+18,1,1,Kemahiran Saintifik,ITK,Kemahiran mengasingkan objek mengikut ciri tertentu dipanggil ______.,mengelas,,,,mengelas,Mengelas ialah kemahiran mengasingkan atau mengelompokkan objek mengikut ciri seperti saiz warna atau bentuk.
+19,1,1,Kemahiran Saintifik,ITK,Deria yang digunakan untuk merasai sesuatu objek ialah deria ______.,rasa,,,,rasa,Deria rasa terletak di lidah dan digunakan untuk merasai makanan dan minuman.
+20,1,1,Kemahiran Saintifik,ITK,Alat yang digunakan untuk mengukur jisim objek dipanggil ______.,neraca,,,,neraca,Neraca ialah alat yang digunakan untuk mengukur jisim sesuatu objek.
+21,1,2,Haiwan,MCQ,Haiwan manakah yang hidup di air?,Kucing,Ikan,Ayam,Arnab,Ikan,Ikan ialah haiwan yang hidup di air dan bernafas melalui insang.
+22,1,2,Haiwan,MCQ,Haiwan manakah yang mempunyai paruh?,Kucing,Ayam,Kucing,Ayam,Ayam mempunyai paruh untuk makan dan minum.
+23,1,2,Haiwan,MCQ,Antara berikut yang manakah haiwan darat?,Ikan,Gajah,Itik,Ayam,Gajah,Gajah ialah haiwan darat yang besar dan hidup di darat.
+24,1,2,Haiwan,MCQ,Haiwan manakah yang boleh terbang?,Kucing,Burung helang,Ikan,Gajah,Burung helang,Burung helang mempunyai sayap dan boleh terbang di udara.
+25,1,2,Haiwan,MCQ,Haiwan manakah yang hidup di darat dan di air?,Ikan,Katak,Burung,Kucing,Katak,Katak ialah haiwan amfibia yang boleh hidup di darat dan di air.
+26,1,2,Haiwan,MCQ,Antara berikut yang manakah haiwan herbivor?,Harimau,Rumput,Arnab,Kucing,Arnab,Arnab ialah haiwan herbivor yang makan tumbuhan sahaja.
+27,1,2,Haiwan,MCQ,Haiwan manakah yang makan daging sahaja?,Arnab,Harimau,Kambing,Lembu,Harimau,Harimau ialah haiwan karnivor yang makan daging sahaja.
+28,1,2,Haiwan,MCQ,Haiwan manakah yang makan tumbuhan dan daging?,Harimau,Ayam,Kucing,Arnab,Ayam,Ayam ialah haiwan omnivor yang makan tumbuhan dan juga haiwan kecil.
+29,1,2,Haiwan,MCQ,Bahagian badan ikan yang digunakan untuk bernafas ialah...,Paru-paru,Insang,Hidung,Kulit,Insang,Ikan bernafas menggunakan insang untuk menyerap oksigen dari air.
+30,1,2,Haiwan,MCQ,Haiwan manakah yang mempunyai empat kaki?,Ayam,Ikan,Kucing,Ular,Kucing,Kucing ialah haiwan yang mempunyai empat kaki.
+31,1,2,Haiwan,MCQ,Haiwan manakah yang hidup di dalam tanah?,Burung,Cacing,Ikan,Kucing,Cacing,Cacing hidup di dalam tanah dan membantu menyuburkan tanah.
+32,1,2,Haiwan,MCQ,Antara berikut yang manakah haiwan yang mempunyai sayap?,Kucing,Burung,Ikan,Ular,Burung,Burung mempunyai sayap yang membolehkan ia terbang.
+33,1,2,Haiwan,MCQ,Haiwan manakah yang tidak mempunyai kaki?,Kucing,Ular,Ayam,Katak,Ular,Ular ialah haiwan reptilia yang tidak mempunyai kaki dan bergerak dengan merayap.
+34,1,2,Haiwan,MCQ,Haiwan manakah yang hidup di kutub utara?,Gajah,Penguin,Harimau,Arnab,Penguin,Penguin hidup di kawasan sejuk seperti kutub selatan.
+35,1,2,Haiwan,MCQ,Haiwan manakah yang mempunyai belalai?,Kucing,Gajah,Ayam,Ikan,Gajah,Gajah mempunyai belalai yang panjang untuk makan dan minum.
+36,1,2,Haiwan,BP,Ikan bernafas menggunakan paru-paru.,Benar,Palsu,,,Palsu,Ikan bernafas menggunakan insang bukan paru-paru.
+37,1,2,Haiwan,BP,Burung mempunyai sayap untuk terbang.,Benar,Palsu,,,Benar,Burung mempunyai sayap yang membolehkan ia terbang di udara.
+38,1,2,Haiwan,BP,Kucing ialah haiwan herbivor.,Benar,Palsu,,,Palsu,Kucing ialah haiwan karnivor yang makan daging bukan herbivor.
+39,1,2,Haiwan,BP,Katak boleh hidup di darat dan di air.,Benar,Palsu,,,Benar,Katak ialah haiwan amfibia yang boleh hidup di darat dan di air.
+40,1,2,Haiwan,BP,Ular mempunyai empat kaki.,Benar,Palsu,,,Palsu,Ular tidak mempunyai kaki. Ia bergerak dengan merayap.
+41,1,2,Haiwan,BP,Harimau ialah haiwan karnivor.,Benar,Palsu,,,Benar,Harimau ialah haiwan karnivor yang makan daging sahaja.
+42,1,2,Haiwan,ITK,Haiwan yang makan tumbuhan sahaja dipanggil haiwan ______.,herbivor,,,,herbivor,Haiwan herbivor ialah haiwan yang makan tumbuhan sahaja seperti rumput dan daun.
+43,1,2,Haiwan,ITK,Haiwan yang makan daging sahaja dipanggil haiwan ______.,karnivor,,,,karnivor,Haiwan karnivor ialah haiwan yang makan daging sahaja seperti harimau dan singa.
+44,1,2,Haiwan,ITK,Insang digunakan oleh ikan untuk ______.,bernafas,,,,bernafas,Ikan menggunakan insang untuk bernafas dengan menyerap oksigen dari air.
+45,1,2,Haiwan,ITK,Haiwan yang boleh hidup di darat dan di air dipanggil haiwan ______.,amfibia,,,,amfibia,Haiwan amfibia seperti katak boleh hidup di darat dan di air.
+46,1,2,Haiwan,ITK,Bahagian badan burung yang digunakan untuk makan ialah ______.,paruh,,,,paruh,Burung menggunakan paruh untuk makan minum dan membersihkan bulu.
+47,1,2,Haiwan,ITK,Haiwan yang makan tumbuhan dan daging dipanggil haiwan ______.,omnivor,,,,omnivor,Haiwan omnivor makan kedua-dua tumbuhan dan daging seperti ayam dan manusia.
+48,1,3,Tumbuhan,MCQ,Bahagian tumbuhan yang menyerap air dari tanah ialah...,Daun,Akar,Batang,Bunga,Akar,Akar menyerap air dan garam mineral dari tanah untuk kegunaan tumbuhan.
+49,1,3,Tumbuhan,MCQ,Bahagian tumbuhan yang membuat makanan melalui fotosintesis ialah...,Akar,Batang,Daun,Bunga,Daun,Daun membuat makanan melalui proses fotosintesis dengan menggunakan cahaya matahari.
+50,1,3,Tumbuhan,MCQ,Bahagian tumbuhan yang menghasilkan biji benih ialah...,Daun,Akar,Batang,Bunga,Bunga,Bunga menghasilkan biji benih selepas proses pendebungaan.
+51,1,3,Tumbuhan,MCQ,Akar tumbuhan berfungsi untuk...,Membuat makanan,Menyerap air dari tanah,Menghasilkan bunga,Menghasilkan biji benih,Menyerap air dari tanah,Akar menyerap air dan garam mineral dari tanah untuk kegunaan tumbuhan.
+52,1,3,Tumbuhan,MCQ,Batang tumbuhan berfungsi untuk...,Menyerap air,Mengangkut air dan makanan,Menghasilkan biji benih,Melakukan fotosintesis,Mengangkut air dan makanan,Batang mengangkut air dan makanan dari akar ke daun dan bahagian lain.
+53,1,3,Tumbuhan,MCQ,Bahagian tumbuhan yang cantik dan berwarna-warni ialah...,Akar,Batang,Daun,Bunga,Bunga,Bunga ialah bahagian tumbuhan yang cantik dan berwarna-warni untuk menarik serangga.
+54,1,3,Tumbuhan,MCQ,Tumbuhan membuat makanan melalui proses...,Respirasi,Fotosintesis,Pencernaan,Pernafasan,Fotosintesis,Tumbuhan membuat makanan melalui proses fotosintesis dengan menggunakan cahaya matahari air dan karbon dioksida.
+55,1,3,Tumbuhan,MCQ,Biji benih terdapat di dalam...,Akar,Batang,Daun,Buah,Buah,Buah mengandungi biji benih yang boleh ditanam untuk menghasilkan tumbuhan baru.
+56,1,3,Tumbuhan,MCQ,Antara berikut yang manakah BUKAN bahagian tumbuhan?,Akar,Batang,Daun,Tanah,Tanah,Tanah bukan bahagian tumbuhan. Bahagian tumbuhan termasuk akar batang daun bunga dan buah.
+57,1,3,Tumbuhan,MCQ,Tumbuhan memerlukan semua berikut KECUALI...,Air,Cahaya matahari,Batu,Karbon dioksida,Batu,Tumbuhan memerlukan air cahaya matahari dan karbon dioksida untuk membuat makanan.
+58,1,3,Tumbuhan,MCQ,Bahagian tumbuhan yang menyokong keseluruhan tumbuhan ialah...,Akar,Batang,Daun,Bunga,Batang,Batang menyokong keseluruhan tumbuhan dan mengangkut air serta makanan.
+59,1,3,Tumbuhan,MCQ,Tumbuhan yang boleh dimakan bahagian akarnya ialah...,Bayam,Lobak merah,Padi,Kangkung,Lobak merah,Lobak merah ialah tumbuhan yang boleh dimakan bahagian akarnya.
+60,1,3,Tumbuhan,MCQ,Tumbuhan yang boleh dimakan bahagian daunnya ialah...,Lobak merah,Bayam,Kentang,Tebu,Bayam,Bayam ialah tumbuhan yang boleh dimakan bahagian daunnya.
+61,1,3,Tumbuhan,BP,Akar tumbuhan menyerap air dari tanah.,Benar,Palsu,,,Benar,Akar berfungsi menyerap air dan garam mineral dari tanah.
+62,1,3,Tumbuhan,BP,Daun membuat makanan melalui proses fotosintesis.,Benar,Palsu,,,Benar,Daun membuat makanan melalui proses fotosintesis dengan menggunakan cahaya matahari.
+63,1,3,Tumbuhan,BP,Batang tumbuhan mengangkut air dari akar ke daun.,Benar,Palsu,,,Benar,Batang berfungsi mengangkut air dan makanan dari akar ke daun dan bahagian lain.
+64,1,3,Tumbuhan,BP,Bunga menghasilkan daun.,Benar,Palsu,,,Palsu,Bunga menghasilkan biji benih bukan daun.
+65,1,3,Tumbuhan,BP,Tumbuhan memerlukan cahaya matahari untuk membuat makanan.,Benar,Palsu,,,Benar,Tumbuhan memerlukan cahaya matahari untuk proses fotosintesis.
+66,1,3,Tumbuhan,BP,Buah mengandungi biji benih.,Benar,Palsu,,,Benar,Buah mengandungi biji benih yang boleh ditanam untuk menghasilkan tumbuhan baru.
+67,1,3,Tumbuhan,ITK,Bahagian tumbuhan yang menyerap air dari tanah ialah ______.,akar,,,,akar,Akar menyerap air dan garam mineral dari tanah.
+68,1,3,Tumbuhan,ITK,Tumbuhan membuat makanan melalui proses ______.,fotosintesis,,,,fotosintesis,Fotosintesis ialah proses tumbuhan membuat makanan dengan menggunakan cahaya matahari air dan karbon dioksida.
+69,1,3,Tumbuhan,ITK,Bahagian tumbuhan yang mengangkut air dan makanan ialah ______.,batang,,,,batang,Batang mengangkut air dan makanan dari akar ke daun dan bahagian lain.
+70,1,3,Tumbuhan,ITK,Bahagian tumbuhan yang menghasilkan biji benih ialah ______.,bunga,,,,bunga,Bunga menghasilkan biji benih selepas proses pendebungaan.
+71,1,3,Tumbuhan,ITK,Tumbuhan memerlukan air ______ matahari dan karbon dioksida untuk fotosintesis.,cahaya,,,,cahaya,Tumbuhan memerlukan cahaya matahari untuk proses fotosintesis.
+72,1,3,Tumbuhan,ITK,Bahagian tumbuhan yang boleh dimakan bagi lobak merah ialah ______.,akar,,,,akar,Lobak merah boleh dimakan bahagian akarnya.
+73,1,4,Manusia (Deria),MCQ,Berapakah deria yang dimiliki oleh manusia?,3,4,5,6,5,Manusia mempunyai lima deria iaitu penglihatan pendengaran penciuman sentuhan dan rasa.
+74,1,4,Manusia (Deria),MCQ,Deria yang terletak di mata ialah...,Deria pendengaran,Deria penglihatan,Deria penciuman,Deria sentuhan,Deria penglihatan,Deria penglihatan terletak di mata dan digunakan untuk melihat.
+75,1,4,Manusia (Deria),MCQ,Deria yang terletak di telinga ialah...,Deria penglihatan,Deria pendengaran,Deria penciuman,Deria rasa,Deria pendengaran,Deria pendengaran terletak di telinga dan digunakan untuk mendengar.
+76,1,4,Manusia (Deria),MCQ,Deria yang terletak di hidung ialah...,Deria penglihatan,Deria pendengaran,Deria penciuman,Deria sentuhan,Deria penciuman,Deria penciuman terletak di hidung dan digunakan untuk mengesan bau.
+77,1,4,Manusia (Deria),MCQ,Deria yang terletak di lidah ialah...,Deria penglihatan,Deria pendengaran,Deria penciuman,Deria rasa,Deria rasa,Deria rasa terletak di lidah dan digunakan untuk merasai makanan.
+78,1,4,Manusia (Deria),MCQ,Deria yang terletak di kulit ialah...,Deria penglihatan,Deria pendengaran,Deria penciuman,Deria sentuhan,Deria sentuhan,Deria sentuhan terletak di kulit dan digunakan untuk merasai sentuhan suhu dan kesakitan.
+79,1,4,Manusia (Deria),MCQ,Kita menggunakan deria ______ untuk melihat bentuk dan warna objek.,pendengaran,penglihatan,penciuman,sentuhan,penglihatan,Deria penglihatan membolehkan kita melihat bentuk warna saiz dan jarak objek.
+80,1,4,Manusia (Deria),MCQ,Kita menggunakan deria ______ untuk mendengar bunyi loceng.,penglihatan,pendengaran,penciuman,sentuhan,pendengaran,Deria pendengaran membolehkan kita mendengar pelbagai jenis bunyi.
+81,1,4,Manusia (Deria),MCQ,Antara berikut yang manakah BUKAN deria manusia?,Deria penglihatan,Deria pendengaran,Deria terbang,Deria sentuhan,Deria terbang,Manusia tidak mempunyai deria terbang. Lima deria manusia ialah penglihatan pendengaran penciuman sentuhan dan rasa.
+82,1,4,Manusia (Deria),MCQ,Kita perlu menjaga kebersihan deria kerana...,Untuk kelihatan cantik,Untuk kesihatan dan keselamatan,Untuk menjadi pandai,Untuk menjadi kuat,Untuk kesihatan dan keselamatan,Kita perlu menjaga kebersihan deria untuk memastikan deria berfungsi dengan baik dan mengelakkan penyakit.
+83,1,4,Manusia (Deria),MCQ,Antara berikut yang manakah cara menjaga kebersihan mata?,Membaca di tempat gelap,Menggosok mata dengan tangan kotor,Membaca di tempat yang cukup cahaya,Menonton TV terlalu dekat,Membaca di tempat yang cukup cahaya,Membaca di tempat yang cukup cahaya membantu menjaga kesihatan mata.
+84,1,4,Manusia (Deria),MCQ,Rasa manis dikesan oleh deria...,Penglihatan,Pendengaran,Penciuman,Rasa,Rasa,Lidah mengesan pelbagai rasa termasuk manis masin masam pahit dan umami.
+85,1,4,Manusia (Deria),BP,Manusia mempunyai lima deria.,Benar,Palsu,,,Benar,Manusia mempunyai lima deria iaitu penglihatan pendengaran penciuman sentuhan dan rasa.
+86,1,4,Manusia (Deria),BP,Deria penglihatan terletak di telinga.,Benar,Palsu,,,Palsu,Deria penglihatan terletak di mata bukan di telinga.
+87,1,4,Manusia (Deria),BP,Deria rasa terletak di lidah.,Benar,Palsu,,,Benar,Deria rasa terletak di lidah dan digunakan untuk merasai makanan.
+88,1,4,Manusia (Deria),BP,Kita menggunakan kulit untuk mengesan suhu.,Benar,Palsu,,,Benar,Kulit mempunyai deria sentuhan yang dapat mengesan suhu panas dan sejuk.
+89,1,4,Manusia (Deria),BP,Membaca di tempat gelap baik untuk mata.,Benar,Palsu,,,Palsu,Membaca di tempat gelap boleh merosakkan mata. Kita perlu membaca di tempat yang cukup cahaya.
+90,1,4,Manusia (Deria),BP,Deria penciuman digunakan untuk mengesan bau.,Benar,Palsu,,,Benar,Deria penciuman terletak di hidung dan digunakan untuk mengesan bau.
+91,1,4,Manusia (Deria),ITK,Manusia mempunyai ______ deria.,lima,,,,lima,Manusia mempunyai lima deria iaitu penglihatan pendengaran penciuman sentuhan dan rasa.
+92,1,4,Manusia (Deria),ITK,Deria yang terletak di mata ialah deria ______.,penglihatan,,,,penglihatan,Deria penglihatan terletak di mata dan digunakan untuk melihat.
+93,1,4,Manusia (Deria),ITK,Deria yang terletak di kulit ialah deria ______.,sentuhan,,,,sentuhan,Deria sentuhan terletak di kulit dan digunakan untuk merasai sentuhan suhu dan kesakitan.
+94,1,4,Manusia (Deria),ITK,Kita perlu membaca di tempat yang cukup ______ untuk menjaga mata.,cahaya,,,,cahaya,Membaca di tempat yang cukup cahaya membantu menjaga kesihatan mata.
+95,1,4,Manusia (Deria),ITK,Deria ______ digunakan untuk mendengar bunyi.,pendengaran,,,,pendengaran,Deria pendengaran terletak di telinga dan digunakan untuk mendengar bunyi.
+96,1,4,Manusia (Deria),ITK,Lidah dapat mengesan rasa ______ masin masam pahit dan umami.,manis,,,,manis,Lidah dapat mengesan lima rasa asas iaitu manis masin masam pahit dan umami.
+97,1,5,Benda,MCQ,Antara berikut yang manakah ciri-ciri benda?,Warna dan bentuk sahaja,Saiz dan tekstur sahaja,Warna saiz bentuk dan tekstur,Bau sahaja,Warna saiz bentuk dan tekstur,Benda boleh dikenal pasti melalui ciri-ciri seperti warna saiz bentuk dan tekstur.
+98,1,5,Benda,MCQ,Benda yang kecil boleh menjadi besar apabila...,Dipanaskan,Disejukkan,Diletakkan,Dibuang,Dipanaskan,Benda yang kecil boleh menjadi besar apabila dipanaskan kerana haba menyebabkan benda mengembang.
+99,1,5,Benda,MCQ,Antara berikut yang manakah contoh benda keras?,Kapas,Batu,Air,Susu,Batu,Batu ialah contoh benda yang keras dan tidak mudah berubah bentuk.
+100,1,5,Benda,MCQ,Antara berikut yang manakah contoh benda lembut?,Batu,Kapas,Besi,Kayu,Kapas,Kapas ialah contoh benda yang lembut dan mudah ditekan.
+101,1,5,Benda,MCQ,Benda boleh dikelaskan mengikut semua berikut KECUALI...,Warna,Saiz,Bentuk,Harga,Harga,Benda dikelaskan mengikut ciri fizikal seperti warna saiz bentuk dan tekstur bukan harga.
+102,1,5,Benda,MCQ,Antara berikut yang manakah benda berbentuk sfera?,Kotak,Bola,Pembaris,Buku,Bola,Bola ialah contoh benda yang berbentuk sfera atau bulat.
+103,1,5,Benda,MCQ,Antara berikut yang manakah benda berbentuk kubus?,Bola,Kotak,Bekas air,Balloon,Kotak,Kotak ialah contoh benda yang berbentuk kubus.
+104,1,5,Benda,MCQ,Benda yang telus membolehkan ______ melaluinya.,air,cahaya,udara,bunyi,cahaya,Benda telus membolehkan cahaya melaluinya seperti kaca dan air jernih.
+105,1,5,Benda,MCQ,Antara berikut yang manakah benda yang telus?,Kayu,Kaca,Batu,Besi,Kaca,Kaca ialah benda yang telus dan membolehkan cahaya melaluinya.
+106,1,5,Benda,MCQ,Benda yang keras dan tidak telus dipanggil...,Lutsinar,Legap,Transparan,Lembut,Legap,Benda legap tidak membolehkan cahaya melaluinya seperti kayu dan batu.
+107,1,5,Benda,MCQ,Antara berikut yang manakah benda yang boleh ditarik oleh magnet?,Kayu,Besi,Plastik,Kain,Besi,Besi ialah bahan yang boleh ditarik oleh magnet.
+108,1,5,Benda,MCQ,Antara berikut yang manakah BUKAN ciri benda yang boleh diperhatikan?,Warna,Saiz,Bau,Harga,Harga,Harga bukan ciri fizikal benda yang boleh diperhatikan melalui deria.
+109,1,5,Benda,BP,Benda boleh dikelaskan mengikut warna saiz dan bentuk.,Benar,Palsu,,,Benar,Benda boleh dikelaskan mengikut ciri fizikal seperti warna saiz bentuk dan tekstur.
+110,1,5,Benda,BP,Bola berbentuk kubus.,Benar,Palsu,,,Palsu,Bola berbentuk sfera atau bulat bukan kubus.
+111,1,5,Benda,BP,Kaca ialah benda yang telus.,Benar,Palsu,,,Benar,Kaca membolehkan cahaya melaluinya jadi ia ialah benda yang telus.
+112,1,5,Benda,BP,Kapas ialah benda yang keras.,Benar,Palsu,,,Palsu,Kapas ialah benda yang lembut bukan keras.
+113,1,5,Benda,BP,Besi boleh ditarik oleh magnet.,Benar,Palsu,,,Benar,Besi ialah bahan magnetik yang boleh ditarik oleh magnet.
+114,1,5,Benda,BP,Benda legap membolehkan cahaya melaluinya.,Benar,Palsu,,,Palsu,Benda legap tidak membolehkan cahaya melaluinya.
+115,1,5,Benda,ITK,Benda boleh dikelaskan mengikut warna saiz bentuk dan ______.,tekstur,,,,tekstur,Tekstur ialah ciri benda yang boleh dirasai melalui sentuhan seperti kasar licin lembut dan keras.
+116,1,5,Benda,ITK,Bola ialah benda yang berbentuk ______.,sfera,,,,sfera,Bola berbentuk sfera atau bulat.
+117,1,5,Benda,ITK,Kaca ialah benda yang ______ kerana membolehkan cahaya melaluinya.,telus,,,,telus,Benda telus membolehkan cahaya melaluinya seperti kaca dan air jernih.
+118,1,5,Benda,ITK,Benda yang tidak membolehkan cahaya melaluinya dipanggil ______.,legap,,,,legap,Benda legap seperti kayu dan batu tidak membolehkan cahaya melaluinya.
+119,1,5,Benda,ITK,Besi boleh ditarik oleh ______.,magnet,,,,magnet,Besi ialah bahan magnetik yang boleh ditarik oleh magnet.
+120,1,5,Benda,ITK,Kapas ialah benda yang ______.,lembut,,,,lembut,Kapas mempunyai tekstur yang lembut dan mudah ditekan.
+121,1,6,Bahan,MCQ,Antara berikut yang manakah bahan semula jadi?,Plastik,Kayu,Kaca,Nilon,Kayu,Kayu ialah bahan semula jadi yang berasal dari pokok.
+122,1,6,Bahan,MCQ,Antara berikut yang manakah bahan buatan?,Kayu,Batu,Plastik,Kapas,Plastik,Plastik ialah bahan buatan yang dihasilkan oleh manusia.
+123,1,6,Bahan,MCQ,Bahan semula jadi berasal dari...,Kilang,Tumbuhan haiwan dan bumi,Makmal,Kedai,Tumbuhan haiwan dan bumi,Bahan semula jadi berasal dari sumber alam seperti tumbuhan haiwan dan bumi.
+124,1,6,Bahan,MCQ,Antara berikut yang manakah bahan yang berasal dari haiwan?,Kayu,Kapas,Besi,Sutera,Sutera,Sutera ialah bahan yang berasal dari kepompong ulat sutera.
+125,1,6,Bahan,MCQ,Antara berikut yang manakah bahan yang berasal dari tumbuhan?,Besi,Kapas,Plastik,Nilon,Kapas,Kapas ialah bahan yang berasal dari tumbuhan kapas.
+126,1,6,Bahan,MCQ,Antara berikut yang manakah BUKAN bahan buatan?,Plastik,Nilon,Kaca,Kayu,Kayu,Kayu ialah bahan semula jadi bukan bahan buatan.
+127,1,6,Bahan,MCQ,Bahan buatan dibuat oleh...,Haiwan,Tumbuhan,Manusia,Batu,Manusia,Bahan buatan dibuat oleh manusia di kilang atau makmal.
+128,1,6,Bahan,MCQ,Antara berikut yang manakah contoh bahan logam?,Kayu,Besi,Kapas,Plastik,Besi,Besi ialah contoh bahan logam yang berasal dari bumi.
+129,1,6,Bahan,MCQ,Kertas dibuat dari...,Plastik,Kayu,Besi,Kapas,Kayu,Kertas dibuat dari kayu yang diproses di kilang.
+130,1,6,Bahan,MCQ,Antara berikut yang manakah bahan yang kalis air?,Kertas,Kain,Plastik,Kapas,Plastik,Plastik ialah bahan yang kalis air dan tidak menyerap air.
+131,1,6,Bahan,BP,Kayu ialah bahan semula jadi.,Benar,Palsu,,,Benar,Kayu berasal dari pokok dan merupakan bahan semula jadi.
+132,1,6,Bahan,BP,Plastik ialah bahan semula jadi.,Benar,Palsu,,,Palsu,Plastik ialah bahan buatan yang dibuat oleh manusia.
+133,1,6,Bahan,BP,Kapas berasal dari tumbuhan.,Benar,Palsu,,,Benar,Kapas ialah bahan semula jadi yang berasal dari tumbuhan kapas.
+134,1,6,Bahan,BP,Besi ialah bahan buatan.,Benar,Palsu,,,Palsu,Besi ialah bahan semula jadi yang berasal dari bumi.
+135,1,6,Bahan,BP,Sutera berasal dari haiwan.,Benar,Palsu,,,Benar,Sutera berasal dari kepompong ulat sutera.
+136,1,6,Bahan,BP,Kertas dibuat dari kayu.,Benar,Palsu,,,Benar,Kertas dibuat dari kayu yang diproses di kilang.
+137,1,6,Bahan,ITK,Kayu ialah bahan ______ kerana berasal dari pokok.,semula jadi,,,,semula jadi,Bahan semula jadi berasal dari sumber alam seperti tumbuhan haiwan dan bumi.
+138,1,6,Bahan,ITK,Plastik ialah bahan ______ kerana dibuat oleh manusia.,buatan,,,,buatan,Bahan buatan dibuat oleh manusia di kilang atau makmal.
+139,1,6,Bahan,ITK,Kapas berasal dari ______.,tumbuhan,,,,tumbuhan,Kapas ialah bahan semula jadi yang berasal dari tumbuhan kapas.
+140,1,6,Bahan,ITK,Sutera berasal dari ______.,haiwan,,,,haiwan,Sutera ialah bahan semula jadi yang berasal dari kepompong ulat sutera.
+141,1,6,Bahan,ITK,Besi ialah bahan ______ yang berasal dari bumi.,logam,,,,logam,Besi ialah contoh bahan logam yang berasal dari bumi.
+142,1,6,Bahan,ITK,Plastik ialah bahan yang ______ air kerana tidak menyerap air.,kalis,,,,kalis,Plastik kalis air dan tidak menyerap air.
+143,1,7,Tanah,MCQ,Tanah terdiri daripada semua berikut KECUALI...,Batu kecil,Humusb,Kaca,Air,Batu kecil,Humus ialah bahan organik yang terhasil dari reputan tumbuhan dan haiwan.
+144,1,7,Tanah,MCQ,Tanah liat mempunyai tekstur yang...,Kasar,Lembap dan melekit,Kering,Berbutir,Lembap dan melekit,Tanah liat mempunyai tekstur yang halus lembap dan melekit apabila basah.
+145,1,7,Tanah,MCQ,Antara berikut yang manakah jenis tanah?,Tanah liat,Tanah batu,Tanah api,Tanah angin,Tanah liat,Jenis-jenis tanah termasuk tanah liat tanah pasir dan tanah humus.
+146,1,7,Tanah,MCQ,Tanah pasir mempunyai tekstur yang...,Halus dan melekit,Berbutir kasar,Lembap,Melekit,Berbutir kasar,Tanah pasir mempunyai tekstur yang berbutir kasar dan tidak melekit.
+147,1,7,Tanah,MCQ,Tanah humus mengandungi banyak...,Batu,Bahan organik,Kaca,Logam,Bahan organik,Tanah humus mengandungi banyak bahan organik dari reputan tumbuhan dan haiwan.
+148,1,7,Tanah,MCQ,Tanah yang paling sesuai untuk menanam tumbuhan ialah...,Tanah liat,Tanah pasir,Tanah humus,Tanah batu,Tanah humus,Tanah humus paling sesuai untuk menanam tumbuhan kerana kaya dengan nutrien.
+149,1,7,Tanah,MCQ,Humus terhasil daripada...,Batu yang pecah,Reputan tumbuhan dan haiwan,Air hujan,Cahaya matahari,Reputan tumbuhan dan haiwan,Humus terhasil daripada reputan tumbuhan dan haiwan yang mati.
+150,1,7,Tanah,MCQ,Tanah liat sesuai untuk membuat...,Tanaman,Bunga pasu,Makanan,Pakaian,Bunga pasu,Tanah liat sesuai untuk membuat tembikar dan bunga pasu kerana teksturnya yang halus.
+151,1,7,Tanah,MCQ,Antara berikut yang manakah BUKAN jenis tanah?,Tanah liat,Tanah pasir,Tanah humus,Tanah api,Tanah api,Tanah api bukan jenis tanah. Jenis tanah termasuk tanah liat tanah pasir dan tanah humus.
+152,1,7,Tanah,MCQ,Tanah yang berbutir kasar dan tidak melekit ialah...,Tanah liat,Tanah pasir,Tanah humus,Tanah batu,Tanah pasir,Tanah pasir mempunyai tekstur berbutir kasar dan tidak melekit.
+153,1,7,Tanah,BP,Tanah humus kaya dengan nutrien.,Benar,Palsu,,,Benar,Tanah humus mengandungi banyak bahan organik dan nutrien yang baik untuk tumbuhan.
+154,1,7,Tanah,BP,Tanah liat sesuai untuk membuat tembikar.,Benar,Palsu,,,Benar,Tanah liat sesuai untuk membuat tembikar kerana teksturnya yang halus dan mudah dibentuk.
+155,1,7,Tanah,BP,Tanah pasir mempunyai tekstur yang halus dan melekit.,Benar,Palsu,,,Palsu,Tanah pasir mempunyai tekstur berbutir kasar dan tidak melekit.
+156,1,7,Tanah,BP,Humus terhasil dari reputan tumbuhan dan haiwan.,Benar,Palsu,,,Benar,Humus ialah bahan organik yang terhasil dari reputan tumbuhan dan haiwan yang mati.
+157,1,7,Tanah,BP,Tanah liat mempunyai tekstur yang berbutir kasar.,Benar,Palsu,,,Palsu,Tanah liat mempunyai tekstur yang halus dan melekit apabila basah.
+158,1,7,Tanah,BP,Tanah humus paling sesuai untuk menanam tumbuhan.,Benar,Palsu,,,Benar,Tanah humus kaya dengan nutrien dan sesuai untuk pertumbuhan tumbuhan.
+159,1,7,Tanah,ITK,Tanah yang berbutir kasar ialah tanah ______.,pasir,,,,pasir,Tanah pasir mempunyai tekstur berbutir kasar dan tidak melekit.
+160,1,7,Tanah,ITK,Tanah yang halus dan melekit ialah tanah ______.,liat,,,,liat,Tanah liat mempunyai tekstur halus dan melekit apabila basah.
+161,1,7,Tanah,ITK,Tanah yang kaya dengan nutrien ialah tanah ______.,humus,,,,humus,Tanah humus mengandungi banyak bahan organik dan nutrien.
+162,1,7,Tanah,ITK,Humus terhasil daripada reputan ______ dan haiwan.,tumbuhan,,,,tumbuhan,Humus terhasil daripada reputan tumbuhan dan haiwan yang mati.
+163,1,7,Tanah,ITK,Tanah liat sesuai untuk membuat ______.,tembikar,,,,tembikar,Tanah liat sesuai untuk membuat tembikar dan bunga pasu.
+164,1,7,Tanah,ITK,Tanah ______ paling sesuai untuk menanam tumbuhan.,humus,,,,humus,Tanah humus kaya dengan nutrien dan sesuai untuk pertumbuhan tumbuhan.
+165,1,8,Cuaca,MCQ,Antara berikut yang manakah jenis cuaca?,Cuaca panas,Cuaca hujan,Cuaca berawan,Semua di atas,Semua di atas,Cuaca boleh berubah-ubah seperti panas hujan berawan dan ribut.
+166,1,8,Cuaca,MCQ,Antara berikut yang manakah aktiviti yang sesuai dilakukan pada cuaca hujan?,Bermain layang-layang,Mengjemur pakaian,Membaca di dalam rumah,Berenang di pantai,Membaca di dalam rumah,Membaca di dalam rumah ialah aktiviti yang sesuai pada cuaca hujan.
+167,1,8,Cuaca,MCQ,Cuaca yang sesuai untuk bermain layang-layang ialah...,Hujan,Ribut,Panas dan berangin,Panas terik,Panas dan berangin,Cuaca panas dan berangin sesuai untuk bermain layang-layang.
+168,1,8,Cuaca,MCQ,Antara berikut yang manakah BUKAN jenis cuaca?,Panas,Hujan,Berawan,Gelap,Gelap,Gelap bukan jenis cuaca. Jenis cuaca termasuk panas hujan berawan dan ribut.
+169,1,8,Cuaca,MCQ,Antara berikut yang manakah aktiviti yang TIDAK sesuai pada cuaca panas terik?,Minum air,Mengjemur pakaian,Bermain di tengah panas,Berteduh,Bermain di tengah panas,Bermain di tengah panas terik boleh menyebabkan kepanasan melampau dan dehidrasi.
+170,1,8,Cuaca,MCQ,Awan hitam menandakan cuaca...,Panas,Hujan,Berawan,Cerah,Hujan,Awan hitam menandakan hujan akan turun.
+171,1,8,Cuaca,MCQ,Kita perlu minum banyak air pada cuaca ______ untuk mengelakkan dehidrasi.,hujan,panas,berawan,sejuk,panas,Kita perlu minum banyak air pada cuaca panas untuk mengelakkan dehidrasi atau kekurangan air dalam badan.
+172,1,8,Cuaca,MCQ,Antara berikut yang manakah tanda cuaca ribut?,Langit cerah,Awan hitam dan kilat,Matahari terik,Angin sepoi-sepoi,Awan hitam dan kilat,Cuaca ribut ditandai dengan awan hitam kilat dan petir.
+173,1,8,Cuaca,MCQ,Kita perlu ______ apabila cuaca ribut.,bermain di luar,berteduh di dalam rumah,bermain layang-layang,mengjemur pakaian,berteduh di dalam rumah,Kita perlu berteduh di dalam rumah semasa cuaca ribut untuk keselamatan.
+174,1,8,Cuaca,MCQ,Cuaca di Malaysia biasanya...,Salji,Panas dan hujan,Sejuk sepanjang tahun,Bersalji,Panas dan hujan,Malaysia mempunyai cuaca tropika yang panas dan hujan sepanjang tahun.
+175,1,8,Cuaca,BP,Cuaca boleh berubah-ubah dari semasa ke semasa.,Benar,Palsu,,,Benar,Cuaca boleh berubah-ubah seperti panas hujan berawan dan ribut.
+176,1,8,Cuaca,BP,Kita boleh bermain layang-layang semasa cuaca ribut.,Benar,Palsu,,,Palsu,Bermain layang-layang semasa ribut sangat berbahaya kerana risiko disambar petir.
+177,1,8,Cuaca,BP,Awan hitam menandakan hujan akan turun.,Benar,Palsu,,,Benar,Awan hitam menandakan bahawa hujan akan turun tidak lama lagi.
+178,1,8,Cuaca,BP,Kita perlu minum banyak air pada cuaca panas.,Benar,Palsu,,,Benar,Minum banyak air pada cuaca panas membantu mengelakkan dehidrasi.
+179,1,8,Cuaca,BP,Mengjemur pakaian sesuai dilakukan pada cuaca hujan.,Benar,Palsu,,,Palsu,Mengjemur pakaian sesuai dilakukan pada cuaca panas bukan hujan.
+180,1,8,Cuaca,BP,Cuaca di Malaysia ialah cuaca tropika.,Benar,Palsu,,,Benar,Malaysia mempunyai cuaca tropika yang panas dan hujan sepanjang tahun.
+181,1,8,Cuaca,ITK,Cuaca yang sesuai untuk bermain layang-layang ialah panas dan ______.,berangin,,,,berangin,Angin yang kuat membantu menerbangkan layang-layang.
+182,1,8,Cuaca,ITK,Awan ______ menandakan hujan akan turun.,hitam,,,,hitam,Awan hitam menandakan hujan akan turun tidak lama lagi.
+183,1,8,Cuaca,ITK,Kita perlu berteduh di dalam rumah semasa cuaca ______.,ribut,,,,ribut,Cuaca ribut berbahaya dan kita perlu berteduh di dalam rumah.
+184,1,8,Cuaca,ITK,Kita perlu minum banyak ______ pada cuaca panas.,air,,,,air,Minum banyak air pada cuaca panas membantu mengelakkan dehidrasi.
+185,1,8,Cuaca,ITK,Mengjemur pakaian sesuai dilakukan pada cuaca ______.,panas,,,,panas,Cuaca panas membantu pakaian cepat kering.
+186,1,8,Cuaca,ITK,Cuaca di Malaysia ialah cuaca ______.,tropika,,,,tropika,Malaysia mempunyai cuaca tropika yang panas dan hujan sepanjang tahun.

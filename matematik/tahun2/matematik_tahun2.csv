@@ -1,0 +1,140 @@
+Tahun,Bab,No_Soalan,Topik,Soalan,Jawapan,Tahap_Kesukaran,Markah
+2,"Nombor Bulat hingga 1000",T2-B1-Q1,"Baca dan tulis nombor","Tulis nombor 456 dalam perkataan.",empat ratus lima puluh enam,Mudah,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q2,"Baca dan tulis nombor","Tulis 'tujuh ratus lapan puluh sembilan' dalam angka.",789,Mudah,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q3,"Susun nombor","Susun nombor berikut dalam urutan menaik: 345, 123, 567, 234, 456","123, 234, 345, 456, 567",Sederhana,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q4,"Susun nombor","Susun nombor berikut dalam urutan menurun: 890, 654, 789, 432, 567","890, 789, 654, 567, 432",Sederhana,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q5,"Nilai tempat","Apakah nilai tempat bagi digit 5 dalam nombor 523?",ratus,Mudah,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q6,"Nilai tempat","Apakah nilai digit 7 dalam nombor 374?",70,Mudah,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q7,"Nilai tempat","Tulis 635 dalam bentuk nilai tempat.",6 ratus + 3 puluh + 5 sa = 600 + 30 + 5,Sederhana,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q8,"Bundarkan nombor","Bundarkan 247 kepada puluh terdekat.",250,Sederhana,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q9,"Bundarkan nombor","Bundarkan 683 kepada puluh terdekat.",680,Sederhana,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q10,"Bundarkan nombor","Bundarkan 456 kepada ratus terdekat.",500,Sukar,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q11,"Bundarkan nombor","Bundarkan 728 kepada ratus terdekat.",700,Sukar,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q12,"Nilai tempat","Lengkapkan: 4 ratus + 7 puluh + 2 sa = ___",472,Mudah,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q13,"Pola nombor","Kira secara lonjakan 5 bermula dari 125 hingga 175.","125, 130, 135, 140, 145, 150, 155, 160, 165, 170, 175",Sederhana,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q14,"Pola nombor","Kira secara lonjakan 100 bermula dari 100 hingga 1000.","100, 200, 300, 400, 500, 600, 700, 800, 900, 1000",Mudah,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q15,"Nombor ganjil/genap","Apakah nombor genap selepas 456?",458,Sederhana,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q16,"Nombor ganjil/genap","Apakah nombor ganjil sebelum 321?",319,Sederhana,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q17,"Bandingkan nombor","Bandingkan: 567 ___ 657 (isi dengan >, < atau =)",<,Mudah,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q18,"Bandingkan nombor","Bandingkan: 890 ___ 809 (isi dengan >, < atau =)",>,Sederhana,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q19,"Pola nombor","Lengkapkan pola nombor: 150, 200, 250, ___, ___","300, 350",Sederhana,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q20,"Pola nombor","Lengkapkan pola nombor: 900, 800, 700, ___, ___","600, 500",Sederhana,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q21,"Baca dan tulis nombor","Tulis nombor 1000 dalam perkataan.",seribu,Mudah,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q22,"Susun nombor","Apakah nombor terbesar yang boleh dibentuk menggunakan digit 3, 7, 2?",732,Sukar,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q23,"Susun nombor","Apakah nombor terkecil yang boleh dibentuk menggunakan digit 5, 1, 8?",158,Sukar,2
+2,"Nombor Bulat hingga 1000",T2-B1-Q24,"Susun nombor","Berapakah 100 lebih daripada 450?",550,Mudah,1
+2,"Nombor Bulat hingga 1000",T2-B1-Q25,"Susun nombor","Berapakah 100 kurang daripada 830?",730,Mudah,1
+2,"Operasi Asas Aritmetik",T2-B2-Q1,Tambah,125 + 234 = ?,359,Mudah,2
+2,"Operasi Asas Aritmetik",T2-B2-Q2,Tambah,456 + 378 = ?,834,Sederhana,2
+2,"Operasi Asas Aritmetik",T2-B2-Q3,Tambah,567 + 289 = ?,856,Sukar,2
+2,"Operasi Asas Aritmetik",T2-B2-Q4,"Masalah berayat","Sebuah sekolah mempunyai 345 orang murid lelaki dan 289 orang murid perempuan. Berapakah jumlah murid?",634 orang,Sederhana,3
+2,"Operasi Asas Aritmetik",T2-B2-Q5,Tolak,456 - 234 = ?,222,Mudah,2
+2,"Operasi Asas Aritmetik",T2-B2-Q6,Tolak,789 - 456 = ?,333,Sederhana,2
+2,"Operasi Asas Aritmetik",T2-B2-Q7,Tolak,600 - 347 = ?,253,Sukar,2
+2,"Operasi Asas Aritmetik",T2-B2-Q8,"Masalah berayat","Sebuah kedai mempunyai 500 biji epal. 234 biji telah dijual. Berapakah epal yang tinggal?",266 biji,Sederhana,3
+2,"Operasi Asas Aritmetik",T2-B2-Q9,Darab,6 x 4 = ?,24,Mudah,1
+2,"Operasi Asas Aritmetik",T2-B2-Q10,Darab,7 x 8 = ?,56,Mudah,1
+2,"Operasi Asas Aritmetik",T2-B2-Q11,Darab,9 x 6 = ?,54,Sederhana,1
+2,"Operasi Asas Aritmetik",T2-B2-Q12,Darab,8 x 7 = ?,56,Sederhana,1
+2,"Operasi Asas Aritmetik",T2-B2-Q13,"Masalah berayat","Sebuah kotak mengandungi 6 pensel. Berapakah pensel dalam 8 kotak?",48 batang,Sederhana,2
+2,"Operasi Asas Aritmetik",T2-B2-Q14,Bahagi,24 / 6 = ?,4,Mudah,1
+2,"Operasi Asas Aritmetik",T2-B2-Q15,Bahagi,42 / 7 = ?,6,Mudah,1
+2,"Operasi Asas Aritmetik",T2-B2-Q16,Bahagi,56 / 8 = ?,7,Sederhana,1
+2,"Operasi Asas Aritmetik",T2-B2-Q17,"Masalah berayat","45 biji gula-gula dibahagikan sama rata kepada 9 orang kanak-kanak. Berapakah setiap seorang?",5 biji,Sederhana,2
+2,"Operasi Asas Aritmetik",T2-B2-Q18,"Operasi bercampur",150 + 250 - 100 = ?,300,Sederhana,2
+2,"Operasi Asas Aritmetik",T2-B2-Q19,"Operasi bercampur",500 - 200 + 150 = ?,450,Sederhana,2
+2,"Operasi Asas Aritmetik",T2-B2-Q20,"Operasi bercampur",5 x 6 + 30 = ?,60,Sukar,2
+2,"Operasi Asas Aritmetik",T2-B2-Q21,"Operasi bercampur",8 x 3 - 10 = ?,14,Sukar,2
+2,"Operasi Asas Aritmetik",T2-B2-Q22,"Masalah berayat","Ahmad ada 300 keping setem. Dia dapat 150 keping lagi daripada abangnya. Kemudian dia memberi 100 keping kepada adiknya. Berapakah setem Ahmad sekarang?",350 keping,Sukar,3
+2,"Operasi Asas Aritmetik",T2-B2-Q23,"Masalah berayat","Dalam sebuah bas ada 45 penumpang. Di hentian pertama, 12 orang turun dan 8 orang naik. Di hentian kedua, 15 orang turun dan 5 orang naik. Berapakah penumpang sekarang?",31 orang,Sukar,3
+2,"Operasi Asas Aritmetik",T2-B2-Q24,"Operasi bercampur",36 / 4 + 20 = ?,29,Sukar,2
+2,"Operasi Asas Aritmetik",T2-B2-Q25,"Masalah berayat","Sebuah kilang menghasilkan 120 biji roti setiap hari. Berapakah biji roti dalam 5 hari?",600 biji,Sederhana,2
+2,Pecahan,T2-B3-Q1,"Pengenalan pecahan","Tulis pecahan bagi 3 bahagian yang diwarnakan daripada 8 bahagian sama besar.",3/8,Mudah,1
+2,Pecahan,T2-B3-Q2,"Pengenalan pecahan","Sebuah pizza dibahagikan kepada 6 bahagian sama. Ali makan 2 bahagian. Tulis pecahan pizza yang dimakan.",2/6,Mudah,1
+2,Pecahan,T2-B3-Q3,"Pecahan setara","Tulis satu pecahan yang setara dengan 1/3.",2/6,Sederhana,1
+2,Pecahan,T2-B3-Q4,"Pecahan setara","Tulis satu pecahan yang setara dengan 2/4.",1/2,Sederhana,1
+2,Pecahan,T2-B3-Q5,"Bandingkan pecahan","Bandingkan: 3/5 ___ 2/5 (isi dengan >, < atau =)",>,Mudah,1
+2,Pecahan,T2-B3-Q6,"Bandingkan pecahan","Bandingkan: 1/6 ___ 1/3 (isi dengan >, < atau =)",<,Sederhana,1
+2,Pecahan,T2-B3-Q7,"Tambah pecahan","Hitungkan: 2/7 + 3/7 = ?",5/7,Sederhana,2
+2,Pecahan,T2-B3-Q8,"Tolak pecahan","Hitungkan: 5/8 - 2/8 = ?",3/8,Sederhana,2
+2,Pecahan,T2-B3-Q9,"Tambah pecahan","Hitungkan: 1/5 + 2/5 = ?",3/5,Mudah,2
+2,Pecahan,T2-B3-Q10,"Tolak pecahan","Hitungkan: 7/9 - 4/9 = ?",3/9,Sederhana,2
+2,Pecahan,T2-B3-Q11,"Pecahan daripada keseluruhan","Siti makan 1/4 daripada sebuah kek. Berapakah pecahan kek yang tinggal?",3/4,Sederhana,2
+2,Pecahan,T2-B3-Q12,"Pecahan daripada keseluruhan","Ahmad membaca 2/5 daripada sebuah buku. Berapakah pecahan buku yang belum dibaca?",3/5,Sederhana,2
+2,Pecahan,T2-B3-Q13,"Bandingkan pecahan","Bandingkan: 4/6 ___ 5/6 (isi dengan >, < atau =)",<,Mudah,1
+2,Pecahan,T2-B3-Q14,"Tambah pecahan","Hitungkan: 3/10 + 4/10 = ?",7/10,Mudah,2
+2,Pecahan,T2-B3-Q15,"Pecahan termudah","Daripada 12 biji epal, 4 biji telah rosak. Berapakah pecahan epal yang rosak dalam bentuk termudah?",1/3,Sukar,2
+2,Wang,T2-B4-Q1,"Nilai wang","Berapakah nilai 5 keping syiling 20 sen?",RM1.00,Mudah,1
+2,Wang,T2-B4-Q2,"Nilai wang","Berapakah nilai 10 keping syiling 10 sen?",RM1.00,Mudah,1
+2,Wang,T2-B4-Q3,"Tukaran wang","Tukarkan RM5 kepada sen.",500 sen,Mudah,1
+2,Wang,T2-B4-Q4,"Operasi wang","Ali mempunyai 3 keping wang RM1 dan 4 keping syiling 50 sen. Berapakah jumlah wangnya?",RM5.00,Sederhana,2
+2,Wang,T2-B4-Q5,"Masalah berayat","Siti membeli buku berharga RM3.50 dan pensel berharga RM1.20. Berapakah jumlah yang perlu dibayar?",RM4.70,Sederhana,2
+2,Wang,T2-B4-Q6,"Masalah berayat","Ahmad memberi RM10 untuk membeli barang berharga RM6.80. Berapakah baki wangnya?",RM3.20,Sukar,2
+2,Wang,T2-B4-Q7,"Operasi wang","Sebuah roti berharga RM2.50. Berapakah harga 3 biji roti?",RM7.50,Sederhana,2
+2,Wang,T2-B4-Q8,"Operasi wang","Kakak ada RM20. Adik ada RM15. Berapakah jumlah wang mereka?",RM35,Mudah,1
+2,Wang,T2-B4-Q9,"Masalah berayat","Sebuah mainan berharga RM12.90. Aisyah ada RM10. Berapakah lagi wang yang diperlukan?",RM2.90,Sukar,2
+2,Wang,T2-B4-Q10,"Masalah berayat","Ali menabung RM5 setiap minggu. Berapakah jumlah tabungannya selepas 4 minggu?",RM20,Sederhana,2
+2,Wang,T2-B4-Q11,"Operasi wang","Harga sekilo beras ialah RM15.50. Harga sekilo gula ialah RM2.80. Berapakah beza harga mereka?",RM12.70,Sukar,2
+2,Wang,T2-B4-Q12,"Operasi wang","Seorang murid mempunyai 2 keping RM5, 3 keping RM1, dan 5 keping syiling 20 sen. Berapakah jumlah wangnya?",RM14.00,Sukar,3
+2,Wang,T2-B4-Q13,"Masalah berayat","Harga sebatang pen ialah RM2.30. Harga sebuah pemadam ialah RM0.80. Abu membeli 2 batang pen dan 1 pemadam. Berapakah jumlah yang perlu dibayar?",RM5.40,Sukar,3
+2,Wang,T2-B4-Q14,"Operasi wang","Siti menjual 5 biji kuih pada harga RM1.50 setiap satu. Berapakah jumlah hasil jualannya?",RM7.50,Sederhana,2
+2,Wang,T2-B4-Q15,"Masalah berayat","Ahmad ada RM50. Dia membeli baju RM25 dan seluar RM18. Berapakah baki wangnya?",RM7,Sukar,3
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q1,"Tukaran unit panjang","Tukar 2 m kepada cm.",200 cm,Mudah,1
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q2,"Tukaran unit jisim","Tukar 3 kg kepada g.",3000 g,Mudah,1
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q3,"Tukaran unit isipadu","Tukar 2 l kepada ml.",2000 ml,Mudah,1
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q4,"Operasi panjang","Panjang tali A ialah 150 cm. Panjang tali B ialah 80 cm. Berapakah beza panjang mereka?",70 cm,Sederhana,2
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q5,"Tukaran unit jisim","Jisim sebiji durian ialah 2 kg 500 g. Berapakah jisim dalam gram?",2500 g,Sederhana,2
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q6,"Operasi isipadu","Sebuah botol mengandungi 750 ml air. Berapakah ml air yang perlu ditambah untuk penuh 1 l?",250 ml,Sukar,2
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q7,"Tukaran unit panjang","Panjang meja ialah 1 m 20 cm. Berapakah panjang dalam cm?",120 cm,Sederhana,1
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q8,"Operasi jisim","Jisim 3 biji tembikai ialah 6 kg. Berapakah jisim purata sebiji?",2 kg,Sederhana,2
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q9,"Tukaran unit isipadu","Sebuah jag mengandungi 1 l 500 ml jus. Berapakah ml jus?",1500 ml,Sederhana,1
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q10,"Operasi panjang","Panjang pita A ialah 2 m 30 cm. Panjang pita B ialah 1 m 50 cm. Berapakah jumlah panjang mereka?",3 m 80 cm,Sukar,2
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q11,"Operasi jisim","Jisim sekawan ayam ialah 1 kg 200 g. Jisim sekawan ikan ialah 800 g. Berapakah beza jisim mereka?",400 g,Sukar,2
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q12,"Operasi isipadu","Sebuah baldi berisi 3 l air. 1 l 200 ml digunakan. Berapakah baki air?",1 l 800 ml,Sukar,2
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q13,"Tukaran unit panjang","Tukar 500 cm kepada m.",5 m,Sederhana,1
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q14,"Tukaran unit jisim","Tukar 4000 g kepada kg.",4 kg,Sederhana,1
+2,"Panjang, Jisim dan Isipadu Cecair",T2-B5-Q15,"Tukaran unit isipadu","Tukar 3500 ml kepada l dan ml.",3 l 500 ml,Sukar,2
+2,Masa,T2-B6-Q1,"Hubungan unit masa","1 jam = ___ minit",60 minit,Mudah,1
+2,Masa,T2-B6-Q2,"Hubungan unit masa","1 minit = ___ saat",60 saat,Mudah,1
+2,Masa,T2-B6-Q3,"Baca dan tulis masa","Tulis 'pukul dua belas tengah hari' dalam format 12 jam.",12:00 tengah hari,Mudah,1
+2,Masa,T2-B6-Q4,"Tempoh masa","Sekolah bermula pukul 7:30 pagi dan berakhir pukul 1:00 petang. Berapakah tempoh persekolahan?",5 jam 30 minit,Sukar,2
+2,Masa,T2-B6-Q5,"Operasi masa","Ali mula belajar pukul 8:00 pagi dan belajar selama 2 jam 30 minit. Pukul berapakah dia selesai?",10:30 pagi,Sederhana,2
+2,Masa,T2-B6-Q6,"Hubungan unit masa","Berapakah minit dalam 2 jam?",120 minit,Mudah,1
+2,Masa,T2-B6-Q7,"Hubungan unit masa","Berapakah saat dalam 3 minit?",180 saat,Sederhana,1
+2,Masa,T2-B6-Q8,"Tempoh masa","Filem bermula pukul 3:15 petang dan tamat pukul 5:00 petang. Berapakah tempoh filem?",1 jam 45 minit,Sukar,2
+2,Masa,T2-B6-Q9,"Tempoh masa","Siti sampai ke sekolah pukul 7:20 pagi. Sekolah bermula pukul 7:30 pagi. Berapakah minit awal dia sampai?",10 minit,Mudah,1
+2,Masa,T2-B6-Q10,"Operasi masa","Ahmad mengambil masa 45 minit untuk menyiapkan kerja rumah. Dia mula pukul 4:15 petang. Pukul berapakah dia selesai?",5:00 petang,Sederhana,2
+2,Masa,T2-B6-Q11,"Hubungan unit masa","Berapakah jam dalam 180 minit?",3 jam,Sederhana,1
+2,Masa,T2-B6-Q12,"Operasi masa","Perjalanan dari Kuala Lumpur ke Melaka mengambil masa 2 jam. Jika bertolak pukul 9:00 pagi, pukul berapakah tiba?",11:00 pagi,Mudah,1
+2,Masa,T2-B6-Q13,"Operasi masa","Sebuah pertandingan bermula pukul 9:30 pagi dan berlangsung selama 1 jam 45 minit. Pukul berapakah tamat?",11:15 pagi,Sukar,2
+2,Masa,T2-B6-Q14,"Hubungan unit masa","Berapakah minit dalam setengah jam?",30 minit,Mudah,1
+2,Masa,T2-B6-Q15,"Operasi masa","Siti memasak selama 1 jam 20 minit. Dia mula pukul 5:30 petang. Pukul berapakah dia selesai?",6:50 petang,Sukar,2
+2,"Bentuk dan Ruang",T2-B7-Q1,"Ciri-ciri bentuk 2D","Berapakah sisi dan bucu bagi segi empat sama?",4 sisi dan 4 bucu,Mudah,1
+2,"Bentuk dan Ruang",T2-B7-Q2,"Ciri-ciri bentuk 2D","Berapakah sisi dan bucu bagi segi lima?",5 sisi dan 5 bucu,Sederhana,1
+2,"Bentuk dan Ruang",T2-B7-Q3,"Ciri-ciri bentuk 2D","Berapakah sisi dan bucu bagi segi enam?",6 sisi dan 6 bucu,Sederhana,1
+2,"Bentuk dan Ruang",T2-B7-Q4,"Ciri-ciri bentuk 3D","Namakan bentuk 3D yang mempunyai 6 permukaan segi empat sama.",kubus,Mudah,1
+2,"Bentuk dan Ruang",T2-B7-Q5,"Ciri-ciri bentuk 3D","Berapakah permukaan, tepi dan bucu bagi kubus?","6 permukaan, 12 tepi, 8 bucu",Sukar,2
+2,"Bentuk dan Ruang",T2-B7-Q6,"Ciri-ciri bentuk 3D","Namakan bentuk 3D yang mempunyai 2 permukaan bulat dan 1 permukaan melengkung.",silinder,Sederhana,1
+2,"Bentuk dan Ruang",T2-B7-Q7,"Ciri-ciri bentuk 3D","Berapakah permukaan bagi sfera?",1 permukaan melengkung,Mudah,1
+2,"Bentuk dan Ruang",T2-B7-Q8,Corak,"Lengkapkan corak: segi tiga, segi empat, segi lima, segi tiga, segi empat, ___",segi lima,Sederhana,2
+2,"Bentuk dan Ruang",T2-B7-Q9,"Garis simetri","Berapakah garis simetri bagi segi empat sama?",4,Sukar,1
+2,"Bentuk dan Ruang",T2-B7-Q10,"Garis simetri","Berapakah garis simetri bagi bulatan?",tak terhingga,Sukar,1
+2,"Bentuk dan Ruang",T2-B7-Q11,"Ciri-ciri bentuk 3D","Namakan bentuk 3D yang mempunyai tapak segi tiga dan 3 permukaan segi tiga.",piramid segi tiga,Sukar,2
+2,"Bentuk dan Ruang",T2-B7-Q12,"Ciri-ciri bentuk 3D","Berapakah bucu bagi piramid segi empat?",5 bucu,Sukar,1
+2,"Bentuk dan Ruang",T2-B7-Q13,"Ciri-ciri bentuk 3D","Apakah beza antara kubus dan kuboid?,Kubus mempunyai 6 permukaan segi empat sama yang sama saiz, kuboid mempunyai permukaan segi empat tepat yang berbeza saiz,Sukar,2
+2,"Bentuk dan Ruang",T2-B7-Q14,Corak,"Lengkapkan corak: bulatan, bulatan, segi tiga, bulatan, bulatan, ___",segi tiga,Sederhana,2
+2,"Pengurusan Data",T2-B8-Q1,"Mengumpul data","Dalam satu kelas, 15 orang murid suka warna merah, 12 orang suka warna biru, 8 orang suka warna hijau, dan 10 orang suka warna kuning. Berapakah jumlah murid?",45 orang,Mudah,1
+2,"Pengurusan Data",T2-B8-Q2,"Menafsir data","Berdasarkan soalan 1, warna apakah yang paling digemari?",merah,Mudah,1
+2,"Pengurusan Data",T2-B8-Q3,"Menafsir data","Berdasarkan soalan 1, berapakah beza bilangan murid yang suka warna merah dan hijau?",7 orang,Sederhana,2
+2,"Pengurusan Data",T2-B8-Q4,"Mengumpul data","Dalam satu tinjauan, 20 orang murid suka makan nasi lemak, 15 orang suka roti canai, 12 orang suka mee goreng, dan 8 orang suka nasi goreng. Berapakah jumlah murid?",55 orang,Mudah,1
+2,"Pengurusan Data",T2-B8-Q5,"Menafsir data","Berdasarkan soalan 4, makanan apakah yang paling kurang digemari?",nasi goreng,Mudah,1
+2,"Pengurusan Data",T2-B8-Q6,"Menafsir data","Berdasarkan soalan 4, berapakah lebih ramai murid yang suka nasi lemak berbanding mee goreng?",8 orang,Sederhana,2
+2,"Pengurusan Data",T2-B8-Q7,"Piktograf","Dalam satu piktograf, setiap gambar buku mewakili 5 orang murid. Jika terdapat 6 gambar buku, berapakah murid yang diwakili?",30 orang,Sederhana,2
+2,"Pengurusan Data",T2-B8-Q8,"Menafsir data","Ali mengutip 25 biji batu, Siti 18 biji, Abu 12 biji, dan Mei Ling 20 biji. Siapakah yang mengutip paling sedikit?",Abu,Mudah,1
+2,"Pengurusan Data",T2-B8-Q9,"Mengumpul data","Berdasarkan soalan 8, berapakah jumlah biji batu yang dikutip oleh keempat-empat mereka?",75 biji,Sederhana,2
+2,"Pengurusan Data",T2-B8-Q10,"Carta palang","Dalam satu carta palang, bilangan murid yang naik bas ialah 15, naik kereta 25, dan berjalan kaki 10. Berapakah jumlah murid?",50 orang,Mudah,1
+2,"Pengurusan Data",T2-B8-Q11,"Menafsir data","Berdasarkan soalan 10, berapakah lebih ramai murid yang naik kereta berbanding berjalan kaki?",15 orang,Sederhana,2
+2,"Pengurusan Data",T2-B8-Q12,"Mengumpul data","Dalam satu kelas, 8 orang mendapat A, 12 orang mendapat B, 6 orang mendapat C, dan 4 orang mendapat D. Berapakah jumlah murid?",30 orang,Mudah,1
+2,"Pengurusan Data",T2-B8-Q13,"Menafsir data","Berdasarkan soalan 12, berapakah peratusan murid yang mendapat A?",26.67% atau 8/30,Sukar,2
+2,"Pengurusan Data",T2-B8-Q14,"Piktograf","Dalam satu piktograf, setiap gambar bintang mewakili 3 orang. Berapakah gambar bintang yang diperlukan untuk mewakili 21 orang?",7 gambar,Sederhana,2
+2,"Pengurusan Data",T2-B8-Q15,"Menafsir data","Jumlah jualan kedai: Isnin RM100, Selasa RM150, Rabu RM120, Khamis RM180, Jumaat RM200. Pada hari manakah jualan paling tinggi?",Jumaat,Mudah,1

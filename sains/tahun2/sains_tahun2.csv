@@ -1,0 +1,155 @@
+id,tahun,bab,topik,jenis_soalan,soalan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,jawapan,penerangan
+1,2,1,Kemahiran Saintifik,MCQ,Kemahiran saintifik yang digunakan untuk membuat kesimpulan berdasarkan pemerhatian dipanggil...,Memerhati,Membuat inferens,Mengukur,Mengelas,Membuat inferens,Membuat inferens ialah membuat kesimpulan berdasarkan pemerhatian yang dibuat.
+2,2,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah kemahiran proses sains?,Bermain,Membuat hipotesis,Menyanyi,Melukis,Membuat hipotesis,Membuat hipotesis ialah kemahiran proses sains iaitu membuat andaian awal sebelum eksperimen.
+3,2,1,Kemahiran Saintifik,MCQ,Alat yang sesuai untuk mengukur suhu cecair ialah...,Neraca,Pembaris,Termometer,Jam randik,Termometer,Termometer digunakan untuk mengukur suhu cecair atau objek.
+4,2,1,Kemahiran Saintifik,MCQ,Aktiviti mengumpul maklumat melalui deria dipanggil...,Mengelas,Memerhati,Mengukur,Membuat hipotesis,Memerhati,Memerhati ialah mengumpul maklumat menggunakan deria seperti melihat mendengar merasai dan menyentuh.
+5,2,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah urutan kemahiran saintifik yang betul?,Memerhati-Membuat inferens-Membuat hipotesis,Membuat hipotesis-Memerhati-Membuat inferens,Mengukur-Memerhati-Membuat inferens,Membuat inferens-Membuat hipotesis-Memerhati,Memerhati-Membuat inferens-Membuat hipotesis,Urutan yang betul ialah memerhati dahulu kemudian membuat inferens dan seterusnya membuat hipotesis.
+6,2,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah alat untuk mengukur masa?,Neraca,Termometer,Jam randik,Pembaris,Jam randik,Jam randik digunakan untuk mengukur masa atau tempoh sesuatu aktiviti.
+7,2,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah BUKAN alat pengukur?,Neraca,Pembaris,Termometer,Gunting,Gunting,Gunting bukan alat pengukur. Ia ialah alat untuk memotong.
+8,2,1,Kemahiran Saintifik,MCQ,Membuat ramalan berdasarkan data yang diperoleh dipanggil...,Memerhati,Membuat inferens,Membuat ramalan,Mengelas,Membuat ramalan,Membuat ramalan ialah membuat jangkaan tentang sesuatu perkara berdasarkan data atau corak yang diperhatikan.
+9,2,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah cara untuk merekodkan data?,Menulis jadual,Melukis gambar,Mengambil foto,Semua di atas,Semua di atas,Data boleh direkodkan dalam bentuk jadual gambar rajah foto atau nota bertulis.
+10,2,1,Kemahiran Saintifik,MCQ,Antara berikut yang manakah kemahiran berkomunikasi dalam sains?,Menulis laporan,Berbincang,Membentangkan hasil kajian,Semua di atas,Semua di atas,Kemahiran berkomunikasi termasuk menulis laporan berbincang dan membentangkan hasil kajian.
+11,2,1,Kemahiran Saintifik,BP,Membuat inferens bermaksud membuat kesimpulan berdasarkan pemerhatian.,Benar,Palsu,,,Benar,Membuat inferens ialah membuat kesimpulan atau tafsiran berdasarkan pemerhatian yang dibuat.
+12,2,1,Kemahiran Saintifik,BP,Membuat hipotesis ialah membuat andaian awal sebelum menjalankan eksperimen.,Benar,Palsu,,,Benar,Hipotesis ialah andaian awal yang perlu diuji melalui eksperimen.
+13,2,1,Kemahiran Saintifik,BP,Termometer digunakan untuk mengukur jisim.,Benar,Palsu,,,Palsu,Termometer digunakan untuk mengukur suhu. Neraca digunakan untuk mengukur jisim.
+14,2,1,Kemahiran Saintifik,BP,Jam randik digunakan untuk mengukur masa.,Benar,Palsu,,,Benar,Jam randik digunakan untuk mengukur masa atau tempoh sesuatu aktiviti.
+15,2,1,Kemahiran Saintifik,BP,Memerhati hanya menggunakan deria penglihatan sahaja.,Benar,Palsu,,,Palsu,Memerhati menggunakan semua deria yang sesuai seperti melihat mendengar merasai menyentuh dan mencium.
+16,2,1,Kemahiran Saintifik,BP,Membuat ramalan berdasarkan data yang diperoleh.,Benar,Palsu,,,Benar,Membuat ramalan dibuat berdasarkan data atau corak yang diperhatikan.
+17,2,1,Kemahiran Saintifik,ITK,Membuat kesimpulan berdasarkan pemerhatian dipanggil membuat ______.,inferens,,,,inferens,Membuat inferens ialah membuat kesimpulan berdasarkan pemerhatian.
+18,2,1,Kemahiran Saintifik,ITK,Andaian awal sebelum eksperimen dipanggil ______.,hipotesis,,,,hipotesis,Hipotesis ialah andaian awal yang perlu diuji melalui eksperimen.
+19,2,1,Kemahiran Saintifik,ITK,Alat untuk mengukur suhu ialah ______.,termometer,,,,termometer,Termometer digunakan untuk mengukur suhu cecair atau objek.
+20,2,1,Kemahiran Saintifik,ITK,Alat untuk mengukur masa ialah ______.,jam randik,,,,jam randik,Jam randik digunakan untuk mengukur masa atau tempoh sesuatu aktiviti.
+21,2,2,Rantai Makanan,MCQ,Rantai makanan bermula dengan...,Haiwan,Tumbuhan,Matahari,Tanah,Tumbuhan,Rantai makanan bermula dengan tumbuhan yang menghasilkan makanan melalui fotosintesis.
+22,2,2,Rantai Makanan,MCQ,Haiwan yang makan tumbuhan sahaja dipanggil...,Karnivor,Herbivor,Omnivor,Dekomposer,Herbivor,Herbivor ialah haiwan yang makan tumbuhan sahaja seperti arnab dan lembu.
+23,2,2,Rantai Makanan,MCQ,Haiwan yang makan daging sahaja dipanggil...,Herbivor,Karnivor,Omnivor,Produser,Karnivor,Karnivor ialah haiwan yang makan daging sahaja seperti harimau dan helang.
+24,2,2,Rantai Makanan,MCQ,Haiwan yang makan tumbuhan dan daging dipanggil...,Herbivor,Karnivor,Omnivor,Produser,Omnivor,Omnivor ialah haiwan yang makan kedua-dua tumbuhan dan daging seperti ayam dan manusia.
+25,2,2,Rantai Makanan,MCQ,Tumbuhan dalam rantai makanan dipanggil...,Pengguna,Produser,Dekomposer,Pemangsa,Produser,Tumbuhan dipanggil produser kerana menghasilkan makanan sendiri melalui fotosintesis.
+26,2,2,Rantai Makanan,MCQ,Antara berikut yang manakah contoh dekomposer?,Arnab,Harimau,Kulat,Helang,Kulat,Kulat ialah dekomposer yang menguraikan organisma mati.
+27,2,2,Rantai Makanan,MCQ,Antara berikut yang manakah rantai makanan yang betul?,Tumbuhan-Arnab-Helang,Tumbuhan-Helang-Arnab,Helang-Tumbuhan-Arnab,Arnab-Tumbuhan-Helang,Tumbuhan-Arnab-Helang,Rantai makanan yang betul bermula dari tumbuhan dimakan oleh arnab dan arnab dimakan oleh helang.
+28,2,2,Rantai Makanan,MCQ,Antara berikut yang manakah BUKAN pengguna?,Arnab,Harimau,Tumbuhan,Kucing,Tumbuhan,Tumbuhan ialah produser bukan pengguna. Pengguna ialah haiwan yang memakan organisma lain.
+29,2,2,Rantai Makanan,MCQ,Dekomposer berfungsi untuk...,Memakan haiwan hidup,Menguraikan organisma mati,Menghasilkan makanan,Berfotosintesis,Menguraikan organisma mati,Dekomposer seperti kulat dan bakteria menguraikan organisma mati menjadi bahan yang lebih ringkas.
+30,2,2,Rantai Makanan,MCQ,Antara berikut yang manakah pemangsa?,Arnab,Harimau,Rumput,Padi,Harimau,Harimau ialah pemangsa yang memburu haiwan lain untuk makanan.
+31,2,2,Rantai Makanan,MCQ,Jika semua tumbuhan mati dalam rantai makanan apa yang akan berlaku?,Haiwan akan bertambah,Haiwan akan mati,Haiwan akan berpindah,Tiada perubahan,Haiwan akan mati,Tumbuhan ialah produser dalam rantai makanan. Jika semua tumbuhan mati haiwan akan kekurangan makanan dan mati.
+32,2,2,Rantai Makanan,MCQ,Antara berikut yang manakah herbivor?,Harimau,Arnab,Helang,Kucing,Arnab,Arnab ialah herbivor yang makan tumbuhan sahaja.
+33,2,2,Rantai Makanan,BP,Rantai makanan bermula dengan tumbuhan.,Benar,Palsu,,,Benar,Tumbuhan ialah produser yang menghasilkan makanan sendiri melalui fotosintesis.
+34,2,2,Rantai Makanan,BP,Harimau ialah herbivor.,Benar,Palsu,,,Palsu,Harimau ialah karnivor yang makan daging bukan herbivor.
+35,2,2,Rantai Makanan,BP,Kulat ialah contoh dekomposer.,Benar,Palsu,,,Benar,Kulat menguraikan organisma mati dan merupakan dekomposer.
+36,2,2,Rantai Makanan,BP,Tumbuhan dipanggil pengguna dalam rantai makanan.,Benar,Palsu,,,Palsu,Tumbuhan dipanggil produser bukan pengguna.
+37,2,2,Rantai Makanan,BP,Dekomposer menguraikan organisma mati.,Benar,Palsu,,,Benar,Dekomposer seperti kulat dan bakteria menguraikan organisma mati.
+38,2,2,Rantai Makanan,BP,Rantai makanan menunjukkan hubungan makan dan dimakan antara organisma.,Benar,Palsu,,,Benar,Rantai makanan menunjukkan aliran tenaga dari satu organisma ke organisma lain melalui hubungan makan dan dimakan.
+39,2,2,Rantai Makanan,ITK,Haiwan yang makan tumbuhan sahaja dipanggil ______.,herbivor,,,,herbivor,Herbivor ialah haiwan yang makan tumbuhan sahaja.
+40,2,2,Rantai Makanan,ITK,Haiwan yang makan daging sahaja dipanggil ______.,karnivor,,,,karnivor,Karnivor ialah haiwan yang makan daging sahaja.
+41,2,2,Rantai Makanan,ITK,Tumbuhan dalam rantai makanan dipanggil ______.,produser,,,,produser,Tumbuhan menghasilkan makanan sendiri melalui fotosintesis.
+42,2,2,Rantai Makanan,ITK,Kulat dan bakteria ialah contoh ______.,dekomposer,,,,dekomposer,Dekomposer menguraikan organisma mati menjadi bahan yang lebih ringkas.
+43,2,2,Rantai Makanan,ITK,Harimau ialah ______ yang memburu haiwan lain.,pemangsa,,,,pemangsa,Pemangsa ialah haiwan yang memburu haiwan lain untuk makanan.
+44,2,2,Rantai Makanan,ITK,Ayam ialah haiwan ______ kerana makan tumbuhan dan haiwan kecil.,omnivor,,,,omnivor,Omnivor makan kedua-dua tumbuhan dan daging.
+45,2,3,Sistem Pencernaan,MCQ,Proses pencernaan bermula di...,Perut,Mulut,Usus kecil,Usus besar,Mulut,Proses pencernaan bermula di mulut di mana makanan dikunyah dan dicampur dengan air liur.
+46,2,3,Sistem Pencernaan,MCQ,Gigi berfungsi untuk...,Menelan makanan,Mengunyah makanan,Mencerna makanan,Menyerap makanan,Mengunyah makanan,Gigi berfungsi mengunyah makanan menjadi lebih kecil untuk memudahkan pencernaan.
+47,2,3,Sistem Pencernaan,MCQ,Makanan dari mulut akan bergerak ke...,Perut,Esofagus,Usus kecil,Usus besar,Esofagus,Makanan dari mulut bergerak melalui esofagus ke perut.
+48,2,3,Sistem Pencernaan,MCQ,Di perut makanan dicerna dengan bantuan...,Air liur,Asid perut,Hempedu,Air,Asid perut,Asid perut membantu mencerna makanan menjadi lebih kecil.
+49,2,3,Sistem Pencernaan,MCQ,Proses penyerapan nutrien berlaku di...,Mulut,Perut,Usus kecil,Usus besar,Usus kecil,Usus kecil menyerap nutrien dari makanan ke dalam darah.
+50,2,3,Sistem Pencernaan,MCQ,Sisa makanan yang tidak dicerna akan dikeluarkan melalui...,Mulut,Perut,Usus kecil,Dubur,Dubur,Sisa makanan yang tidak dicerna dikeluarkan dari badan melalui dubur.
+51,2,3,Sistem Pencernaan,MCQ,Air liur dihasilkan di...,Perut,Mulut,Usus kecil,Hati,Mulut,Air liur dihasilkan di kelenjar air liur di dalam mulut.
+52,2,3,Sistem Pencernaan,MCQ,Antara berikut yang manakah BUKAN bahagian sistem pencernaan?,Mulut,Perut,Jantung,Usus kecil,Jantung,Jantung bukan bahagian sistem pencernaan. Ia bahagian sistem peredaran darah.
+53,2,3,Sistem Pencernaan,MCQ,Hati menghasilkan ______ untuk membantu pencernaan lemak.,air liur,asid perut,hempedu,air,hempedu,Hati menghasilkan hempedu yang membantu mencerna lemak.
+54,2,3,Sistem Pencernaan,MCQ,Kita perlu mengunyah makanan dengan halus kerana...,Untuk menjimatkan masa,Untuk memudahkan pencernaan,Untuk rasa lebih enak,Untuk kenyang lebih lama,Untuk memudahkan pencernaan,Mengunyah makanan dengan halus membantu memudahkan proses pencernaan di perut dan usus.
+55,2,3,Sistem Pencernaan,BP,Proses pencernaan bermula di mulut.,Benar,Palsu,,,Benar,Pencernaan bermula di mulut di mana makanan dikunyah dan dicampur dengan air liur.
+56,2,3,Sistem Pencernaan,BP,Gigi berfungsi untuk menelan makanan.,Benar,Palsu,,,Palsu,Gigi berfungsi untuk mengunyah makanan bukan menelan.
+57,2,3,Sistem Pencernaan,BP,Asid perut membantu mencerna makanan.,Benar,Palsu,,,Benar,Asid perut membantu mencerna makanan menjadi lebih kecil.
+58,2,3,Sistem Pencernaan,BP,Usus besar menyerap nutrien dari makanan.,Benar,Palsu,,,Palsu,Usus kecil yang menyerap nutrien. Usus besar menyerap air dari sisa makanan.
+59,2,3,Sistem Pencernaan,BP,Sisa makanan dikeluarkan melalui dubur.,Benar,Palsu,,,Benar,Sisa makanan yang tidak dicerna dikeluarkan dari badan melalui dubur.
+60,2,3,Sistem Pencernaan,BP,Hati menghasilkan hempedu untuk pencernaan lemak.,Benar,Palsu,,,Benar,Hati menghasilkan hempedu yang membantu mencerna lemak.
+61,2,3,Sistem Pencernaan,ITK,Proses pencernaan bermula di ______.,mulut,,,,mulut,Pencernaan bermula di mulut di mana makanan dikunyah dan dicampur dengan air liur.
+62,2,3,Sistem Pencernaan,ITK,Gigi berfungsi untuk ______ makanan.,mengunyah,,,,mengunyah,Gigi mengunyah makanan menjadi lebih kecil untuk memudahkan pencernaan.
+63,2,3,Sistem Pencernaan,ITK,Makanan dari mulut bergerak melalui ______ ke perut.,esofagus,,,,esofagus,Esofagus ialah tiub yang menghubungkan mulut ke perut.
+64,2,3,Sistem Pencernaan,ITK,Di perut makanan dicerna dengan bantuan ______ perut.,asid,,,,asid,Asid perut membantu mencerna makanan menjadi lebih kecil.
+65,2,3,Sistem Pencernaan,ITK,Usus ______ menyerap nutrien dari makanan.,kecil,,,,kecil,Usus kecil menyerap nutrien dari makanan ke dalam darah.
+66,2,3,Sistem Pencernaan,ITK,Sisa makanan dikeluarkan melalui ______.,dubur,,,,dubur,Sisa makanan yang tidak dicerna dikeluarkan dari badan melalui dubur.
+67,2,4,Pemakanan,MCQ,Makanan yang mengandungi karbohidrat memberikan kita...,Kuat,Tenaga,Pandas,Tinggi,Tenaga,Karbohidrat memberikan tenaga kepada badan untuk melakukan aktiviti harian.
+68,2,4,Pemakanan,MCQ,Antara berikut yang manakah sumber protein?,Nasi,Ikan,Mentega,Gula,Ikan,Ikan ialah sumber protein yang baik untuk pertumbuhan dan membaiki tisu badan.
+69,2,4,Pemakanan,MCQ,Vitamin dan mineral diperlukan untuk...,Memberi tenaga,Membesarkan badan,Mengekalkan kesihatan,Mengantuk,Mengekalkan kesihatan,Vitamin dan mineral diperlukan untuk mengekalkan kesihatan dan mencegah penyakit.
+70,2,4,Pemakanan,MCQ,Antara berikut yang manakah sumber lemak?,Sayur,Buah,Mentega,Air,Mentega,Mentega ialah sumber lemak yang memberikan tenaga dan melindungi organ badan.
+71,2,4,Pemakanan,MCQ,Antara berikut yang manakah sumber karbohidrat?,Nasi,Daging,Telur,Susu,Nasi,Nasi ialah sumber karbohidrat yang memberikan tenaga kepada badan.
+72,2,4,Pemakanan,MCQ,Kita perlu minum sekurang-kurangnya ______ gelas air sehari.,2,4,6,8,8,Kita perlu minum sekurang-kurangnya 8 gelas air sehari untuk mengekalkan kesihatan.
+73,2,4,Pemakanan,MCQ,Makanan seimbang mengandungi...,Satu jenis makanan sahaja,Dua jenis makanan,Semua kumpulan makanan,Tiada makanan,Semua kumpulan makanan,Makanan seimbang mengandungi semua kumpulan makanan iaitu karbohidrat protein lemak vitamin mineral dan air.
+74,2,4,Pemakanan,MCQ,Antara berikut yang manakah BUKAN kumpulan makanan?,Karbohidrat,Protein,Lemak,Batu,Batu,Batu bukan kumpulan makanan. Kumpulan makanan termasuk karbohidrat protein lemak vitamin mineral dan air.
+75,2,4,Pemakanan,MCQ,Kekurangan vitamin C boleh menyebabkan...,Rabun malam,Skurvi,Anemia,Beri-beri,Skurvi,Kekurangan vitamin C boleh menyebabkan penyakit skurvi.
+76,2,4,Pemakanan,MCQ,Susu dan telur ialah sumber...,Karbohidrat,Protein,Lemak,Serat,Protein,Susu dan telur ialah sumber protein yang baik untuk pertumbuhan.
+77,2,4,Pemakanan,BP,Karbohidrat memberikan tenaga kepada badan.,Benar,Palsu,,,Benar,Karbohidrat seperti nasi dan roti memberikan tenaga untuk aktiviti harian.
+78,2,4,Pemakanan,BP,Ikan ialah sumber karbohidrat.,Benar,Palsu,,,Palsu,Ikan ialah sumber protein bukan karbohidrat.
+79,2,4,Pemakanan,BP,Vitamin dan mineral diperlukan untuk mengekalkan kesihatan.,Benar,Palsu,,,Benar,Vitamin dan mineral diperlukan untuk mengekalkan kesihatan dan mencegah penyakit.
+80,2,4,Pemakanan,BP,Kita perlu minum 8 gelas air sehari.,Benar,Palsu,,,Benar,Kita perlu minum sekurang-kurangnya 8 gelas air sehari untuk mengekalkan kesihatan.
+81,2,4,Pemakanan,BP,Makanan seimbang mengandungi semua kumpulan makanan.,Benar,Palsu,,,Benar,Makanan seimbang mengandungi karbohidrat protein lemak vitamin mineral dan air.
+82,2,4,Pemakanan,BP,Kekurangan vitamin C boleh menyebabkan skurvi.,Benar,Palsu,,,Benar,Skurvi ialah penyakit yang disebabkan oleh kekurangan vitamin C.
+83,2,4,Pemakanan,ITK,Karbohidrat memberikan ______ kepada badan.,tenaga,,,,tenaga,Karbohidrat seperti nasi dan roti memberikan tenaga untuk aktiviti harian.
+84,2,4,Pemakanan,ITK,Ikan dan telur ialah sumber ______.,protein,,,,protein,Protein diperlukan untuk pertumbuhan dan membaiki tisu badan.
+85,2,4,Pemakanan,ITK,Vitamin dan mineral diperlukan untuk mengekalkan ______.,kesihatan,,,,kesihatan,Vitamin dan mineral diperlukan untuk mengekalkan kesihatan dan mencegah penyakit.
+86,2,4,Pemakanan,ITK,Kita perlu minum sekurang-kurangnya ______ gelas air sehari.,lapan,,,,lapan,Air diperlukan untuk penghadaman penyerapan nutrien dan mengawal suhu badan.
+87,2,4,Pemakanan,ITK,Makanan yang mengandungi semua kumpulan makanan dipanggil makanan ______.,seimbang,,,,seimbang,Makanan seimbang mengandungi semua kumpulan makanan yang diperlukan oleh badan.
+88,2,4,Pemakanan,ITK,Kekurangan vitamin C boleh menyebabkan penyakit ______.,skurvi,,,,skurvi,Skurvi menyebabkan gusi berdarah dan luka lambat sembuh.
+89,2,5,Bahan Semula Jadi dan Buatan,MCQ,Antara berikut yang manakah bahan semula jadi?,Plastik,Kaca,Kapas,Nilon,Kapas,Kapas ialah bahan semula jadi yang berasal dari tumbuhan kapas.
+90,2,5,Bahan Semula Jadi dan Buatan,MCQ,Antara berikut yang manakah bahan buatan?,Kayu,Batu,Plastik,Kapas,Plastik,Plastik ialah bahan buatan yang dibuat oleh manusia dari petroleum.
+91,2,5,Bahan Semula Jadi dan Buatan,MCQ,Bahan semula jadi berasal dari...,Kilang,Sumber alam,Makmal,Kedai,Sumber alam,Bahan semula jadi berasal dari sumber alam seperti tumbuhan haiwan dan bumi.
+92,2,5,Bahan Semula Jadi dan Buatan,MCQ,Antara berikut yang manakah bahan yang berasal dari petroleum?,Kayu,Kapas,Plastik,Sutera,Plastik,Plastik dibuat dari petroleum yang diproses di kilang.
+93,2,5,Bahan Semula Jadi dan Buatan,MCQ,Antara berikut yang manakah BUKAN bahan semula jadi?,Kayu,Batu,Plastik,Kapas,Plastik,Plastik ialah bahan buatan bukan bahan semula jadi.
+94,2,5,Bahan Semula Jadi dan Buatan,MCQ,Kertas dibuat dari...,Plastik,Kayu,Besi,Kapas,Kayu,Kertas dibuat dari kayu yang diproses di kilang.
+95,2,5,Bahan Semula Jadi dan Buatan,MCQ,Antara berikut yang manakah bahan yang boleh dikitar semula?,Plastik,Kayu,Kertas,Semua di atas,Semua di atas,Plastik kayu dan kertas boleh dikitar semula untuk mengurangkan pencemaran.
+96,2,5,Bahan Semula Jadi dan Buatan,MCQ,Antara berikut yang manakah bahan yang tidak boleh terbiodegradasi?,Kertas,Kayu,Plastik,Daun kering,Plastik,Plastik tidak boleh terbiodegradasi dan mengambil masa yang lama untuk reput.
+97,2,5,Bahan Semula Jadi dan Buatan,MCQ,Mengkitar semula bahan boleh membantu...,Mencemarkan alam sekitar,Mengurangkan pencemaran,Membazirkan sumber,Merosakkan alam sekitar,Mengurangkan pencemaran,Mengkitar semula membantu mengurangkan pencemaran dan menjimatkan sumber alam.
+98,2,5,Bahan Semula Jadi dan Buatan,MCQ,Antara berikut yang manakah bahan yang berasal dari haiwan?,Kayu,Kapas,Sutera,Plastik,Sutera,Sutera berasal dari kepompong ulat sutera.
+99,2,5,Bahan Semula Jadi dan Buatan,BP,Kapas ialah bahan semula jadi.,Benar,Palsu,,,Benar,Kapas berasal dari tumbuhan kapas dan merupakan bahan semula jadi.
+100,2,5,Bahan Semula Jadi dan Buatan,BP,Plastik dibuat dari petroleum.,Benar,Palsu,,,Benar,Plastik dibuat dari petroleum yang diproses di kilang.
+101,2,5,Bahan Semula Jadi dan Buatan,BP,Kertas dibuat dari kayu.,Benar,Palsu,,,Benar,Kertas dibuat dari kayu yang diproses di kilang.
+102,2,5,Bahan Semula Jadi dan Buatan,BP,Plastik boleh terbiodegradasi dengan cepat.,Benar,Palsu,,,Palsu,Plastik tidak boleh terbiodegradasi dan mengambil masa yang lama untuk reput.
+103,2,5,Bahan Semula Jadi dan Buatan,BP,Mengkitar semula membantu mengurangkan pencemaran.,Benar,Palsu,,,Benar,Mengkitar semula membantu mengurangkan pencemaran dan menjimatkan sumber alam.
+104,2,5,Bahan Semula Jadi dan Buatan,BP,Sutera berasal dari haiwan.,Benar,Palsu,,,Benar,Sutera berasal dari kepompong ulat sutera.
+105,2,5,Bahan Semula Jadi dan Buatan,ITK,Kapas ialah bahan ______ yang berasal dari tumbuhan.,semula jadi,,,,semula jadi,Bahan semula jadi berasal dari sumber alam seperti tumbuhan haiwan dan bumi.
+106,2,5,Bahan Semula Jadi dan Buatan,ITK,Plastik ialah bahan ______ yang dibuat dari petroleum.,buatan,,,,buatan,Bahan buatan dibuat oleh manusia dari sumber alam yang diproses.
+107,2,5,Bahan Semula Jadi dan Buatan,ITK,Kertas dibuat dari ______.,kayu,,,,kayu,Kertas dibuat dari kayu yang diproses di kilang.
+108,2,5,Bahan Semula Jadi dan Buatan,ITK,Plastik tidak boleh ______ dengan cepat.,terbiodegradasi,,,,terbiodegradasi,Plastik tidak boleh terbiodegradasi dan mengambil masa yang lama untuk reput.
+109,2,5,Bahan Semula Jadi dan Buatan,ITK,Mengkitar semula membantu mengurangkan ______.,pencemaran,,,,pencemaran,Mengkitar semula membantu mengurangkan pencemaran dan menjimatkan sumber alam.
+110,2,5,Bahan Semula Jadi dan Buatan,ITK,Sutera berasal dari kepompong ______.,ulat sutera,,,,ulat sutera,Sutera ialah bahan semula jadi yang berasal dari kepompong ulat sutera.
+111,2,6,Tanah,MCQ,Antara berikut yang manakah jenis tanah?,Tanah liat,Tanah pasir,Tanah humus,Semua di atas,Semua di atas,Jenis-jenis tanah termasuk tanah liat tanah pasir dan tanah humus.
+112,2,6,Tanah,MCQ,Tanah yang paling sesuai untuk menanam tumbuhan ialah...,Tanah liat,Tanah pasir,Tanah humus,Tanah batu,Tanah humus,Tanah humus paling sesuai untuk menanam tumbuhan kerana kaya dengan nutrien.
+113,2,6,Tanah,MCQ,Tanah liat sesuai untuk membuat...,Tanaman,Tembikar,Makanan,Pakaian,Tembikar,Tanah liat sesuai untuk membuat tembikar kerana teksturnya yang halus dan mudah dibentuk.
+114,2,6,Tanah,MCQ,Tanah pasir mempunyai tekstur yang...,Halus dan melekit,Berbutir kasar,Lembap,Melekit,Berbutir kasar,Tanah pasir mempunyai tekstur berbutir kasar dan tidak melekit.
+115,2,6,Tanah,MCQ,Humus terhasil daripada...,Batu yang pecah,Reputan tumbuhan dan haiwan,Air hujan,Cahaya matahari,Reputan tumbuhan dan haiwan,Humus terhasil daripada reputan tumbuhan dan haiwan yang mati.
+116,2,6,Tanah,MCQ,Antara berikut yang manakah BUKAN kepentingan tanah?,Tempat tinggal haiwan,Tempat menanam tumbuhan,Sumber air,Sumber pencemaran,Sumber pencemaran,Tanah bukan sumber pencemaran. Tanah penting untuk tempat tinggal haiwan menanam tumbuhan dan menyimpan air.
+117,2,6,Tanah,MCQ,Tanah yang mempunyai tekstur halus dan melekit apabila basah ialah...,Tanah liat,Tanah pasir,Tanah humus,Tanah batu,Tanah liat,Tanah liat mempunyai tekstur halus dan melekit apabila basah.
+118,2,6,Tanah,MCQ,Tanah yang berbutir kasar dan tidak melekit ialah...,Tanah liat,Tanah pasir,Tanah humus,Tanah batu,Tanah pasir,Tanah pasir mempunyai tekstur berbutir kasar dan tidak melekit.
+119,2,6,Tanah,MCQ,Antara berikut yang manakah haiwan yang hidup di dalam tanah?,Burung,Cacing,Ikan,Kucing,Cacing,Cacing hidup di dalam tanah dan membantu menyuburkan tanah.
+120,2,6,Tanah,MCQ,Kita perlu menjaga tanah kerana...,Untuk pencemaran,Untuk kegunaan masa depan,Untuk membazir,Untuk merosakkan alam sekitar,Untuk kegunaan masa depan,Kita perlu menjaga tanah untuk kegunaan masa depan dan mengekalkan kesuburan.
+121,2,6,Tanah,BP,Tanah humus kaya dengan nutrien.,Benar,Palsu,,,Benar,Tanah humus mengandungi banyak bahan organik dan nutrien.
+122,2,6,Tanah,BP,Tanah liat sesuai untuk membuat tembikar.,Benar,Palsu,,,Benar,Tanah liat sesuai untuk membuat tembikar kerana teksturnya yang halus.
+123,2,6,Tanah,BP,Tanah pasir mempunyai tekstur yang halus dan melekit.,Benar,Palsu,,,Palsu,Tanah pasir mempunyai tekstur berbutir kasar dan tidak melekit.
+124,2,6,Tanah,BP,Cacing hidup di dalam tanah.,Benar,Palsu,,,Benar,Cacing hidup di dalam tanah dan membantu menyuburkan tanah.
+125,2,6,Tanah,BP,Kita perlu menjaga tanah untuk kegunaan masa depan.,Benar,Palsu,,,Benar,Kita perlu menjaga tanah untuk kegunaan masa depan dan mengekalkan kesuburan.
+126,2,6,Tanah,BP,Humus terhasil dari reputan tumbuhan dan haiwan.,Benar,Palsu,,,Benar,Humus ialah bahan organik yang terhasil dari reputan tumbuhan dan haiwan.
+127,2,6,Tanah,ITK,Tanah yang berbutir kasar ialah tanah ______.,pasir,,,,pasir,Tanah pasir mempunyai tekstur berbutir kasar dan tidak melekit.
+128,2,6,Tanah,ITK,Tanah yang halus dan melekit ialah tanah ______.,liat,,,,liat,Tanah liat mempunyai tekstur halus dan melekit apabila basah.
+129,2,6,Tanah,ITK,Tanah yang kaya dengan nutrien ialah tanah ______.,humus,,,,humus,Tanah humus mengandungi banyak bahan organik dan nutrien.
+130,2,6,Tanah,ITK,Humus terhasil daripada reputan ______ dan haiwan.,tumbuhan,,,,tumbuhan,Humus terhasil daripada reputan tumbuhan dan haiwan yang mati.
+131,2,6,Tanah,ITK,Tanah liat sesuai untuk membuat ______.,tembikar,,,,tembikar,Tanah liat sesuai untuk membuat tembikar dan bunga pasu.
+132,2,6,Tanah,ITK,______ hidup di dalam tanah dan membantu menyuburkan tanah.,Cacing,,,,Cacing,Cacing hidup di dalam tanah dan membantu menyuburkan tanah.
+133,2,7,Sistem Suria,MCQ,Sistem suria terdiri daripada ______ dan planet-planet yang mengorbitnya.,Bulan,Matahari,Bintang,Asteroid,Matahari,Sistem suria terdiri daripada Matahari dan planet-planet yang mengorbitnya.
+134,2,7,Sistem Suria,MCQ,Berapakah bilangan planet dalam sistem suria?,6,7,8,9,8,Terdapat 8 planet dalam sistem suria iaitu Utarid Zuhrah Bumi Marikh Musytari Zuhal Uranus dan Neptun.
+135,2,7,Sistem Suria,MCQ,Planet yang paling hampir dengan Matahari ialah...,Zuharah,Bumi,Utarid,Marikh,Utarid,Utarid ialah planet yang paling hampir dengan Matahari.
+136,2,7,Sistem Suria,MCQ,Planet yang kita diami ialah...,Matahari,Bulan,Bumi,Marikh,Bumi,Bumi ialah planet yang kita diami dan mempunyai kehidupan.
+137,2,7,Sistem Suria,MCQ,Planet yang paling besar dalam sistem suria ialah...,Bumi,Marikh,Musytari,Zuhal,Musytari,Musytari ialah planet yang paling besar dalam sistem suria.
+138,2,7,Sistem Suria,MCQ,Planet yang mempunyai cincin ialah...,Bumi,Marikh,Musytari,Zuhal,Zuhal,Zuhal terkenal dengan cincinnya yang cantik.
+139,2,7,Sistem Suria,MCQ,Bulan mengorbit...,Matahari,Bumi,Marikh,Musytari,Bumi,Bulan mengorbit Bumi dan merupakan satelit semula jadi Bumi.
+140,2,7,Sistem Suria,MCQ,Antara berikut yang manakah BUKAN planet dalam sistem suria?,Utarid,Zuhrah,Bulan,Bumi,Bulan,Bulan bukan planet. Ia ialah satelit semula jadi Bumi.
+141,2,7,Sistem Suria,MCQ,Planet yang dipanggil Planet Merah ialah...,Utarid,Zuhrah,Bumi,Marikh,Marikh,Marikh dipanggil Planet Merah kerana permukaannya berwarna merah.
+142,2,7,Sistem Suria,MCQ,Matahari ialah sebuah...,Planet,Bintang,Satelit,Asteroid,Bintang,Matahari ialah bintang yang membebaskan haba dan cahaya.
+143,2,7,Sistem Suria,BP,Sistem suria terdiri daripada Matahari dan planet-planet.,Benar,Palsu,,,Benar,Sistem suria terdiri daripada Matahari dan 8 planet yang mengorbitnya.
+144,2,7,Sistem Suria,BP,Terdapat 9 planet dalam sistem suria.,Benar,Palsu,,,Palsu,Terdapat 8 planet dalam sistem suria. Pluto bukan lagi diklasifikasikan sebagai planet.
+145,2,7,Sistem Suria,BP,Utarid ialah planet yang paling hampir dengan Matahari.,Benar,Palsu,,,Benar,Utarid ialah planet yang paling hampir dengan Matahari.
+146,2,7,Sistem Suria,BP,Musytari ialah planet yang paling besar.,Benar,Palsu,,,Benar,Musytari ialah planet yang paling besar dalam sistem suria.
+147,2,7,Sistem Suria,BP,Bulan mengorbit Matahari.,Benar,Palsu,,,Palsu,Bulan mengorbit Bumi bukan Matahari.
+148,2,7,Sistem Suria,BP,Matahari ialah sebuah bintang.,Benar,Palsu,,,Benar,Matahari ialah bintang yang membebaskan haba dan cahaya.
+149,2,7,Sistem Suria,ITK,Sistem suria terdiri daripada ______ dan planet-planet.,Matahari,,,,Matahari,Matahari ialah pusat sistem suria.
+150,2,7,Sistem Suria,ITK,Bilangan planet dalam sistem suria ialah ______.,lapan,,,,lapan,Terdapat 8 planet dalam sistem suria.
+151,2,7,Sistem Suria,ITK,Planet yang paling hampir dengan Matahari ialah ______.,Utarid,,,,Utarid,Utarid ialah planet yang paling hampir dengan Matahari.
+152,2,7,Sistem Suria,ITK,Planet yang paling besar ialah ______.,Musytari,,,,Musytari,Musytari ialah planet yang paling besar dalam sistem suria.
+153,2,7,Sistem Suria,ITK,Planet yang mempunyai cincin ialah ______.,Zuhal,,,,Zuhal,Zuhal terkenal dengan cincinnya yang cantik.
+154,2,7,Sistem Suria,ITK,Marikh dipanggil Planet ______.,Merah,,,,Merah,Marikh dipanggil Planet Merah kerana permukaannya berwarna merah.

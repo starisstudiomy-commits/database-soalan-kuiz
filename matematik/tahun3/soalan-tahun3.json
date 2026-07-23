@@ -1,0 +1,2065 @@
+{
+  "tahun": 3,
+  "subjek": "Matematik",
+  "kurikulum": "KSSR Semakan",
+  "bab": [
+    {
+      "nomor_bab": 1,
+      "nama_bab": "Nombor Bulat hingga 10 000",
+      "topik": ["Membaca dan menyebut nombor", "Menulis nombor dalam angka dan perkataan", "Nilai tempat dan nilai digit", "Membilang secara urut dan skip counting", "Membanding dan menyusun nombor", "Membundarkan nombor"],
+      "soalan": [
+        {
+          "id": "T3B1S1",
+          "soalan": "Tulis nombor 3 572 dalam perkataan.",
+          "jawapan": "Tiga ribu lima ratus tujuh puluh dua",
+          "kategori": "mudah",
+          "kemahiran": "Menulis nombor dalam perkataan"
+        },
+        {
+          "id": "T3B1S2",
+          "soalan": "Tulis 'enam ribu lapan ratus empat belas' dalam angka.",
+          "jawapan": "6 814",
+          "kategori": "mudah",
+          "kemahiran": "Menulis nombor dalam angka"
+        },
+        {
+          "id": "T3B1S3",
+          "soalan": "Apakah nilai digit 7 dalam nombor 4 725?",
+          "jawapan": "700",
+          "kategori": "mudah",
+          "kemahiran": "Nilai tempat dan nilai digit"
+        },
+        {
+          "id": "T3B1S4",
+          "soalan": "Apakah tempat bagi digit 3 dalam nombor 9 308?",
+          "jawapan": "Ratus",
+          "kategori": "mudah",
+          "kemahiran": "Nilai tempat"
+        },
+        {
+          "id": "T3B1S5",
+          "soalan": "Bilangkan secara skip counting dengan 2 bermula dari 2 450 sehingga 2 470.",
+          "jawapan": "2 450, 2 452, 2 454, 2 456, 2 458, 2 460, 2 462, 2 464, 2 466, 2 468, 2 470",
+          "kategori": "sederhana",
+          "kemahiran": "Skip counting"
+        },
+        {
+          "id": "T3B1S6",
+          "soalan": "Bilangkan secara skip counting dengan 5 bermula dari 1 235 sehingga 1 260.",
+          "jawapan": "1 235, 1 240, 1 245, 1 250, 1 255, 1 260",
+          "kategori": "sederhana",
+          "kemahiran": "Skip counting"
+        },
+        {
+          "id": "T3B1S7",
+          "soalan": "Bilangkan secara skip counting dengan 10 bermula dari 5 670 sehingga 5 730.",
+          "jawapan": "5 670, 5 680, 5 690, 5 700, 5 710, 5 720, 5 730",
+          "kategori": "sederhana",
+          "kemahiran": "Skip counting"
+        },
+        {
+          "id": "T3B1S8",
+          "soalan": "Bilangkan secara skip counting dengan 100 bermula dari 3 200 sehingga 3 800.",
+          "jawapan": "3 200, 3 300, 3 400, 3 500, 3 600, 3 700, 3 800",
+          "kategori": "sederhana",
+          "kemahiran": "Skip counting"
+        },
+        {
+          "id": "T3B1S9",
+          "soalan": "Susun nombor berikut dalam tertib menaik: 4 521, 4 152, 4 251, 4 512.",
+          "jawapan": "4 152, 4 251, 4 512, 4 521",
+          "kategori": "sederhana",
+          "kemahiran": "Menyusun nombor"
+        },
+        {
+          "id": "T3B1S10",
+          "soalan": "Susun nombor berikut dalam tertib menurun: 7 890, 7 980, 7 089, 7 809.",
+          "jawapan": "7 980, 7 890, 7 809, 7 089",
+          "kategori": "sederhana",
+          "kemahiran": "Menyusun nombor"
+        },
+        {
+          "id": "T3B1S11",
+          "soalan": "Bundarkan 6 743 kepada ratus terdekat.",
+          "jawapan": "6 700",
+          "kategori": "sederhana",
+          "kemahiran": "Membundarkan nombor"
+        },
+        {
+          "id": "T3B1S12",
+          "soalan": "Bundarkan 8 561 kepada ratus terdekat.",
+          "jawapan": "8 600",
+          "kategori": "sederhana",
+          "kemahiran": "Membundarkan nombor"
+        },
+        {
+          "id": "T3B1S13",
+          "soalan": "Bundarkan 2 349 kepada ribu terdekat.",
+          "jawapan": "2 000",
+          "kategori": "sederhana",
+          "kemahiran": "Membundarkan nombor"
+        },
+        {
+          "id": "T3B1S14",
+          "soalan": "Bundarkan 5 500 kepada ribu terdekat.",
+          "jawapan": "6 000",
+          "kategori": "sederhana",
+          "kemahiran": "Membundarkan nombor"
+        },
+        {
+          "id": "T3B1S15",
+          "soalan": "Antara nombor berikut, yang manakah paling besar? A) 9 099  B) 9 909  C) 9 990  D) 9 009",
+          "jawapan": "C) 9 990",
+          "kategori": "mudah",
+          "kemahiran": "Membanding nombor"
+        },
+        {
+          "id": "T3B1S16",
+          "soalan": "Apakah nombor yang terletak di antara 5 678 dan 5 680?",
+          "jawapan": "5 679",
+          "kategori": "mudah",
+          "kemahiran": "Membilang secara urut"
+        },
+        {
+          "id": "T3B1S17",
+          "soalan": "Tulis nombor 7 006 dalam perkataan.",
+          "jawapan": "Tujuh ribu enam",
+          "kategori": "mudah",
+          "kemahiran": "Menulis nombor dalam perkataan"
+        },
+        {
+          "id": "T3B1S18",
+          "soalan": "Hitung jumlah nilai digit 4 dan nilai digit 8 dalam nombor 4 283.",
+          "jawapan": "4 080",
+          "kategori": "sukar",
+          "kemahiran": "Nilai digit"
+        },
+        {
+          "id": "T3B1S19",
+          "soalan": "Sebuah perpustakaan mempunyai 4 872 buah buku. Bundarkan bilangan buku itu kepada ribu terdekat.",
+          "jawapan": "5 000",
+          "kategori": "sederhana",
+          "kemahiran": "Membundarkan nombor dalam situasi"
+        },
+        {
+          "id": "T3B1S20",
+          "soalan": "Nombor P ialah 3 456. Nombor Q ialah 50 lebih daripada P. Apakah nombor Q?",
+          "jawapan": "3 506",
+          "kategori": "sederhana",
+          "kemahiran": "Pemahaman nombor"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 2,
+      "nama_bab": "Operasi Tambah",
+      "topik": ["Menambah nombor tanpa mengumpulkan semula", "Menambah nombor dengan mengumpulkan semula", "Menambah dua hingga tiga nombor", "Menyelesaikan masalah tambah"],
+      "soalan": [
+        {
+          "id": "T3B2S1",
+          "soalan": "Hitungkan 2 341 + 1 523.",
+          "jawapan": "3 864",
+          "kategori": "mudah",
+          "kemahiran": "Menambah tanpa mengumpulkan semula"
+        },
+        {
+          "id": "T3B2S2",
+          "soalan": "Hitungkan 4 156 + 2 731.",
+          "jawapan": "6 887",
+          "kategori": "mudah",
+          "kemahiran": "Menambah tanpa mengumpulkan semula"
+        },
+        {
+          "id": "T3B2S3",
+          "soalan": "Hitungkan 3 458 + 2 675.",
+          "jawapan": "6 133",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B2S4",
+          "soalan": "Hitungkan 5 847 + 1 396.",
+          "jawapan": "7 243",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B2S5",
+          "soalan": "Hitungkan 6 789 + 2 456.",
+          "jawapan": "9 245",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B2S6",
+          "soalan": "Hitungkan 1 234 + 2 345 + 3 456.",
+          "jawapan": "7 035",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah tiga nombor"
+        },
+        {
+          "id": "T3B2S7",
+          "soalan": "Hitungkan 4 567 + 1 234 + 2 109.",
+          "jawapan": "7 910",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah tiga nombor"
+        },
+        {
+          "id": "T3B2S8",
+          "soalan": "Cari nombor yang hilang: 2 345 + _____ = 5 000.",
+          "jawapan": "2 655",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah - nombor hilang"
+        },
+        {
+          "id": "T3B2S9",
+          "soalan": "Cari nombor yang hilang: _____ + 3 456 = 7 890.",
+          "jawapan": "4 434",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah - nombor hilang"
+        },
+        {
+          "id": "T3B2S10",
+          "soalan": "Sekolah A mempunyai 2 456 orang murid dan Sekolah B mempunyai 1 897 orang murid. Berapakah jumlah murid kedua-dua sekolah?",
+          "jawapan": "4 353 orang",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah tambah"
+        },
+        {
+          "id": "T3B2S11",
+          "soalan": "Encik Ali menjual 1 234 biji rambutan pada hari Isnin dan 2 567 biji pada hari Selasa. Berapakah jumlah rambutan yang dijual?",
+          "jawapan": "3 801 biji",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah tambah"
+        },
+        {
+          "id": "T3B2S12",
+          "soalan": "Hitungkan 999 + 1.",
+          "jawapan": "1 000",
+          "kategori": "mudah",
+          "kemahiran": "Menambah dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B2S13",
+          "soalan": "Hitungkan 9 999 + 1.",
+          "jawapan": "10 000",
+          "kategori": "mudah",
+          "kemahiran": "Menambah dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B2S14",
+          "soalan": "Sebuah kedai buku menjual 3 456 buku pada bulan Januari, 2 134 buku pada bulan Februari dan 1 876 buku pada bulan Mac. Berapakah jumlah buku yang dijual dalam tiga bulan itu?",
+          "jawapan": "7 466 buku",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah tambah tiga nombor"
+        },
+        {
+          "id": "T3B2S15",
+          "soalan": "Hitungkan 4 078 + 3 922.",
+          "jawapan": "8 000",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B2S16",
+          "soalan": "Dalam sebuah pertandingan, peserta A mendapat 2 345 markah dan peserta B mendapat 1 987 markah. Berapakah jumlah markah kedua-dua peserta?",
+          "jawapan": "4 332 markah",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah tambah"
+        },
+        {
+          "id": "T3B2S17",
+          "soalan": "Hitungkan 5 678 + 2 322.",
+          "jawapan": "8 000",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B2S18",
+          "soalan": "Pilih jawapan yang betul: 3 456 + 2 789 = ?  A) 6 245  B) 6 145  C) 6 235  D) 5 245",
+          "jawapan": "A) 6 245",
+          "kategori": "mudah",
+          "kemahiran": "Menambah - pilihan jawapan"
+        },
+        {
+          "id": "T3B2S19",
+          "soalan": "Sebuah kilang menghasilkan 4 567 unit barang pada minggu pertama dan 3 298 unit pada minggu kedua. Berapakah jumlah pengeluaran?",
+          "jawapan": "7 865 unit",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah tambah"
+        },
+        {
+          "id": "T3B2S20",
+          "soalan": "Tiga buah sekolah mempunyai jumlah 9 000 orang murid. Sekolah A ada 3 200 orang dan Sekolah B ada 2 800 orang. Berapakah murid di Sekolah C?",
+          "jawapan": "3 000 orang",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah tambah - berfikir songsang"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 3,
+      "nama_bab": "Operasi Tolak",
+      "topik": ["Menolak nombor tanpa mengumpulkan semula", "Menolak nombor dengan mengumpulkan semula", "Menolak nombor daripada 10 000", "Menyelesaikan masalah tolak"],
+      "soalan": [
+        {
+          "id": "T3B3S1",
+          "soalan": "Hitungkan 5 678 - 2 345.",
+          "jawapan": "3 333",
+          "kategori": "mudah",
+          "kemahiran": "Menolak tanpa mengumpulkan semula"
+        },
+        {
+          "id": "T3B3S2",
+          "soalan": "Hitungkan 8 976 - 3 451.",
+          "jawapan": "5 525",
+          "kategori": "mudah",
+          "kemahiran": "Menolak tanpa mengumpulkan semula"
+        },
+        {
+          "id": "T3B3S3",
+          "soalan": "Hitungkan 4 523 - 1 876.",
+          "jawapan": "2 647",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B3S4",
+          "soalan": "Hitungkan 7 005 - 3 468.",
+          "jawapan": "3 537",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B3S5",
+          "soalan": "Hitungkan 6 234 - 2 567.",
+          "jawapan": "3 667",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B3S6",
+          "soalan": "Hitungkan 10 000 - 3 456.",
+          "jawapan": "6 544",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak daripada 10 000"
+        },
+        {
+          "id": "T3B3S7",
+          "soalan": "Hitungkan 10 000 - 7 823.",
+          "jawapan": "2 177",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak daripada 10 000"
+        },
+        {
+          "id": "T3B3S8",
+          "soalan": "Hitungkan 5 000 - 2 345.",
+          "jawapan": "2 655",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B3S9",
+          "soalan": "Cari nombor yang hilang: 6 789 - _____ = 3 456.",
+          "jawapan": "3 333",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak - nombor hilang"
+        },
+        {
+          "id": "T3B3S10",
+          "soalan": "Cari nombor yang hilang: _____ - 2 345 = 4 567.",
+          "jawapan": "6 912",
+          "kategori": "sukar",
+          "kemahiran": "Menolak - nombor hilang"
+        },
+        {
+          "id": "T3B3S11",
+          "soalan": "Sebuah kedai mempunyai 5 678 biji epal. Sebanyak 2 345 biji epal telah dijual. Berapakah baki epal?",
+          "jawapan": "3 333 biji",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah tolak"
+        },
+        {
+          "id": "T3B3S12",
+          "soalan": "Penduduk sebuah bandar ialah 8 456 orang. Sebanyak 1 234 orang telah berpindah keluar. Berapakah penduduk sekarang?",
+          "jawapan": "7 222 orang",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah tolak"
+        },
+        {
+          "id": "T3B3S13",
+          "soalan": "Hitungkan 9 000 - 4 567.",
+          "jawapan": "4 433",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B3S14",
+          "soalan": "Pilih jawapan yang betul: 7 654 - 3 876 = ?  A) 3 778  B) 3 878  C) 4 778  D) 3 788",
+          "jawapan": "A) 3 778",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak - pilihan jawapan"
+        },
+        {
+          "id": "T3B3S15",
+          "soalan": "Sebuah sekolah mempunyai 3 200 orang murid. 1 456 orang ialah murid lelaki. Berapakah murid perempuan?",
+          "jawapan": "1 744 orang",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah tolak"
+        },
+        {
+          "id": "T3B3S16",
+          "soalan": "Hitungkan 8 040 - 5 678.",
+          "jawapan": "2 362",
+          "kategori": "sukar",
+          "kemahiran": "Menolak dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B3S17",
+          "soalan": "Encik Tan mempunyai RM 9 500. Beliau membeli sebuah televisyen berharga RM 3 250. Berapakah baki wangnya?",
+          "jawapan": "RM 6 250",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah tolak"
+        },
+        {
+          "id": "T3B3S18",
+          "soalan": "Hitungkan 6 003 - 2 456.",
+          "jawapan": "3 547",
+          "kategori": "sukar",
+          "kemahiran": "Menolak dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B3S19",
+          "soalan": "Sebuah perpustakaan ada 7 890 buah buku. 2 345 buku telah dipinjam. Berapakah buku yang tinggal?",
+          "jawapan": "5 545 buah",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah tolak"
+        },
+        {
+          "id": "T3B3S20",
+          "soalan": "Beza antara 8 765 dan 4 321 ditambah dengan 1 000. Berapakah hasilnya?",
+          "jawapan": "5 444",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah tolak dan tambah"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 4,
+      "nama_bab": "Operasi Darab",
+      "topik": ["Mendarab nombor 1 digit dengan nombor 2 digit", "Mendarab nombor 1 digit dengan nombor 3 digit", "Mendarab nombor 1 digit dengan nombor 4 digit", "Mendarab dengan sifar dan satu", "Menyelesaikan masalah darab"],
+      "soalan": [
+        {
+          "id": "T3B4S1",
+          "soalan": "Hitungkan 4 x 23.",
+          "jawapan": "92",
+          "kategori": "mudah",
+          "kemahiran": "Mendarab 1 digit dengan 2 digit"
+        },
+        {
+          "id": "T3B4S2",
+          "soalan": "Hitungkan 6 x 45.",
+          "jawapan": "270",
+          "kategori": "mudah",
+          "kemahiran": "Mendarab 1 digit dengan 2 digit"
+        },
+        {
+          "id": "T3B4S3",
+          "soalan": "Hitungkan 3 x 234.",
+          "jawapan": "702",
+          "kategori": "mudah",
+          "kemahiran": "Mendarab 1 digit dengan 3 digit"
+        },
+        {
+          "id": "T3B4S4",
+          "soalan": "Hitungkan 7 x 156.",
+          "jawapan": "1 092",
+          "kategori": "sederhana",
+          "kemahiran": "Mendarab 1 digit dengan 3 digit"
+        },
+        {
+          "id": "T3B4S5",
+          "soalan": "Hitungkan 5 x 1 234.",
+          "jawapan": "6 170",
+          "kategori": "sederhana",
+          "kemahiran": "Mendarab 1 digit dengan 4 digit"
+        },
+        {
+          "id": "T3B4S6",
+          "soalan": "Hitungkan 8 x 2 345.",
+          "jawapan": "18 760",
+          "kategori": "sukar",
+          "kemahiran": "Mendarab 1 digit dengan 4 digit"
+        },
+        {
+          "id": "T3B4S7",
+          "soalan": "Hitungkan 9 x 3 456.",
+          "jawapan": "31 104",
+          "kategori": "sukar",
+          "kemahiran": "Mendarab 1 digit dengan 4 digit"
+        },
+        {
+          "id": "T3B4S8",
+          "soalan": "Hitungkan 6 x 0.",
+          "jawapan": "0",
+          "kategori": "mudah",
+          "kemahiran": "Mendarab dengan sifar"
+        },
+        {
+          "id": "T3B4S9",
+          "soalan": "Hitungkan 1 x 5 678.",
+          "jawapan": "5 678",
+          "kategori": "mudah",
+          "kemahiran": "Mendarab dengan satu"
+        },
+        {
+          "id": "T3B4S10",
+          "soalan": "Hitungkan 4 x 567.",
+          "jawapan": "2 268",
+          "kategori": "sederhana",
+          "kemahiran": "Mendarab 1 digit dengan 3 digit"
+        },
+        {
+          "id": "T3B4S11",
+          "soalan": "Sebuah kotak mengandungi 12 biji pensel. Berapakah biji pensel dalam 8 kotak?",
+          "jawapan": "96 biji",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah darab"
+        },
+        {
+          "id": "T3B4S12",
+          "soalan": "Encik Raju membeli 6 buah kotak coklat. Setiap kotak ada 24 biji coklat. Berapakah jumlah coklat?",
+          "jawapan": "144 biji",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah darab"
+        },
+        {
+          "id": "T3B4S13",
+          "soalan": "Sebuah kilang menghasilkan 345 unit barang setiap hari. Berapakah unit yang dihasilkan dalam 7 hari?",
+          "jawapan": "2 415 unit",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah darab"
+        },
+        {
+          "id": "T3B4S14",
+          "soalan": "Hitungkan 3 x 2 050.",
+          "jawapan": "6 150",
+          "kategori": "sederhana",
+          "kemahiran": "Mendarab 1 digit dengan 4 digit"
+        },
+        {
+          "id": "T3B4S15",
+          "soalan": "Pilih jawapan yang betul: 7 x 389 = ?  A) 2 723  B) 2 623  C) 2 733  D) 2 633",
+          "jawapan": "A) 2 723",
+          "kategori": "sederhana",
+          "kemahiran": "Mendarab - pilihan jawapan"
+        },
+        {
+          "id": "T3B4S16",
+          "soalan": "Sebuah bas boleh membawa 42 orang penumpang. Berapakah penumpang dalam 5 bas?",
+          "jawapan": "210 orang",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah darab"
+        },
+        {
+          "id": "T3B4S17",
+          "soalan": "Hitungkan 9 x 1 008.",
+          "jawapan": "9 072",
+          "kategori": "sederhana",
+          "kemahiran": "Mendarab 1 digit dengan 4 digit"
+        },
+        {
+          "id": "T3B4S18",
+          "soalan": "Sebuah kedai menjual 567 biji telur setiap hari. Berapakah biji telur dijual dalam 4 hari?",
+          "jawapan": "2 268 biji",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah darab"
+        },
+        {
+          "id": "T3B4S19",
+          "soalan": "Hitungkan 2 x 4 567.",
+          "jawapan": "9 134",
+          "kategori": "sederhana",
+          "kemahiran": "Mendarab 1 digit dengan 4 digit"
+        },
+        {
+          "id": "T3B4S20",
+          "soalan": "Sebuah sekolah ada 8 kelas. Setiap kelas ada 35 orang murid. Berapakah jumlah murid?",
+          "jawapan": "280 orang",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah darab"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 5,
+      "nama_bab": "Operasi Bahagi",
+      "topik": ["Membahagi nombor 2 digit dengan nombor 1 digit", "Membahagi nombor 3 digit dengan nombor 1 digit", "Membahagi nombor 4 digit dengan nombor 1 digit", "Membahagi tanpa baki dan berbaki", "Menyelesaikan masalah bahagi"],
+      "soalan": [
+        {
+          "id": "T3B5S1",
+          "soalan": "Hitungkan 84 / 4.",
+          "jawapan": "21",
+          "kategori": "mudah",
+          "kemahiran": "Membahagi 2 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S2",
+          "soalan": "Hitungkan 96 / 3.",
+          "jawapan": "32",
+          "kategori": "mudah",
+          "kemahiran": "Membahagi 2 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S3",
+          "soalan": "Hitungkan 75 / 5.",
+          "jawapan": "15",
+          "kategori": "mudah",
+          "kemahiran": "Membahagi 2 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S4",
+          "soalan": "Hitungkan 456 / 4.",
+          "jawapan": "114",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi 3 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S5",
+          "soalan": "Hitungkan 639 / 3.",
+          "jawapan": "213",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi 3 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S6",
+          "soalan": "Hitungkan 825 / 5.",
+          "jawapan": "165",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi 3 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S7",
+          "soalan": "Hitungkan 2 468 / 2.",
+          "jawapan": "1 234",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi 4 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S8",
+          "soalan": "Hitungkan 6 426 / 3.",
+          "jawapan": "2 142",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi 4 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S9",
+          "soalan": "Hitungkan 4 536 / 4.",
+          "jawapan": "1 134",
+          "kategori": "sukar",
+          "kemahiran": "Membahagi 4 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S10",
+          "soalan": "Hitungkan 85 / 6. Nyatakan hasil bahagi dan baki.",
+          "jawapan": "14 berbaki 1",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi berbaki"
+        },
+        {
+          "id": "T3B5S11",
+          "soalan": "Hitungkan 97 / 4. Nyatakan hasil bahagi dan baki.",
+          "jawapan": "24 berbaki 1",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi berbaki"
+        },
+        {
+          "id": "T3B5S12",
+          "soalan": "Hitungkan 563 / 7. Nyatakan hasil bahagi dan baki.",
+          "jawapan": "80 berbaki 3",
+          "kategori": "sukar",
+          "kemahiran": "Membahagi berbaki"
+        },
+        {
+          "id": "T3B5S13",
+          "soalan": "120 biji guli dibahagi sama rata kepada 5 orang murid. Berapakah biji guli setiap murid?",
+          "jawapan": "24 biji",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah bahagi"
+        },
+        {
+          "id": "T3B5S14",
+          "soalan": "Sebuah kilang menghasilkan 864 biji roti. Roti itu dibungkus dalam pek berisi 8 biji. Berapakah pek yang dapat dibuat?",
+          "jawapan": "108 pek",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah bahagi"
+        },
+        {
+          "id": "T3B5S15",
+          "soalan": "Pilih jawapan yang betul: 756 / 6 = ?  A) 126  B) 136  C) 116  D) 124",
+          "jawapan": "A) 126",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi - pilihan jawapan"
+        },
+        {
+          "id": "T3B5S16",
+          "soalan": "3 600 helai kertas diagihkan kepada 9 kelas sama banyak. Berapakah helai setiap kelas?",
+          "jawapan": "400 helai",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah bahagi"
+        },
+        {
+          "id": "T3B5S17",
+          "soalan": "Hitungkan 1 024 / 8.",
+          "jawapan": "128",
+          "kategori": "sukar",
+          "kemahiran": "Membahagi 4 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S18",
+          "soalan": "Sebuah bas membawa 245 orang pelancong. Mereka dibahagi sama rata ke dalam 5 buah bas kecil. Berapakah orang setiap bas kecil?",
+          "jawapan": "49 orang",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah bahagi"
+        },
+        {
+          "id": "T3B5S19",
+          "soalan": "Hitungkan 4 096 / 4.",
+          "jawapan": "1 024",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi 4 digit dengan 1 digit"
+        },
+        {
+          "id": "T3B5S20",
+          "soalan": "Encik Lim ada 578 biji oren. Dia membahagikan kepada 6 kedai sama banyak. Berapakah baki oren yang tinggal?",
+          "jawapan": "2 biji",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah bahagi berbaki"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 6,
+      "nama_bab": "Operasi Campuran",
+      "topik": ["Operasi campuran tambah dan tolak", "Operasi campuran darab dan bahagi", "Operasi campuran semua", "Menyelesaikan masalah operasi campuran"],
+      "soalan": [
+        {
+          "id": "T3B6S1",
+          "soalan": "Hitungkan 2 345 + 1 234 - 567.",
+          "jawapan": "3 012",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran tambah dan tolak"
+        },
+        {
+          "id": "T3B6S2",
+          "soalan": "Hitungkan 5 678 - 2 345 + 1 000.",
+          "jawapan": "4 333",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran tambah dan tolak"
+        },
+        {
+          "id": "T3B6S3",
+          "soalan": "Hitungkan 45 x 2 / 3.",
+          "jawapan": "30",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran darab dan bahagi"
+        },
+        {
+          "id": "T3B6S4",
+          "soalan": "Hitungkan 120 / 4 x 5.",
+          "jawapan": "150",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran darab dan bahagi"
+        },
+        {
+          "id": "T3B6S5",
+          "soalan": "Hitungkan 3 x 45 + 67.",
+          "jawapan": "202",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran darab dan tambah"
+        },
+        {
+          "id": "T3B6S6",
+          "soalan": "Hitungkan 200 - 5 x 8.",
+          "jawapan": "160",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran tolak dan darab"
+        },
+        {
+          "id": "T3B6S7",
+          "soalan": "Hitungkan 360 / 6 + 145.",
+          "jawapan": "205",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran bahagi dan tambah"
+        },
+        {
+          "id": "T3B6S8",
+          "soalan": "Hitungkan 500 - 240 / 4.",
+          "jawapan": "440",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran tolak dan bahagi"
+        },
+        {
+          "id": "T3B6S9",
+          "soalan": "Hitungkan 2 456 + 3 544 - 1 200.",
+          "jawapan": "4 800",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran tambah dan tolak"
+        },
+        {
+          "id": "T3B6S10",
+          "soalan": "Hitungkan 6 x 15 - 45 / 3.",
+          "jawapan": "75",
+          "kategori": "sukar",
+          "kemahiran": "Operasi campuran semua"
+        },
+        {
+          "id": "T3B6S11",
+          "soalan": "Sebuah kedai ada 2 500 biji gula-gula. 1 200 biji dijual dan 800 biji ditambah. Berapakah gula-gula sekarang?",
+          "jawapan": "2 100 biji",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah operasi campuran"
+        },
+        {
+          "id": "T3B6S12",
+          "soalan": "Encik Ahmad ada 500 biji mangga. Dia memberi 120 biji kepada jiran dan membahagi baki sama rata kepada 4 orang anak. Berapakah setiap anak dapat?",
+          "jawapan": "95 biji",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah operasi campuran"
+        },
+        {
+          "id": "T3B6S13",
+          "soalan": "Hitungkan 8 x 25 + 100 / 2.",
+          "jawapan": "250",
+          "kategori": "sukar",
+          "kemahiran": "Operasi campuran semua"
+        },
+        {
+          "id": "T3B6S14",
+          "soalan": "Hitungkan 1 000 - 350 + 275.",
+          "jawapan": "925",
+          "kategori": "mudah",
+          "kemahiran": "Operasi campuran tambah dan tolak"
+        },
+        {
+          "id": "T3B6S15",
+          "soalan": "Pilih jawapan yang betul: 4 x 12 + 36 / 6 = ?  A) 54  B) 48  C) 60  D) 42",
+          "jawapan": "A) 54",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran - pilihan jawapan"
+        },
+        {
+          "id": "T3B6S16",
+          "soalan": "Sebuah bas ada 45 tempat duduk. 3 bas penuh dan 1 bas ada 28 penumpang. Berapakah jumlah penumpang?",
+          "jawapan": "163 orang",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah operasi campuran"
+        },
+        {
+          "id": "T3B6S17",
+          "soalan": "Hitungkan 7 x 8 + 6 x 5.",
+          "jawapan": "86",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran darab dan tambah"
+        },
+        {
+          "id": "T3B6S18",
+          "soalan": "Sebuah kedai buku menjual 345 buku pada hari pertama dan 267 buku pada hari kedua. 150 buku telah dipulangkan. Berapakah buku yang benar-benar dijual?",
+          "jawapan": "462 buku",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah operasi campuran"
+        },
+        {
+          "id": "T3B6S19",
+          "soalan": "Hitungkan 900 / 3 x 2 - 150.",
+          "jawapan": "450",
+          "kategori": "sukar",
+          "kemahiran": "Operasi campuran semua"
+        },
+        {
+          "id": "T3B6S20",
+          "soalan": "Puan Siti ada RM 500. Dia membeli 3 helai baju berharga RM 45 sehelai dan 2 helai seluar berharga RM 65 sehelai. Berapakah baki wangnya?",
+          "jawapan": "RM 235",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah operasi campuran"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 7,
+      "nama_bab": "Pecahan",
+      "topik": ["Pecahan sebagai bahagian daripada keseluruhan", "Pecahan setara", "Membanding pecahan", "Menambah pecahan dengan penyebut sama", "Menolak pecahan dengan penyebut sama", "Menyelesaikan masalah pecahan"],
+      "soalan": [
+        {
+          "id": "T3B7S1",
+          "soalan": "Tulis pecahan bagi bahagian yang berwarna jika 3 daripada 8 bahagian berwarna.",
+          "jawapan": "3/8",
+          "kategori": "mudah",
+          "kemahiran": "Pecahan sebagai bahagian daripada keseluruhan"
+        },
+        {
+          "id": "T3B7S2",
+          "soalan": "Apakah 1/2 daripada 20?",
+          "jawapan": "10",
+          "kategori": "mudah",
+          "kemahiran": "Pecahan daripada kuantiti"
+        },
+        {
+          "id": "T3B7S3",
+          "soalan": "Apakah 1/4 daripada 36?",
+          "jawapan": "9",
+          "kategori": "mudah",
+          "kemahiran": "Pecahan daripada kuantiti"
+        },
+        {
+          "id": "T3B7S4",
+          "soalan": "Apakah 3/5 daripada 40?",
+          "jawapan": "24",
+          "kategori": "sederhana",
+          "kemahiran": "Pecahan daripada kuantiti"
+        },
+        {
+          "id": "T3B7S5",
+          "soalan": "Tulis satu pecahan yang setara dengan 1/2.",
+          "jawapan": "2/4 (atau 3/6, 4/8, 5/10)",
+          "kategori": "mudah",
+          "kemahiran": "Pecahan setara"
+        },
+        {
+          "id": "T3B7S6",
+          "soalan": "Tulis satu pecahan yang setara dengan 2/3.",
+          "jawapan": "4/6 (atau 6/9, 8/12)",
+          "kategori": "sederhana",
+          "kemahiran": "Pecahan setara"
+        },
+        {
+          "id": "T3B7S7",
+          "soalan": "Manakah yang lebih besar, 3/4 atau 1/4?",
+          "jawapan": "3/4",
+          "kategori": "mudah",
+          "kemahiran": "Membanding pecahan"
+        },
+        {
+          "id": "T3B7S8",
+          "soalan": "Susun pecahan berikut dalam tertib menaik: 1/5, 3/5, 2/5, 4/5.",
+          "jawapan": "1/5, 2/5, 3/5, 4/5",
+          "kategori": "mudah",
+          "kemahiran": "Menyusun pecahan"
+        },
+        {
+          "id": "T3B7S9",
+          "soalan": "Hitungkan 2/7 + 3/7.",
+          "jawapan": "5/7",
+          "kategori": "mudah",
+          "kemahiran": "Menambah pecahan dengan penyebut sama"
+        },
+        {
+          "id": "T3B7S10",
+          "soalan": "Hitungkan 5/9 + 2/9.",
+          "jawapan": "7/9",
+          "kategori": "mudah",
+          "kemahiran": "Menambah pecahan dengan penyebut sama"
+        },
+        {
+          "id": "T3B7S11",
+          "soalan": "Hitungkan 3/8 + 4/8.",
+          "jawapan": "7/8",
+          "kategori": "mudah",
+          "kemahiran": "Menambah pecahan dengan penyebut sama"
+        },
+        {
+          "id": "T3B7S12",
+          "soalan": "Hitungkan 7/10 - 3/10.",
+          "jawapan": "4/10",
+          "kategori": "mudah",
+          "kemahiran": "Menolak pecahan dengan penyebut sama"
+        },
+        {
+          "id": "T3B7S13",
+          "soalan": "Hitungkan 5/6 - 2/6.",
+          "jawapan": "3/6",
+          "kategori": "mudah",
+          "kemahiran": "Menolak pecahan dengan penyebut sama"
+        },
+        {
+          "id": "T3B7S14",
+          "soalan": "Hitungkan 8/12 - 3/12.",
+          "jawapan": "5/12",
+          "kategori": "mudah",
+          "kemahiran": "Menolak pecahan dengan penyebut sama"
+        },
+        {
+          "id": "T3B7S15",
+          "soalan": "Sebuah pizza dipotong kepada 8 bahagian sama besar. Ali makan 3 bahagian dan Abu makan 2 bahagian. Berapakah bahagian pizza yang telah dimakan?",
+          "jawapan": "5/8",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah pecahan"
+        },
+        {
+          "id": "T3B7S16",
+          "soalan": "Puan Aminah membuat 12 biji kek. 5/12 daripada kek itu ialah kek coklat dan bakinya kek vanilla. Berapakah biji kek vanilla?",
+          "jawapan": "7 biji",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah pecahan"
+        },
+        {
+          "id": "T3B7S17",
+          "soalan": "Hitungkan 1/6 + 2/6 + 3/6.",
+          "jawapan": "6/6 atau 1",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah tiga pecahan"
+        },
+        {
+          "id": "T3B7S18",
+          "soalan": "Manakah yang lebih kecil, 2/7 atau 5/7?",
+          "jawapan": "2/7",
+          "kategori": "mudah",
+          "kemahiran": "Membanding pecahan"
+        },
+        {
+          "id": "T3B7S19",
+          "soalan": "Sebuah tangki air berisi 500 liter. 2/5 daripada air telah digunakan. Berapakah liter air yang telah digunakan?",
+          "jawapan": "200 liter",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah pecahan"
+        },
+        {
+          "id": "T3B7S20",
+          "soalan": "Hitungkan 9/10 - 4/10 + 2/10.",
+          "jawapan": "7/10",
+          "kategori": "sederhana",
+          "kemahiran": "Operasi campuran pecahan"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 8,
+      "nama_bab": "Perpuluhan",
+      "topik": ["Pengenalan perpuluhan", "Nilai tempat dan nilai digit perpuluhan", "Menukar pecahan kepada perpuluhan", "Membanding nombor perpuluhan", "Menambah dan menolak perpuluhan", "Menyelesaikan masalah perpuluhan"],
+      "soalan": [
+        {
+          "id": "T3B8S1",
+          "soalan": "Tulis 3/10 dalam bentuk perpuluhan.",
+          "jawapan": "0.3",
+          "kategori": "mudah",
+          "kemahiran": "Menukar pecahan kepada perpuluhan"
+        },
+        {
+          "id": "T3B8S2",
+          "soalan": "Tulis 7/10 dalam bentuk perpuluhan.",
+          "jawapan": "0.7",
+          "kategori": "mudah",
+          "kemahiran": "Menukar pecahan kepada perpuluhan"
+        },
+        {
+          "id": "T3B8S3",
+          "soalan": "Tulis 0.5 dalam bentuk pecahan.",
+          "jawapan": "5/10",
+          "kategori": "mudah",
+          "kemahiran": "Menukar perpuluhan kepada pecahan"
+        },
+        {
+          "id": "T3B8S4",
+          "soalan": "Apakah nilai digit 6 dalam 4.6?",
+          "jawapan": "6 persepuluh atau 0.6",
+          "kategori": "mudah",
+          "kemahiran": "Nilai tempat perpuluhan"
+        },
+        {
+          "id": "T3B8S5",
+          "soalan": "Manakah yang lebih besar, 0.4 atau 0.7?",
+          "jawapan": "0.7",
+          "kategori": "mudah",
+          "kemahiran": "Membanding nombor perpuluhan"
+        },
+        {
+          "id": "T3B8S6",
+          "soalan": "Susun nombor berikut dalam tertib menaik: 0.8, 0.3, 0.6, 0.1.",
+          "jawapan": "0.1, 0.3, 0.6, 0.8",
+          "kategori": "mudah",
+          "kemahiran": "Menyusun nombor perpuluhan"
+        },
+        {
+          "id": "T3B8S7",
+          "soalan": "Hitungkan 2.4 + 3.5.",
+          "jawapan": "5.9",
+          "kategori": "mudah",
+          "kemahiran": "Menambah perpuluhan"
+        },
+        {
+          "id": "T3B8S8",
+          "soalan": "Hitungkan 6.7 - 2.3.",
+          "jawapan": "4.4",
+          "kategori": "mudah",
+          "kemahiran": "Menolak perpuluhan"
+        },
+        {
+          "id": "T3B8S9",
+          "soalan": "Hitungkan 1.8 + 4.6.",
+          "jawapan": "6.4",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah perpuluhan dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B8S10",
+          "soalan": "Hitungkan 5.2 - 3.7.",
+          "jawapan": "1.5",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak perpuluhan dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B8S11",
+          "soalan": "Hitungkan 7.3 + 2.9.",
+          "jawapan": "10.2",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah perpuluhan dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B8S12",
+          "soalan": "Hitungkan 8.1 - 5.6.",
+          "jawapan": "2.5",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak perpuluhan dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B8S13",
+          "soalan": "Hitungkan 12.5 + 3.8.",
+          "jawapan": "16.3",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah perpuluhan"
+        },
+        {
+          "id": "T3B8S14",
+          "soalan": "Hitungkan 15.4 - 7.9.",
+          "jawapan": "7.5",
+          "kategori": "sukar",
+          "kemahiran": "Menolak perpuluhan dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B8S15",
+          "soalan": "Panjang sebatang pensel ialah 12.5 cm dan panjang pemadam ialah 3.8 cm. Berapakah jumlah panjang kedua-duanya?",
+          "jawapan": "16.3 cm",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah perpuluhan"
+        },
+        {
+          "id": "T3B8S16",
+          "soalan": "Sebuah botol berisi 2.5 liter air. 1.7 liter air dituang ke dalam gelas. Berapakah baki air dalam botol?",
+          "jawapan": "0.8 liter",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah perpuluhan"
+        },
+        {
+          "id": "T3B8S17",
+          "soalan": "Berat beg A ialah 4.6 kg dan beg B ialah 3.9 kg. Berapakah beza berat kedua-dua beg?",
+          "jawapan": "0.7 kg",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah perpuluhan"
+        },
+        {
+          "id": "T3B8S18",
+          "soalan": "Pilih jawapan yang betul: 3.6 + 2.8 = ?  A) 6.4  B) 5.4  C) 6.2  D) 5.8",
+          "jawapan": "A) 6.4",
+          "kategori": "mudah",
+          "kemahiran": "Menambah perpuluhan - pilihan jawapan"
+        },
+        {
+          "id": "T3B8S19",
+          "soalan": "Tulis 9/10 dalam bentuk perpuluhan.",
+          "jawapan": "0.9",
+          "kategori": "mudah",
+          "kemahiran": "Menukar pecahan kepada perpuluhan"
+        },
+        {
+          "id": "T3B8S20",
+          "soalan": "Ali berlari 2.3 km pada hari Isnin dan 3.7 km pada hari Selasa. Berapakah jumlah jarak yang dilalui?",
+          "jawapan": "6.0 km atau 6 km",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah perpuluhan"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 9,
+      "nama_bab": "Wang",
+      "topik": ["Nilai wang hingga RM10 000", "Menukar unit wang", "Operasi tambah dan tolak wang", "Operasi darab dan bahagi wang", "Menyelesaikan masalah wang"],
+      "soalan": [
+        {
+          "id": "T3B9S1",
+          "soalan": "Tulis RM 3 567.80 dalam perkataan.",
+          "jawapan": "Tiga ribu lima ratus enam puluh tujuh ringgit lapan puluh sen",
+          "kategori": "mudah",
+          "kemahiran": "Membaca dan menulis wang"
+        },
+        {
+          "id": "T3B9S2",
+          "soalan": "Berapakah sen dalam RM 5?",
+          "jawapan": "500 sen",
+          "kategori": "mudah",
+          "kemahiran": "Menukar unit wang"
+        },
+        {
+          "id": "T3B9S3",
+          "soalan": "Berapakah ringgit dalam 2 500 sen?",
+          "jawapan": "RM 25",
+          "kategori": "mudah",
+          "kemahiran": "Menukar unit wang"
+        },
+        {
+          "id": "T3B9S4",
+          "soalan": "Hitungkan RM 2 345.50 + RM 1 234.30.",
+          "jawapan": "RM 3 579.80",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah wang"
+        },
+        {
+          "id": "T3B9S5",
+          "soalan": "Hitungkan RM 5 678.90 - RM 2 345.60.",
+          "jawapan": "RM 3 333.30",
+          "kategori": "sederhana",
+          "kemahiran": "Menolak wang"
+        },
+        {
+          "id": "T3B9S6",
+          "soalan": "Hitungkan RM 4 567.80 + RM 2 345.60.",
+          "jawapan": "RM 6 913.40",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah wang"
+        },
+        {
+          "id": "T3B9S7",
+          "soalan": "Hitungkan RM 8 000.00 - RM 3 456.70.",
+          "jawapan": "RM 4 543.30",
+          "kategori": "sukar",
+          "kemahiran": "Menolak wang dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B9S8",
+          "soalan": "Hitungkan RM 234.50 x 4.",
+          "jawapan": "RM 938.00",
+          "kategori": "sederhana",
+          "kemahiran": "Mendarab wang"
+        },
+        {
+          "id": "T3B9S9",
+          "soalan": "Hitungkan RM 456.80 x 3.",
+          "jawapan": "RM 1 370.40",
+          "kategori": "sukar",
+          "kemahiran": "Mendarab wang"
+        },
+        {
+          "id": "T3B9S10",
+          "soalan": "Hitungkan RM 1 200.00 / 4.",
+          "jawapan": "RM 300.00",
+          "kategori": "mudah",
+          "kemahiran": "Membahagi wang"
+        },
+        {
+          "id": "T3B9S11",
+          "soalan": "Hitungkan RM 2 456.80 / 2.",
+          "jawapan": "RM 1 228.40",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi wang"
+        },
+        {
+          "id": "T3B9S12",
+          "soalan": "Puan Lee membeli 3 helai baju berharga RM 45.90 sehelai. Berapakah jumlah yang perlu dibayar?",
+          "jawapan": "RM 137.70",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah wang"
+        },
+        {
+          "id": "T3B9S13",
+          "soalan": "Encik Kumar ada RM 5 000. Dia membeli sebuah komputer riba berharga RM 2 350. Berapakah baki wangnya?",
+          "jawapan": "RM 2 650",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah wang"
+        },
+        {
+          "id": "T3B9S14",
+          "soalan": "Harga sebuah buku ialah RM 12.50. Berapakah harga 6 buah buku?",
+          "jawapan": "RM 75.00",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah wang"
+        },
+        {
+          "id": "T3B9S15",
+          "soalan": "RM 840 dibahagi sama rata kepada 7 orang. Berapakah setiap orang dapat?",
+          "jawapan": "RM 120",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah wang"
+        },
+        {
+          "id": "T3B9S16",
+          "soalan": "Sebuah kedai menjual 5 kg beras berharga RM 23.50. Berapakah harga 1 kg beras?",
+          "jawapan": "RM 4.70",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah wang"
+        },
+        {
+          "id": "T3B9S17",
+          "soalan": "Puan Aisyah ada RM 2 000. Dia membeli sebuah televisyen RM 899 dan sebuah kipas RM 245. Berapakah baki wangnya?",
+          "jawapan": "RM 856",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah wang operasi campuran"
+        },
+        {
+          "id": "T3B9S18",
+          "soalan": "Pilih jawapan yang betul: RM 567.80 + RM 234.50 = ?  A) RM 802.30  B) RM 801.30  C) RM 802.20  D) RM 792.30",
+          "jawapan": "A) RM 802.30",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah wang - pilihan jawapan"
+        },
+        {
+          "id": "T3B9S19",
+          "soalan": "Sebuah sekolah mengumpul RM 3 456 untuk tabung kebajikan. Jumlah itu dibahagi sama rata kepada 6 buah rumah kebajikan. Berapakah setiap rumah kebajikan dapat?",
+          "jawapan": "RM 576",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah wang"
+        },
+        {
+          "id": "T3B9S20",
+          "soalan": "Encik Tan menyimpan RM 500 setiap bulan. Berapakah jumlah simpanannya selepas 8 bulan?",
+          "jawapan": "RM 4 000",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah wang"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 10,
+      "nama_bab": "Panjang dan Jisim",
+      "topik": ["Panjang dalam meter dan sentimeter", "Hubungan antara meter dan sentimeter", "Operasi panjang", "Jisim dalam kilogram dan gram", "Hubungan antara kilogram dan gram", "Operasi jisim", "Menyelesaikan masalah panjang dan jisim"],
+      "soalan": [
+        {
+          "id": "T3B10S1",
+          "soalan": "Tukarkan 3 m kepada cm.",
+          "jawapan": "300 cm",
+          "kategori": "mudah",
+          "kemahiran": "Menukar meter kepada sentimeter"
+        },
+        {
+          "id": "T3B10S2",
+          "soalan": "Tukarkan 5 m 25 cm kepada cm.",
+          "jawapan": "525 cm",
+          "kategori": "mudah",
+          "kemahiran": "Menukar meter dan sentimeter kepada sentimeter"
+        },
+        {
+          "id": "T3B10S3",
+          "soalan": "Tukarkan 450 cm kepada m dan cm.",
+          "jawapan": "4 m 50 cm",
+          "kategori": "sederhana",
+          "kemahiran": "Menukar sentimeter kepada meter dan sentimeter"
+        },
+        {
+          "id": "T3B10S4",
+          "soalan": "Tukarkan 780 cm kepada m dan cm.",
+          "jawapan": "7 m 80 cm",
+          "kategori": "sederhana",
+          "kemahiran": "Menukar sentimeter kepada meter dan sentimeter"
+        },
+        {
+          "id": "T3B10S5",
+          "soalan": "Hitungkan 2 m 35 cm + 1 m 45 cm.",
+          "jawapan": "3 m 80 cm",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah panjang"
+        },
+        {
+          "id": "T3B10S6",
+          "soalan": "Hitungkan 5 m 60 cm - 2 m 30 cm.",
+          "jawapan": "3 m 30 cm",
+          "kategori": "mudah",
+          "kemahiran": "Menolak panjang"
+        },
+        {
+          "id": "T3B10S7",
+          "soalan": "Hitungkan 4 m 20 cm + 3 m 85 cm.",
+          "jawapan": "8 m 5 cm",
+          "kategori": "sukar",
+          "kemahiran": "Menambah panjang dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B10S8",
+          "soalan": "Hitungkan 6 m 10 cm - 3 m 45 cm.",
+          "jawapan": "2 m 65 cm",
+          "kategori": "sukar",
+          "kemahiran": "Menolak panjang dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B10S9",
+          "soalan": "Tukarkan 2 kg kepada g.",
+          "jawapan": "2 000 g",
+          "kategori": "mudah",
+          "kemahiran": "Menukar kilogram kepada gram"
+        },
+        {
+          "id": "T3B10S10",
+          "soalan": "Tukarkan 3 kg 500 g kepada g.",
+          "jawapan": "3 500 g",
+          "kategori": "mudah",
+          "kemahiran": "Menukar kilogram dan gram kepada gram"
+        },
+        {
+          "id": "T3B10S11",
+          "soalan": "Tukarkan 4 200 g kepada kg dan g.",
+          "jawapan": "4 kg 200 g",
+          "kategori": "sederhana",
+          "kemahiran": "Menukar gram kepada kilogram dan gram"
+        },
+        {
+          "id": "T3B10S12",
+          "soalan": "Tukarkan 6 750 g kepada kg dan g.",
+          "jawapan": "6 kg 750 g",
+          "kategori": "sederhana",
+          "kemahiran": "Menukar gram kepada kilogram dan gram"
+        },
+        {
+          "id": "T3B10S13",
+          "soalan": "Hitungkan 2 kg 350 g + 1 kg 450 g.",
+          "jawapan": "3 kg 800 g",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah jisim"
+        },
+        {
+          "id": "T3B10S14",
+          "soalan": "Hitungkan 5 kg 200 g - 2 kg 600 g.",
+          "jawapan": "2 kg 600 g",
+          "kategori": "sukar",
+          "kemahiran": "Menolak jisim dengan mengumpulkan semula"
+        },
+        {
+          "id": "T3B10S15",
+          "soalan": "Panjang tali A ialah 3 m 45 cm dan tali B ialah 2 m 75 cm. Berapakah jumlah panjang kedua-dua tali?",
+          "jawapan": "6 m 20 cm",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah panjang"
+        },
+        {
+          "id": "T3B10S16",
+          "soalan": "Berat sebuah tembikai ialah 2 kg 500 g dan berat sebuah nangka ialah 3 kg 750 g. Berapakah beza berat kedua-duanya?",
+          "jawapan": "1 kg 250 g",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah jisim"
+        },
+        {
+          "id": "T3B10S17",
+          "soalan": "Sebuah papan sepanjang 4 m dipotong kepada 2 bahagian sama panjang. Berapakah panjang setiap bahagian dalam cm?",
+          "jawapan": "200 cm",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah panjang"
+        },
+        {
+          "id": "T3B10S18",
+          "soalan": "Pilih jawapan yang betul: 2 m 60 cm + 1 m 50 cm = ?  A) 4 m 10 cm  B) 3 m 10 cm  C) 4 m 0 cm  D) 3 m 110 cm",
+          "jawapan": "A) 4 m 10 cm",
+          "kategori": "sederhana",
+          "kemahiran": "Menambah panjang - pilihan jawapan"
+        },
+        {
+          "id": "T3B10S19",
+          "soalan": "Berat 5 biji epal yang sama ialah 1 kg 250 g. Berapakah berat setiap biji epal?",
+          "jawapan": "250 g",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah jisim"
+        },
+        {
+          "id": "T3B10S20",
+          "soalan": "Sebuah jalan sepanjang 2 km 500 m. Ali sudah berjalan 1 km 350 m. Berapakah lagi jarak yang perlu dilalui?",
+          "jawapan": "1 km 150 m",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah panjang"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 11,
+      "nama_bab": "Masa",
+      "topik": ["Membaca dan menulis masa", "Hubungan antara jam, minit dan saat", "Operasi masa", "Menyelesaikan masalah masa"],
+      "soalan": [
+        {
+          "id": "T3B11S1",
+          "soalan": "Tulis 'pukul 3:45 petang' dalam format 24 jam.",
+          "jawapan": "15:45",
+          "kategori": "mudah",
+          "kemahiran": "Menukar format masa"
+        },
+        {
+          "id": "T3B11S2",
+          "soalan": "Tulis 18:30 dalam format 12 jam.",
+          "jawapan": "6:30 petang",
+          "kategori": "mudah",
+          "kemahiran": "Menukar format masa"
+        },
+        {
+          "id": "T3B11S3",
+          "soalan": "Berapakah minit dalam 2 jam?",
+          "jawapan": "120 minit",
+          "kategori": "mudah",
+          "kemahiran": "Hubungan jam dan minit"
+        },
+        {
+          "id": "T3B11S4",
+          "soalan": "Berapakah saat dalam 5 minit?",
+          "jawapan": "300 saat",
+          "kategori": "mudah",
+          "kemahiran": "Hubungan minit dan saat"
+        },
+        {
+          "id": "T3B11S5",
+          "soalan": "Berapakah jam dalam 180 minit?",
+          "jawapan": "3 jam",
+          "kategori": "sederhana",
+          "kemahiran": "Menukar minit kepada jam"
+        },
+        {
+          "id": "T3B11S6",
+          "soalan": "Berapakah minit dalam 240 saat?",
+          "jawapan": "4 minit",
+          "kategori": "sederhana",
+          "kemahiran": "Menukar saat kepada minit"
+        },
+        {
+          "id": "T3B11S7",
+          "soalan": "Hitungkan 2 jam 35 minit + 1 jam 45 minit.",
+          "jawapan": "4 jam 20 minit",
+          "kategori": "sukar",
+          "kemahiran": "Menambah masa"
+        },
+        {
+          "id": "T3B11S8",
+          "soalan": "Hitungkan 5 jam 10 minit - 2 jam 40 minit.",
+          "jawapan": "2 jam 30 minit",
+          "kategori": "sukar",
+          "kemahiran": "Menolak masa"
+        },
+        {
+          "id": "T3B11S9",
+          "soalan": "Hitungkan 3 jam 20 minit + 2 jam 50 minit.",
+          "jawapan": "6 jam 10 minit",
+          "kategori": "sukar",
+          "kemahiran": "Menambah masa"
+        },
+        {
+          "id": "T3B11S10",
+          "soalan": "Hitungkan 4 jam 15 minit - 1 jam 35 minit.",
+          "jawapan": "2 jam 40 minit",
+          "kategori": "sukar",
+          "kemahiran": "Menolak masa"
+        },
+        {
+          "id": "T3B11S11",
+          "soalan": "Sekolah bermula pukul 7:30 pagi dan tamat pukul 1:00 petang. Berapakah tempoh persekolahan?",
+          "jawapan": "5 jam 30 minit",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah masa"
+        },
+        {
+          "id": "T3B11S12",
+          "soalan": "Sebuah filem bermula pukul 2:15 petang dan tamat pukul 4:30 petang. Berapakah tempoh filem?",
+          "jawapan": "2 jam 15 minit",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah masa"
+        },
+        {
+          "id": "T3B11S13",
+          "soalan": "Ali mula membuat kerja sekolah pukul 3:00 petang dan siap pukul 4:45 petang. Berapakah masa yang diambil?",
+          "jawapan": "1 jam 45 minit",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah masa"
+        },
+        {
+          "id": "T3B11S14",
+          "soalan": "Puan Siva mengambil masa 45 minit untuk memasak. Jika dia mula memasak pukul 5:15 petang, pukul berapakah dia siap?",
+          "jawapan": "6:00 petang",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah masa"
+        },
+        {
+          "id": "T3B11S15",
+          "soalan": "Sebuah bas bertolak dari Kuala Lumpur pukul 9:00 pagi dan tiba di Pulau Pinang pukul 1:30 petang. Berapakah tempoh perjalanan?",
+          "jawapan": "4 jam 30 minit",
+          "kategori": "sederhana",
+          "kemahiran": "Penyelesaian masalah masa"
+        },
+        {
+          "id": "T3B11S16",
+          "soalan": "Hitungkan 1 jam 50 minit x 3.",
+          "jawapan": "5 jam 30 minit",
+          "kategori": "sukar",
+          "kemahiran": "Mendarab masa"
+        },
+        {
+          "id": "T3B11S17",
+          "soalan": "Hitungkan 6 jam 30 minit / 3.",
+          "jawapan": "2 jam 10 minit",
+          "kategori": "sederhana",
+          "kemahiran": "Membahagi masa"
+        },
+        {
+          "id": "T3B11S18",
+          "soalan": "Pilih jawapan yang betul: 3 jam 25 minit + 2 jam 50 minit = ?  A) 6 jam 15 minit  B) 5 jam 75 minit  C) 6 jam 5 minit  D) 5 jam 15 minit",
+          "jawapan": "A) 6 jam 15 minit",
+          "kategori": "sukar",
+          "kemahiran": "Menambah masa - pilihan jawapan"
+        },
+        {
+          "id": "T3B11S19",
+          "soalan": "Sebuah kereta bertolak pukul 8:45 pagi dan tiba selepas 3 jam 20 minit. Pukul berapakah kereta itu tiba?",
+          "jawapan": "12:05 tengah hari",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah masa"
+        },
+        {
+          "id": "T3B11S20",
+          "soalan": "Encik Lim bekerja selama 8 jam sehari. Berapakah jumlah jam bekerja dalam 5 hari?",
+          "jawapan": "40 jam",
+          "kategori": "mudah",
+          "kemahiran": "Penyelesaian masalah masa"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 12,
+      "nama_bab": "Bentuk 2 Dimensi dan 3 Dimensi",
+      "topik": ["Mengenal bentuk 2D", "Sifat bentuk 2D", "Mengenal bentuk 3D", "Sifat bentuk 3D", "Jaring bentuk 3D", "Menyelesaikan masalah berkaitan bentuk"],
+      "soalan": [
+        {
+          "id": "T3B12S1",
+          "soalan": "Berapakah bilangan sisi bagi sebuah segi empat tepat?",
+          "jawapan": "4 sisi",
+          "kategori": "mudah",
+          "kemahiran": "Sifat bentuk 2D"
+        },
+        {
+          "id": "T3B12S2",
+          "soalan": "Berapakah bilangan bucu bagi sebuah segi tiga?",
+          "jawapan": "3 bucu",
+          "kategori": "mudah",
+          "kemahiran": "Sifat bentuk 2D"
+        },
+        {
+          "id": "T3B12S3",
+          "soalan": "Berapakah bilangan sisi bagi sebuah segi enam?",
+          "jawapan": "6 sisi",
+          "kategori": "mudah",
+          "kemahiran": "Sifat bentuk 2D"
+        },
+        {
+          "id": "T3B12S4",
+          "soalan": "Apakah nama bentuk yang mempunyai 5 sisi?",
+          "jawapan": "Segi lima",
+          "kategori": "mudah",
+          "kemahiran": "Mengenal bentuk 2D"
+        },
+        {
+          "id": "T3B12S5",
+          "soalan": "Nyatakan satu perbezaan antara segi empat sama dan segi empat tepat.",
+          "jawapan": "Segi empat sama mempunyai semua sisi sama panjang, segi empat tepat mempunyai sisi bertentangan sama panjang",
+          "kategori": "sederhana",
+          "kemahiran": "Membanding bentuk 2D"
+        },
+        {
+          "id": "T3B12S6",
+          "soalan": "Berapakah bilangan permukaan bagi sebuah kubus?",
+          "jawapan": "6 permukaan",
+          "kategori": "mudah",
+          "kemahiran": "Sifat bentuk 3D"
+        },
+        {
+          "id": "T3B12S7",
+          "soalan": "Berapakah bilangan bucu bagi sebuah kubus?",
+          "jawapan": "8 bucu",
+          "kategori": "mudah",
+          "kemahiran": "Sifat bentuk 3D"
+        },
+        {
+          "id": "T3B12S8",
+          "soalan": "Berapakah bilangan tepi bagi sebuah kubus?",
+          "jawapan": "12 tepi",
+          "kategori": "sederhana",
+          "kemahiran": "Sifat bentuk 3D"
+        },
+        {
+          "id": "T3B12S9",
+          "soalan": "Apakah bentuk permukaan alas sebuah silinder?",
+          "jawapan": "Bulatan",
+          "kategori": "mudah",
+          "kemahiran": "Sifat bentuk 3D"
+        },
+        {
+          "id": "T3B12S10",
+          "soalan": "Apakah nama bentuk 3D yang mempunyai 6 permukaan segi empat sama?",
+          "jawapan": "Kubus",
+          "kategori": "mudah",
+          "kemahiran": "Mengenal bentuk 3D"
+        },
+        {
+          "id": "T3B12S11",
+          "soalan": "Berapakah bilangan permukaan bagi sebuah sfera?",
+          "jawapan": "1 permukaan melengkung",
+          "kategori": "sederhana",
+          "kemahiran": "Sifat bentuk 3D"
+        },
+        {
+          "id": "T3B12S12",
+          "soalan": "Apakah bentuk 3D yang mempunyai 1 permukaan bulat dan 1 bucu?",
+          "jawapan": "Kon",
+          "kategori": "sederhana",
+          "kemahiran": "Mengenal bentuk 3D"
+        },
+        {
+          "id": "T3B12S13",
+          "soalan": "Berapakah bilangan sisi bagi sebuah oktagon?",
+          "jawapan": "8 sisi",
+          "kategori": "sederhana",
+          "kemahiran": "Sifat bentuk 2D"
+        },
+        {
+          "id": "T3B12S14",
+          "soalan": "Nyatakan bentuk jaring bagi sebuah kubus.",
+          "jawapan": "6 buah segi empat sama yang disambungkan",
+          "kategori": "sukar",
+          "kemahiran": "Jaring bentuk 3D"
+        },
+        {
+          "id": "T3B12S15",
+          "soalan": "Sebuah kotak kasut berbentuk apakah?",
+          "jawapan": "Kuboid",
+          "kategori": "mudah",
+          "kemahiran": "Mengenal bentuk 3D dalam kehidupan"
+        },
+        {
+          "id": "T3B12S16",
+          "soalan": "Berapakah bilangan permukaan bagi sebuah piramid segi empat?",
+          "jawapan": "5 permukaan",
+          "kategori": "sukar",
+          "kemahiran": "Sifat bentuk 3D"
+        },
+        {
+          "id": "T3B12S17",
+          "soalan": "Pilih jawapan yang betul: Bentuk manakah mempunyai 3 bucu?  A) Segi empat  B) Segi tiga  C) Segi lima  D) Bulatan",
+          "jawapan": "B) Segi tiga",
+          "kategori": "mudah",
+          "kemahiran": "Mengenal bentuk 2D - pilihan jawapan"
+        },
+        {
+          "id": "T3B12S18",
+          "soalan": "Apakah perbezaan antara kubus dan kuboid?",
+          "jawapan": "Kubus mempunyai semua sisi sama panjang, kuboid mempunyai sisi bertentangan sama panjang",
+          "kategori": "sederhana",
+          "kemahiran": "Membanding bentuk 3D"
+        },
+        {
+          "id": "T3B12S19",
+          "soalan": "Berapakah jumlah sisi dan bucu bagi sebuah segi empat tepat?",
+          "jawapan": "4 sisi dan 4 bucu, jumlah = 8",
+          "kategori": "sederhana",
+          "kemahiran": "Sifat bentuk 2D"
+        },
+        {
+          "id": "T3B12S20",
+          "soalan": "Sebuah tin minuman berbentuk apakah? Nyatakan bilangan permukaan dan bentuk setiap permukaan.",
+          "jawapan": "Silinder, 3 permukaan (2 bulatan dan 1 permukaan melengkung)",
+          "kategori": "sederhana",
+          "kemahiran": "Sifat bentuk 3D dalam kehidupan"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 13,
+      "nama_bab": "Pengurusan Data",
+      "topik": ["Mengumpul dan menyusun data", "Carta palang", "Membaca dan mentafsir carta palang", "Jadual data", "Menyelesaikan masalah pengurusan data"],
+      "soalan": [
+        {
+          "id": "T3B13S1",
+          "soalan": "Dalam satu tinjauan, 15 orang murid suka epal, 10 orang suka oren dan 8 orang suka pisang. Apakah buah kegemaran paling popular?",
+          "jawapan": "Epal",
+          "kategori": "mudah",
+          "kemahiran": "Mentafsir data"
+        },
+        {
+          "id": "T3B13S2",
+          "soalan": "Berapakah jumlah murid dalam tinjauan jika 12 suka biru, 8 suka merah dan 5 suka hijau?",
+          "jawapan": "25 orang",
+          "kategori": "mudah",
+          "kemahiran": "Mengumpul data"
+        },
+        {
+          "id": "T3B13S3",
+          "soalan": "Dalam carta palang, bilangan murid yang suka matematik ialah 20 dan sains ialah 15. Berapakah beza bilangan murid?",
+          "jawapan": "5 orang",
+          "kategori": "mudah",
+          "kemahiran": "Membaca carta palang"
+        },
+        {
+          "id": "T3B13S4",
+          "soalan": "Jadual menunjukkan bilangan buku yang dibaca: Ali = 12, Abu = 8, Siti = 15. Siapakah yang membaca paling banyak?",
+          "jawapan": "Siti",
+          "kategori": "mudah",
+          "kemahiran": "Membaca jadual data"
+        },
+        {
+          "id": "T3B13S5",
+          "soalan": "Dalam satu carta palang, palang bagi kucing mencapai 25 dan anjing mencapai 18. Berapakah jumlah haiwan peliharaan?",
+          "jawapan": "43 ekor",
+          "kategori": "mudah",
+          "kemahiran": "Mentafsir carta palang"
+        },
+        {
+          "id": "T3B13S6",
+          "soalan": "Data berikut menunjukkan markah ujian: 78, 85, 92, 67, 85. Apakah markah tertinggi?",
+          "jawapan": "92",
+          "kategori": "mudah",
+          "kemahiran": "Menyusun data"
+        },
+        {
+          "id": "T3B13S7",
+          "soalan": "Data berikut menunjukkan markah ujian: 78, 85, 92, 67, 85. Apakah markah terendah?",
+          "jawapan": "67",
+          "kategori": "mudah",
+          "kemahiran": "Menyusun data"
+        },
+        {
+          "id": "T3B13S8",
+          "soalan": "Dalam satu carta palang, bilangan pelancong: Januari = 120, Februari = 95, Mac = 150. Pada bulan manakah paling ramai pelancong?",
+          "jawapan": "Mac",
+          "kategori": "mudah",
+          "kemahiran": "Membaca carta palang"
+        },
+        {
+          "id": "T3B13S9",
+          "soalan": "Berdasarkan soalan T3B13S8, berapakah jumlah pelancong dalam tiga bulan?",
+          "jawapan": "365 orang",
+          "kategori": "sederhana",
+          "kemahiran": "Mentafsir carta palang"
+        },
+        {
+          "id": "T3B13S10",
+          "soalan": "Jadual menunjukkan jualan: Isnin = RM 250, Selasa = RM 180, Rabu = RM 320, Khamis = RM 290. Berapakah jumlah jualan?",
+          "jawapan": "RM 1 040",
+          "kategori": "sederhana",
+          "kemahiran": "Membaca jadual data"
+        },
+        {
+          "id": "T3B13S11",
+          "soalan": "Berdasarkan soalan T3B13S10, pada hari manakah jualan paling tinggi?",
+          "jawapan": "Rabu",
+          "kategori": "mudah",
+          "kemahiran": "Mentafsir jadual data"
+        },
+        {
+          "id": "T3B13S12",
+          "soalan": "Dalam satu tinjauan makanan kegemaran: nasi lemak = 20, mee goreng = 15, roti canai = 12, kuih = 8. Berapakah beza antara paling popular dan paling tidak popular?",
+          "jawapan": "12 orang",
+          "kategori": "sederhana",
+          "kemahiran": "Mentafsir data"
+        },
+        {
+          "id": "T3B13S13",
+          "soalan": "Carta palang menunjukkan bilangan buku: Minggu 1 = 45, Minggu 2 = 38, Minggu 3 = 52, Minggu 4 = 41. Berapakah purata buku setiap minggu?",
+          "jawapan": "44 buku",
+          "kategori": "sukar",
+          "kemahiran": "Mentafsir carta palang"
+        },
+        {
+          "id": "T3B13S14",
+          "soalan": "Jadual menunjukkan kehadiran murid: Isnin = 35, Selasa = 33, Rabu = 36, Khamis = 34, Jumaat = 32. Pada hari manakah kehadiran paling rendah?",
+          "jawapan": "Jumaat",
+          "kategori": "mudah",
+          "kemahiran": "Membaca jadual data"
+        },
+        {
+          "id": "T3B13S15",
+          "soalan": "Berdasarkan soalan T3B13S14, berapakah jumlah kehadiran dalam seminggu?",
+          "jawapan": "170 orang",
+          "kategori": "sederhana",
+          "kemahiran": "Mentafsir jadual data"
+        },
+        {
+          "id": "T3B13S16",
+          "soalan": "Dalam satu carta palang, sukan kegemaran: bola sepak = 30, badminton = 22, bola keranjang = 18, renang = 15. Berapakah lebih ramai yang suka bola sepak berbanding badminton?",
+          "jawapan": "8 orang",
+          "kategori": "sederhana",
+          "kemahiran": "Mentafsir carta palang"
+        },
+        {
+          "id": "T3B13S17",
+          "soalan": "Pilih jawapan yang betul: Jika carta palang menunjukkan A = 15, B = 20, C = 10, berapakah jumlah?  A) 40  B) 45  C) 50  D) 35",
+          "jawapan": "B) 45",
+          "kategori": "mudah",
+          "kemahiran": "Membaca carta palang - pilihan jawapan"
+        },
+        {
+          "id": "T3B13S18",
+          "soalan": "Sebuah kedai menjual 45, 38, 52, 41, 49 unit barang dalam 5 hari berturut-turut. Susun data dalam tertib menaik.",
+          "jawapan": "38, 41, 45, 49, 52",
+          "kategori": "sederhana",
+          "kemahiran": "Menyusun data"
+        },
+        {
+          "id": "T3B13S19",
+          "soalan": "Dalam satu carta palang, bilangan murid mengikut tingkatan: Tahun 1 = 40, Tahun 2 = 35, Tahun 3 = 38. Berapakah lebih ramai murid Tahun 1 berbanding Tahun 2?",
+          "jawapan": "5 orang",
+          "kategori": "mudah",
+          "kemahiran": "Mentafsir carta palang"
+        },
+        {
+          "id": "T3B13S20",
+          "soalan": "Jadual menunjukkan skor: Ali = 85, Abu = 72, Siti = 90, Aminah = 78. Siapakah mendapat skor kedua tertinggi?",
+          "jawapan": "Ali",
+          "kategori": "sederhana",
+          "kemahiran": "Mentafsir jadual data"
+        }
+      ]
+    },
+    {
+      "nomor_bab": 14,
+      "nama_bab": "Pola dan Urutan",
+      "topik": ["Mengenali dan menerangkan pola", "Melengkapkan pola nombor", "Pola nombor menaik dan menurun", "Pola berulang", "Menyelesaikan masalah pola"],
+      "soalan": [
+        {
+          "id": "T3B14S1",
+          "soalan": "Apakah nombor seterusnya dalam pola: 2, 4, 6, 8, ___?",
+          "jawapan": "10",
+          "kategori": "mudah",
+          "kemahiran": "Pola nombor menaik"
+        },
+        {
+          "id": "T3B14S2",
+          "soalan": "Apakah nombor seterusnya dalam pola: 5, 10, 15, 20, ___?",
+          "jawapan": "25",
+          "kategori": "mudah",
+          "kemahiran": "Pola nombor menaik"
+        },
+        {
+          "id": "T3B14S3",
+          "soalan": "Apakah nombor seterusnya dalam pola: 100, 90, 80, 70, ___?",
+          "jawapan": "60",
+          "kategori": "mudah",
+          "kemahiran": "Pola nombor menurun"
+        },
+        {
+          "id": "T3B14S4",
+          "soalan": "Apakah nombor seterusnya dalam pola: 3, 6, 9, 12, ___?",
+          "jawapan": "15",
+          "kategori": "mudah",
+          "kemahiran": "Pola nombor menaik"
+        },
+        {
+          "id": "T3B14S5",
+          "soalan": "Apakah nombor seterusnya dalam pola: 1, 4, 7, 10, ___?",
+          "jawapan": "13",
+          "kategori": "sederhana",
+          "kemahiran": "Pola nombor menaik"
+        },
+        {
+          "id": "T3B14S6",
+          "soalan": "Apakah nombor seterusnya dalam pola: 50, 45, 40, 35, ___?",
+          "jawapan": "30",
+          "kategori": "mudah",
+          "kemahiran": "Pola nombor menurun"
+        },
+        {
+          "id": "T3B14S7",
+          "soalan": "Lengkapkan pola: 100, 200, 300, ___, 500.",
+          "jawapan": "400",
+          "kategori": "mudah",
+          "kemahiran": "Melengkapkan pola nombor"
+        },
+        {
+          "id": "T3B14S8",
+          "soalan": "Lengkapkan pola: 2, 6, 10, 14, ___, 22.",
+          "jawapan": "18",
+          "kategori": "sederhana",
+          "kemahiran": "Melengkapkan pola nombor"
+        },
+        {
+          "id": "T3B14S9",
+          "soalan": "Lengkapkan pola: 80, 72, 64, ___, 48.",
+          "jawapan": "56",
+          "kategori": "sukar",
+          "kemahiran": "Melengkapkan pola nombor menurun"
+        },
+        {
+          "id": "T3B14S10",
+          "soalan": "Apakah pola bagi urutan: 3, 6, 12, 24?",
+          "jawapan": "Setiap nombor didarab 2",
+          "kategori": "sukar",
+          "kemahiran": "Menerangkan pola"
+        },
+        {
+          "id": "T3B14S11",
+          "soalan": "Apakah nombor seterusnya dalam pola berulang: 1, 2, 3, 1, 2, 3, 1, 2, ___?",
+          "jawapan": "3",
+          "kategori": "mudah",
+          "kemahiran": "Pola berulang"
+        },
+        {
+          "id": "T3B14S12",
+          "soalan": "Apakah nombor seterusnya dalam pola: 1, 1, 2, 3, 5, 8, ___?",
+          "jawapan": "13",
+          "kategori": "sukar",
+          "kemahiran": "Pola Fibonacci"
+        },
+        {
+          "id": "T3B14S13",
+          "soalan": "Lengkapkan pola: 5, 10, 20, 40, ___.",
+          "jawapan": "80",
+          "kategori": "sukar",
+          "kemahiran": "Pola nombor darab"
+        },
+        {
+          "id": "T3B14S14",
+          "soalan": "Tentukan pola bagi urutan: 1 000, 900, 800, 700.",
+          "jawapan": "Menurun 100 setiap kali",
+          "kategori": "mudah",
+          "kemahiran": "Menerangkan pola"
+        },
+        {
+          "id": "T3B14S15",
+          "soalan": "Lengkapkan pola: 11, 22, 33, ___, 55.",
+          "jawapan": "44",
+          "kategori": "mudah",
+          "kemahiran": "Melengkapkan pola nombor"
+        },
+        {
+          "id": "T3B14S16",
+          "soalan": "Apakah nombor seterusnya dalam pola: 2, 5, 8, 11, 14, ___?",
+          "jawapan": "17",
+          "kategori": "sederhana",
+          "kemahiran": "Pola nombor menaik"
+        },
+        {
+          "id": "T3B14S17",
+          "soalan": "Pilih jawapan yang betul: Apakah nombor seterusnya dalam pola 4, 8, 16, 32, ___?  A) 48  B) 64  C) 40  D) 56",
+          "jawapan": "B) 64",
+          "kategori": "sukar",
+          "kemahiran": "Pola nombor darab - pilihan jawapan"
+        },
+        {
+          "id": "T3B14S18",
+          "soalan": "Dalam satu pola, nombor bermula dari 50 dan berkurang 7 setiap kali. Apakah nombor ketiga?",
+          "jawapan": "36",
+          "kategori": "sederhana",
+          "kemahiran": "Membina pola"
+        },
+        {
+          "id": "T3B14S19",
+          "soalan": "Ali menyimpan wang dengan pola: Minggu 1 = RM 5, Minggu 2 = RM 10, Minggu 3 = RM 15. Berapakah simpanan pada Minggu 8?",
+          "jawapan": "RM 40",
+          "kategori": "sukar",
+          "kemahiran": "Penyelesaian masalah pola"
+        },
+        {
+          "id": "T3B14S20",
+          "soalan": "Lengkapkan pola: 1, 3, 6, 10, 15, ___ (pola nombor segi tiga).",
+          "jawapan": "21",
+          "kategori": "sukar",
+          "kemahiran": "Pola nombor segi tiga"
+        }
+      ]
+    }
+  ]
+}

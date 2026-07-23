@@ -1,0 +1,110 @@
+Tahun,Bab,No_Soalan,Topik,Soalan,Jawapan,Tahap_Kesukaran,Markah
+1,"Nombor Bulat hingga 100",T1-B1-Q1,"Baca dan tulis nombor","Tulis nombor 47 dalam perkataan.",empat puluh tujuh,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q2,"Baca dan tulis nombor","Tulis 'lapan puluh tiga' dalam angka.",83,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q3,"Susun nombor","Susun nombor berikut dalam urutan menaik: 23, 45, 12, 67, 34","12, 23, 34, 45, 67",Sederhana,2
+1,"Nombor Bulat hingga 100",T1-B1-Q4,"Susun nombor","Susun nombor berikut dalam urutan menurun: 89, 56, 78, 34, 91","91, 89, 78, 56, 34",Sederhana,2
+1,"Nombor Bulat hingga 100",T1-B1-Q5,"Nilai tempat","Apakah nilai tempat bagi digit 6 dalam nombor 65?",puluh,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q6,"Nilai tempat","Apakah nilai digit 4 dalam nombor 48?",40,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q7,"Nilai tempat","Tulis 72 dalam bentuk nilai tempat.",7 puluh + 2 sa = 70 + 2,Sederhana,2
+1,"Nombor Bulat hingga 100",T1-B1-Q8,"Bundarkan nombor","Bundarkan 37 kepada puluh terdekat.",40,Sederhana,1
+1,"Nombor Bulat hingga 100",T1-B1-Q9,"Bundarkan nombor","Bundarkan 64 kepada puluh terdekat.",60,Sederhana,1
+1,"Nombor Bulat hingga 100",T1-B1-Q10,"Nilai tempat","Lengkapkan: 5 puluh + 8 sa = ___",58,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q11,"Susun nombor","Apakah nombor selepas 59?",60,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q12,"Susun nombor","Apakah nombor sebelum 80?",79,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q13,"Pola nombor","Kira secara lonjakan 5 bermula dari 5 hingga 50.","5, 10, 15, 20, 25, 30, 35, 40, 45, 50",Sederhana,2
+1,"Nombor Bulat hingga 100",T1-B1-Q14,"Pola nombor","Kira secara lonjakan 10 bermula dari 10 hingga 100.","10, 20, 30, 40, 50, 60, 70, 80, 90, 100",Sederhana,2
+1,"Nombor Bulat hingga 100",T1-B1-Q15,"Baca dan tulis nombor","Tulis nombor 100 dalam perkataan.",seratus,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q16,"Susun nombor","Berapakah 1 lebih daripada 49?",50,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q17,"Susun nombor","Berapakah 1 kurang daripada 71?",70,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q18,"Bandingkan nombor","Bandingkan: 56 ___ 65 (isi dengan >, < atau =)",<,Sederhana,1
+1,"Nombor Bulat hingga 100",T1-B1-Q19,"Bandingkan nombor","Bandingkan: 88 ___ 88 (isi dengan >, < atau =)",=,Mudah,1
+1,"Nombor Bulat hingga 100",T1-B1-Q20,"Nombor ganjil/genap","Tulis nombor genap antara 1 hingga 20.","2, 4, 6, 8, 10, 12, 14, 16, 18, 20",Sederhana,3
+1,"Operasi Asas Aritmetik",T1-B2-Q1,Tambah,5 + 3 = ?,8,Mudah,1
+1,"Operasi Asas Aritmetik",T1-B2-Q2,Tambah,12 + 7 = ?,19,Mudah,1
+1,"Operasi Asas Aritmetik",T1-B2-Q3,Tambah,25 + 14 = ?,39,Sederhana,2
+1,"Operasi Asas Aritmetik",T1-B2-Q4,Tambah,36 + 28 = ?,64,Sukar,2
+1,"Operasi Asas Aritmetik",T1-B2-Q5,"Masalah berayat","Ali mempunyai 15 biji guli. Dia mendapat 8 biji lagi. Berapakah jumlah guli Ali sekarang?",23 biji,Sederhana,2
+1,"Operasi Asas Aritmetik",T1-B2-Q6,Tolak,9 - 4 = ?,5,Mudah,1
+1,"Operasi Asas Aritmetik",T1-B2-Q7,Tolak,18 - 7 = ?,11,Mudah,1
+1,"Operasi Asas Aritmetik",T1-B2-Q8,Tolak,45 - 23 = ?,22,Sederhana,2
+1,"Operasi Asas Aritmetik",T1-B2-Q9,Tolak,60 - 37 = ?,23,Sukar,2
+1,"Operasi Asas Aritmetik",T1-B2-Q10,"Masalah berayat","Siti mempunyai 30 batang pensel. Dia memberi 12 batang kepada adiknya. Berapakah pensel yang tinggal?",18 batang,Sederhana,2
+1,"Operasi Asas Aritmetik",T1-B2-Q11,Darab,2 x 3 = ?,6,Mudah,1
+1,"Operasi Asas Aritmetik",T1-B2-Q12,Darab,4 x 5 = ?,20,Mudah,1
+1,"Operasi Asas Aritmetik",T1-B2-Q13,Darab,3 x 7 = ?,21,Sederhana,1
+1,"Operasi Asas Aritmetik",T1-B2-Q14,Darab,5 x 6 = ?,30,Sederhana,1
+1,"Operasi Asas Aritmetik",T1-B2-Q15,"Masalah berayat","Sebuah kotak mengandungi 4 biji epal. Berapakah biji epal dalam 5 kotak?",20 biji,Sederhana,2
+1,"Operasi Asas Aritmetik",T1-B2-Q16,Bahagi,10 / 2 = ?,5,Mudah,1
+1,"Operasi Asas Aritmetik",T1-B2-Q17,Bahagi,12 / 3 = ?,4,Mudah,1
+1,"Operasi Asas Aritmetik",T1-B2-Q18,Bahagi,18 / 6 = ?,3,Sederhana,1
+1,"Operasi Asas Aritmetik",T1-B2-Q19,"Masalah berayat","20 biji gula-gula dibahagikan sama rata kepada 4 orang kanak-kanak. Berapakah biji gula-gula setiap seorang?",5 biji,Sederhana,2
+1,"Operasi Asas Aritmetik",T1-B2-Q20,"Operasi bercampur",10 + 5 - 3 = ?,12,Sederhana,2
+1,"Operasi Asas Aritmetik",T1-B2-Q21,"Operasi bercampur",20 - 8 + 6 = ?,18,Sederhana,2
+1,"Operasi Asas Aritmetik",T1-B2-Q22,"Operasi bercampur",3 x 2 + 4 = ?,10,Sukar,2
+1,"Operasi Asas Aritmetik",T1-B2-Q23,"Operasi bercampur",15 + 25 - 10 = ?,30,Sederhana,2
+1,"Operasi Asas Aritmetik",T1-B2-Q24,"Masalah berayat","Ahmad ada 50 sen. Dia beli gula-gula 20 sen. Berapakah baki wangnya?",30 sen,Sederhana,2
+1,"Operasi Asas Aritmetik",T1-B2-Q25,"Masalah berayat","Dalam sebuah bas ada 25 penumpang. Di hentian pertama, 8 orang turun dan 5 orang naik. Berapakah penumpang sekarang?",22 orang,Sukar,3
+1,Pecahan,T1-B3-Q1,"Pengenalan pecahan","Sebuah pizza dibahagikan kepada 4 bahagian sama besar. Ali makan 1 bahagian. Tulis pecahan pizza yang dimakan oleh Ali.",1/4,Mudah,1
+1,Pecahan,T1-B3-Q2,"Pengenalan pecahan","Tulis pecahan bagi 2 bahagian daripada 3 bahagian yang sama besar.",2/3,Mudah,1
+1,Pecahan,T1-B3-Q3,"Pecahan daripada keseluruhan","Sebuah kek dibahagikan kepada 8 bahagian sama. Siti makan 3 bahagian. Berapakah pecahan kek yang tinggal?",5/8,Sederhana,2
+1,Pecahan,T1-B3-Q4,"Pecahan daripada keseluruhan","Warnakan 1/2 daripada 6 buah bulatan.",3 bulatan,Mudah,1
+1,Pecahan,T1-B3-Q5,"Bandingkan pecahan","Bandingkan: 1/4 ___ 1/2 (isi dengan >, < atau =)",<,Sederhana,1
+1,Pecahan,T1-B3-Q6,"Bandingkan pecahan","Bandingkan: 3/4 ___ 1/4 (isi dengan >, < atau =)",>,Mudah,1
+1,Pecahan,T1-B3-Q7,"Pecahan setara","Tulis satu pecahan yang setara dengan 1/2.",2/4,Sederhana,1
+1,Pecahan,T1-B3-Q8,"Pengenalan pecahan","Sebuah coklat dibahagikan kepada 6 bahagian sama. Ahmad makan 2 bahagian. Tulis pecahan coklat yang dimakan.",2/6,Mudah,1
+1,Pecahan,T1-B3-Q9,"Pecahan daripada keseluruhan","Daripada 10 biji epal, 3 biji telah rosak. Berapakah pecahan epal yang rosak?",3/10,Sederhana,2
+1,Pecahan,T1-B3-Q10,"Bandingkan pecahan","Bandingkan: 2/3 ___ 1/3 (isi dengan >, < atau =)",>,Mudah,1
+1,Wang,T1-B4-Q1,"Nilai wang","Berapakah nilai 3 keping syiling 10 sen?",30 sen,Mudah,1
+1,Wang,T1-B4-Q2,"Tukaran wang","Tukarkan RM1 kepada sen.",100 sen,Mudah,1
+1,Wang,T1-B4-Q3,"Operasi wang","Berapakah jumlah 50 sen + 20 sen + 10 sen?",80 sen,Mudah,1
+1,Wang,T1-B4-Q4,"Masalah berayat","Ali membeli buku berharga 50 sen. Dia memberi RM1. Berapakah baki wangnya?",50 sen,Sederhana,2
+1,Wang,T1-B4-Q5,"Operasi wang","Siti mempunyai 2 keping syiling 20 sen dan 3 keping syiling 10 sen. Berapakah jumlah wangnya?",70 sen,Sederhana,2
+1,Wang,T1-B4-Q6,"Nilai wang","Berapakah nilai 5 keping syiling 5 sen?",25 sen,Mudah,1
+1,Wang,T1-B4-Q7,"Masalah berayat","Ahmad ada RM1. Dia beli pensel 30 sen dan pemadam 20 sen. Berapakah baki wangnya?",50 sen,Sederhana,2
+1,Wang,T1-B4-Q8,"Tukaran wang","Tulis RM2.50 dalam sen.",250 sen,Sederhana,1
+1,Wang,T1-B4-Q9,"Operasi wang","Sebuah gula-gula berharga 20 sen. Berapakah harga 4 biji gula-gula?",80 sen,Sederhana,2
+1,Wang,T1-B4-Q10,"Operasi wang","Berapakah jumlah RM1 + 50 sen + 20 sen?",RM1.70,Sederhana,2
+1,Wang,T1-B4-Q11,"Operasi wang","Kakak mempunyai RM5. Adik mempunyai RM2. Berapakah jumlah wang mereka?",RM7,Mudah,1
+1,Wang,T1-B4-Q12,"Operasi wang","Sebuah roti berharga RM2. Berapakah harga 3 biji roti?",RM6,Sederhana,2
+1,"Panjang dan Jisim",T1-B5-Q1,"Tukaran unit","Tukar 1 m kepada cm.",100 cm,Mudah,1
+1,"Panjang dan Jisim",T1-B5-Q2,"Tukaran unit","Tukar 1 kg kepada g.",1000 g,Mudah,1
+1,"Panjang dan Jisim",T1-B5-Q3,"Operasi panjang","Panjang pensel ialah 15 cm. Panjang pembaris ialah 30 cm. Berapakah beza panjang mereka?",15 cm,Sederhana,2
+1,"Panjang dan Jisim",T1-B5-Q4,"Operasi jisim","Jisim sebiji tembikai ialah 2 kg. Berapakah jisim 3 biji tembikai?",6 kg,Sederhana,2
+1,"Panjang dan Jisim",T1-B5-Q5,"Operasi panjang","Panjang meja ialah 80 cm. Panjang kerusi ialah 50 cm. Berapakah jumlah panjang mereka?",130 cm,Sederhana,2
+1,"Panjang dan Jisim",T1-B5-Q6,"Tukaran unit","Tukar 2 m kepada cm.",200 cm,Mudah,1
+1,"Panjang dan Jisim",T1-B5-Q7,"Tukaran unit","Tukar 3 kg kepada g.",3000 g,Mudah,1
+1,"Panjang dan Jisim",T1-B5-Q8,"Operasi panjang","Ali tinggi 120 cm. Abu tinggi 115 cm. Berapakah beza ketinggian mereka?",5 cm,Sederhana,2
+1,"Panjang dan Jisim",T1-B5-Q9,"Operasi jisim","Jisim seekor kucing ialah 3 kg. Jisim seekor anjing ialah 5 kg. Berapakah jumlah jisim mereka?",8 kg,Mudah,1
+1,"Panjang dan Jisim",T1-B5-Q10,"Operasi panjang","Seutas tali panjang 50 cm dipotong 20 cm. Berapakah panjang tali yang tinggal?",30 cm,Sederhana,2
+1,Masa,T1-B6-Q1,"Hubungan unit masa","1 jam = ___ minit",60 minit,Mudah,1
+1,Masa,T1-B6-Q2,"Tempoh masa","Sekolah bermula pukul 7:30 pagi dan berakhir pukul 12:30 tengah hari. Berapakah tempoh persekolahan?",5 jam,Sederhana,2
+1,Masa,T1-B6-Q3,"Operasi masa","Ali bangun tidur pukul 6:00 pagi. Dia bersiap selama 30 minit. Pukul berapakah dia siap?",6:30 pagi,Sederhana,2
+1,Masa,T1-B6-Q4,"Baca dan tulis masa","Tulis 'pukul tiga petang' dalam format 12 jam.",3:00 petang,Mudah,1
+1,Masa,T1-B6-Q5,"Baca dan tulis masa","Tulis 'pukul sembilan malam' dalam format 12 jam.",9:00 malam,Mudah,1
+1,Masa,T1-B6-Q6,"Tempoh masa","Siti mula membuat kerja sekolah pukul 4:00 petang dan selesai pukul 5:00 petang. Berapakah tempoh dia membuat kerja sekolah?",1 jam,Mudah,1
+1,Masa,T1-B6-Q7,"Operasi masa","Ahmad mula bermain pukul 3:30 petang dan bermain selama 1 jam. Pukul berapakah dia berhenti bermain?",4:30 petang,Sederhana,2
+1,Masa,T1-B6-Q8,"Hubungan unit masa","Berapakah minit dalam setengah jam?",30 minit,Mudah,1
+1,Masa,T1-B6-Q9,"Hubungan unit masa","Berapakah jam dalam 120 minit?",2 jam,Sederhana,1
+1,Masa,T1-B6-Q10,"Tempoh masa","Filem bermula pukul 2:00 petang dan tamat pukul 4:00 petang. Berapakah tempoh filem?",2 jam,Mudah,1
+1,"Bentuk dan Ruang",T1-B7-Q1,"Ciri-ciri bentuk 2D","Berapakah sisi bagi segi tiga?",3 sisi,Mudah,1
+1,"Bentuk dan Ruang",T1-B7-Q2,"Ciri-ciri bentuk 2D","Berapakah bucu bagi segi empat sama?",4 bucu,Mudah,1
+1,"Bentuk dan Ruang",T1-B7-Q3,"Ciri-ciri bentuk 2D","Namakan bentuk yang mempunyai 3 sisi dan 3 bucu.",segi tiga,Mudah,1
+1,"Bentuk dan Ruang",T1-B7-Q4,"Ciri-ciri bentuk 2D","Berapakah sisi bagi segi empat tepat?",4 sisi,Mudah,1
+1,"Bentuk dan Ruang",T1-B7-Q5,"Ciri-ciri bentuk 3D","Namakan bentuk 3D yang mempunyai 6 permukaan segi empat sama.",kubus,Sederhana,1
+1,"Bentuk dan Ruang",T1-B7-Q6,"Ciri-ciri bentuk 3D","Namakan bentuk 3D yang berbentuk seperti bola.",sfera,Mudah,1
+1,"Bentuk dan Ruang",T1-B7-Q7,"Ciri-ciri bentuk 3D","Namakan bentuk 3D yang mempunyai tapak bulat dan satu puncak.",kon,Sederhana,1
+1,"Bentuk dan Ruang",T1-B7-Q8,"Ciri-ciri bentuk 3D","Berapakah permukaan bagi kubus?",6 permukaan,Sederhana,1
+1,"Bentuk dan Ruang",T1-B7-Q9,Corak,"Lengkapkan corak: bulatan, segi tiga, bulatan, segi tiga, ___, ___","bulatan, segi tiga",Sederhana,2
+1,"Bentuk dan Ruang",T1-B7-Q10,Corak,"Lengkapkan corak: segi empat, bulatan, segi tiga, segi empat, bulatan, ___",segi tiga,Sukar,2
+1,"Bentuk dan Ruang",T1-B7-Q11,"Ciri-ciri bentuk 2D","Berapakah bucu bagi segi tiga?",3 bucu,Mudah,1
+1,"Bentuk dan Ruang",T1-B7-Q12,"Ciri-ciri bentuk 3D","Namakan bentuk 3D yang berbentuk seperti tin minuman.",silinder,Mudah,1
+1,"Pengurusan Data",T1-B8-Q1,"Mengumpul data","Dalam satu kelas, 10 orang murid suka warna merah, 8 orang suka warna biru, dan 5 orang suka warna hijau. Berapakah jumlah murid yang disoal?",23 orang,Mudah,1
+1,"Pengurusan Data",T1-B8-Q2,"Menafsir data","Berdasarkan soalan 1, warna apakah yang paling digemari?",merah,Mudah,1
+1,"Pengurusan Data",T1-B8-Q3,"Menafsir data","Berdasarkan soalan 1, berapakah beza bilangan murid yang suka warna merah dan hijau?",5 orang,Sederhana,2
+1,"Pengurusan Data",T1-B8-Q4,"Mengumpul data","Dalam satu tinjauan, 12 orang murid suka makan nasi lemak, 7 orang suka roti canai, dan 9 orang suka mee goreng. Berapakah jumlah murid?",28 orang,Mudah,1
+1,"Pengurusan Data",T1-B8-Q5,"Menafsir data","Berdasarkan soalan 4, makanan apakah yang paling digemari?",nasi lemak,Mudah,1
+1,"Pengurusan Data",T1-B8-Q6,"Menafsir data","Berdasarkan soalan 4, berapakah beza bilangan murid yang suka nasi lemak dan roti canai?",5 orang,Sederhana,2
+1,"Pengurusan Data",T1-B8-Q7,"Menafsir data","Ali mengutip 15 biji batu, Siti 12 biji, dan Abu 8 biji. Siapakah yang mengutip paling banyak?",Ali,Mudah,1
+1,"Pengurusan Data",T1-B8-Q8,"Mengumpul data","Berdasarkan soalan 7, berapakah jumlah biji batu yang dikutip oleh ketiga-tiga mereka?",35 biji,Sederhana,2
+1,"Pengurusan Data",T1-B8-Q9,"Mengumpul data","Dalam satu kelas, 6 orang murid datang naik bas, 10 orang naik kereta, dan 4 orang berjalan kaki. Berapakah jumlah murid?",20 orang,Mudah,1
+1,"Pengurusan Data",T1-B8-Q10,"Menafsir data","Berdasarkan soalan 9, berapakah lebih ramai murid yang naik kereta berbanding berjalan kaki?",6 orang,Sederhana,2
