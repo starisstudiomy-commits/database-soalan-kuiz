@@ -1,0 +1,121 @@
+id,tahun,bab,topik,jenis_soalan,soalan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,jawapan,penerangan
+1,2,1,Daily Routines,MCQ,What time do you usually wake up?,In the morning,In the night,At noon,Never,In the morning,We usually wake up in the morning.
+2,2,1,Daily Routines,MCQ,"""I ___ up at 7 o'clock every day.""",wake,wakes,waking,woke,wake,'Wake' is correct with the subject 'I'.
+3,2,1,Daily Routines,MCQ,What do we do before going to school?,Have breakfast,Sleep,Watch TV all day,Play outside,Have breakfast,We usually eat breakfast before school.
+4,2,1,Daily Routines,MCQ,"""She ___ her teeth every morning.""",brush,brushes,brushing,brushed,brushes,'Brushes' agrees with 'she'.
+5,2,1,Daily Routines,Fill in the blank,"""We ___ dinner at night.""",eat,eats,eating,ate,eat,'Eat' is used with 'we'.
+6,2,1,Daily Routines,MCQ,What do you do after school?,Do homework,Sleep all day,Fly a kite always,Nothing,Do homework,Doing homework is a common after-school routine.
+7,2,1,Daily Routines,MCQ,Choose the correct order: which comes first?,Sleep,Wake up,Have dinner,Go to school,Wake up,Waking up is usually the first thing in a daily routine.
+8,2,1,Daily Routines,MCQ,"""What time do you go to bed?"" is asking about...",A place,A time,A person,A colour,A time,The question asks about time.
+9,2,1,Daily Routines,MCQ,What do we usually do on weekends?,Go to school,Rest and play,Work only,Nothing at all,Rest and play,Weekends are usually for resting and playing.
+10,2,1,Daily Routines,Fill in the blank,"""He always ___ his homework before dinner.""",do,does,doing,did,does,'Does' agrees with 'he'.
+11,2,1,Daily Routines,MCQ,Which word means 'every day'?,Never,Sometimes,Daily,Rarely,Daily,'Daily' means every day.
+12,2,1,Daily Routines,MCQ,What do we do before sleeping?,Wear pyjamas,Go to school,Have lunch,Play football,Wear pyjamas,We often wear pyjamas before sleeping.
+13,2,1,Daily Routines,MCQ,"""I take a bath ___ the morning.""",in,on,at,for,in,'In the morning' is the correct phrase.
+14,2,1,Daily Routines,MCQ,Choose the correct sentence.,She goes to school by bus.,She go to school by bus.,She going to school by bus.,She gone to school by bus.,She goes to school by bus.,'Goes' agrees with 'she'.
+15,2,1,Daily Routines,MCQ,What do we call the meal eaten at noon?,Breakfast,Lunch,Dinner,Snack,Lunch,Lunch is eaten at noon.
+16,2,1,Daily Routines,Fill in the blank,"""They ___ to school every day.""",walk,walks,walking,walked,walk,'Walk' is used with 'they'.
+17,2,1,Daily Routines,MCQ,Which is a healthy daily habit?,Exercising,Skipping meals,Sleeping late always,Staying indoors always,Exercising,Exercising daily is a healthy habit.
+18,2,1,Daily Routines,MCQ,"""My father ___ to work at 8 am.""",go,goes,going,gone,goes,'Goes' agrees with 'my father'.
+19,2,1,Daily Routines,MCQ,What time is usually shown for lunch?,7 am,12 pm,10 pm,3 am,12 pm,Lunch is usually around noon (12 pm).
+20,2,1,Daily Routines,MCQ,Choose the correct question for asking about routine.,What time do you sleep?,What colour is this?,Where is the pen?,Who is she?,What time do you sleep?,This question asks about a routine time.
+21,2,2,Places in Town,MCQ,Where do we buy medicine?,Pharmacy,Library,Bakery,Park,Pharmacy,Medicine is bought at a pharmacy.
+22,2,2,Places in Town,MCQ,Where do we borrow books?,Library,Bank,Hospital,Market,Library,Books are borrowed from a library.
+23,2,2,Places in Town,MCQ,Where do we keep our money safe?,Bank,Park,School,Zoo,Bank,Money is kept safe at a bank.
+24,2,2,Places in Town,MCQ,Where do sick people go for treatment?,Hospital,Bakery,Market,Museum,Hospital,Sick people go to the hospital for treatment.
+25,2,2,Places in Town,MCQ,Where do we buy bread and cakes?,Bakery,Bank,Library,Zoo,Bakery,Bread and cakes are bought at a bakery.
+26,2,2,Places in Town,Fill in the blank,"""We can see wild animals at the ___.""",zoo,bank,library,bakery,zoo,Wild animals can be seen at the zoo.
+27,2,2,Places in Town,MCQ,Where do children play and exercise outdoors?,Park,Bank,Museum,Pharmacy,Park,A park is for playing and exercising outdoors.
+28,2,2,Places in Town,MCQ,Where do we see old artifacts and history?,Museum,Market,Bakery,Bank,Museum,Museums display old artifacts and history.
+29,2,2,Places in Town,MCQ,Where do people buy fresh vegetables and fish?,Market,Library,Museum,Bank,Market,Fresh food is usually bought at a market.
+30,2,2,Places in Town,MCQ,"""The post office is where we send ___.""",letters,fish,medicine,books,letters,Letters and parcels are sent from the post office.
+31,2,2,Places in Town,MCQ,Choose the correct sentence.,The bank is near the school.,The bank are near the school.,The bank is near the schools.,The bank near the school.,The bank is near the school.,'Is' agrees with the singular subject 'bank'.
+32,2,2,Places in Town,MCQ,Where do we pray in a Muslim community?,Mosque,Bank,Zoo,Market,Mosque,A mosque is a place of prayer for Muslims.
+33,2,2,Places in Town,MCQ,Where do firefighters work?,Fire station,Library,Bank,Bakery,Fire station,Firefighters work at a fire station.
+34,2,2,Places in Town,MCQ,Where do police officers work?,Police station,Museum,Zoo,Bakery,Police station,Police officers work at a police station.
+35,2,2,Places in Town,Fill in the blank,"""We watch movies at the ___.""",cinema,bank,hospital,mosque,cinema,Movies are watched at a cinema.
+36,2,2,Places in Town,MCQ,Where can we swim?,Swimming pool,Library,Bank,Museum,Swimming pool,We swim at a swimming pool.
+37,2,2,Places in Town,MCQ,"""Where is the nearest ___?"" (place to buy stamps)",post office,zoo,park,cinema,post office,Stamps are bought at the post office.
+38,2,2,Places in Town,MCQ,Choose a place where you learn.,School,Zoo,Cinema,Bakery,School,School is a place for learning.
+39,2,2,Places in Town,MCQ,Where do we catch a bus?,Bus station,Hospital,Library,Museum,Bus station,Buses are caught at a bus station.
+40,2,2,Places in Town,MCQ,Where do we usually go to buy toys?,Toy shop,Hospital,Fire station,Mosque,Toy shop,Toys are bought at a toy shop.
+41,2,3,Weather and Seasons,MCQ,What do we wear when it is raining?,Raincoat,Swimsuit,Shorts,Sandals,Raincoat,A raincoat protects us from the rain.
+42,2,3,Weather and Seasons,MCQ,Which season is very hot in Malaysia?,Dry season,Rainy season,Winter,Snowy season,Dry season,The dry season is hot in Malaysia.
+43,2,3,Weather and Seasons,MCQ,What do we use to protect us from the sun?,Umbrella,Boots,Gloves,Scarf,Umbrella,An umbrella can protect us from strong sunlight too.
+44,2,3,Weather and Seasons,Fill in the blank,"""It is ___ today, so bring an umbrella.""",sunny,raining,snowing,cold,raining,Rain means we should bring an umbrella.
+45,2,3,Weather and Seasons,MCQ,Which word describes the sky when it is clear and bright?,Sunny,Rainy,Stormy,Foggy,Sunny,A clear bright sky is sunny.
+46,2,3,Weather and Seasons,MCQ,What do we see in the sky during a storm?,Lightning,Rainbow,Stars,Moon,Lightning,Lightning appears during a storm.
+47,2,3,Weather and Seasons,MCQ,What forms after rain and sunlight together?,Rainbow,Snow,Fog,Wind,Rainbow,A rainbow forms after rain and sunlight.
+48,2,3,Weather and Seasons,MCQ,"""The weather is very ___ today, I feel hot.""",cold,hot,snowy,icy,hot,Hot weather makes us feel warm.
+49,2,3,Weather and Seasons,MCQ,Choose the correct sentence.,It is raining outside.,It raining outside.,It rains outside now yesterday.,It is rain outside.,It is raining outside.,'Is raining' is the correct present continuous form.
+50,2,3,Weather and Seasons,MCQ,What do strong winds cause on trees?,Trees swaying,Trees growing fruits,Trees turning blue,Trees singing,Trees swaying,Strong winds cause trees to sway.
+51,2,3,Weather and Seasons,MCQ,Which clothing is suitable for cold weather?,Sweater,Swimsuit,Shorts,Sandals,Sweater,A sweater keeps us warm in cold weather.
+52,2,3,Weather and Seasons,Fill in the blank,"""We use an umbrella when it is ___.""",sunny,raining,windy,cloudy,raining,An umbrella is used mainly during rain.
+53,2,3,Weather and Seasons,MCQ,What season has falling leaves in some countries?,Autumn,Summer,Dry season,Rainy season,Autumn,Leaves fall during autumn.
+54,2,3,Weather and Seasons,MCQ,What falls from the sky in cold countries during winter?,Snow,Rain,Sand,Leaves,Snow,Snow falls during winter in cold countries.
+55,2,3,Weather and Seasons,MCQ,What do we call weather with thick fog?,Foggy,Sunny,Windy,Rainy,Foggy,Thick fog makes the weather foggy.
+56,2,3,Weather and Seasons,MCQ,Choose the correct sentence about weather.,The sky is cloudy today.,The sky are cloudy today.,The sky be cloudy today.,The sky cloudy today.,The sky is cloudy today.,'Is' agrees with the singular subject 'sky'.
+57,2,3,Weather and Seasons,MCQ,What should we do during a thunderstorm?,Stay indoors,Play outside,Swim in the sea,Climb a tree,Stay indoors,Staying indoors is safest during a thunderstorm.
+58,2,3,Weather and Seasons,MCQ,Which word means very windy?,Breezy,Calm,Still,Quiet,Breezy,'Breezy' describes windy weather.
+59,2,3,Weather and Seasons,MCQ,What do farmers need for their crops to grow?,Rain and sunlight,Snow only,Wind only,Fog only,Rain and sunlight,Crops need rain and sunlight to grow well.
+60,2,3,Weather and Seasons,MCQ,Which season in Malaysia usually has heavy rain?,Monsoon season,Dry season,Winter,Autumn,Monsoon season,Malaysia's monsoon season brings heavy rain.
+61,2,4,Hobbies and Free Time,MCQ,What do we call an activity we enjoy doing in our free time?,Hobby,Chore,Homework,Test,Hobby,A hobby is an enjoyable free-time activity.
+62,2,4,Hobbies and Free Time,MCQ,"""I like ___ books in my free time.""",read,reading,reads,readed,reading,'Like reading' is the correct verb form.
+63,2,4,Hobbies and Free Time,MCQ,Which is an outdoor hobby?,Cycling,Reading,Drawing,Watching TV,Cycling,Cycling is done outdoors.
+64,2,4,Hobbies and Free Time,MCQ,Which is an indoor hobby?,Painting,Swimming,Cycling,Fishing,Painting,Painting is usually done indoors.
+65,2,4,Hobbies and Free Time,Fill in the blank,"""She enjoys ___ the piano.""",play,plays,playing,played,playing,'Enjoys playing' is the correct form.
+66,2,4,Hobbies and Free Time,MCQ,What do we call collecting stamps as a hobby?,Stamp collecting,Cooking,Dancing,Singing,Stamp collecting,Collecting stamps is called stamp collecting.
+67,2,4,Hobbies and Free Time,MCQ,Which hobby involves music?,Singing,Cycling,Gardening,Fishing,Singing,Singing is a music-related hobby.
+68,2,4,Hobbies and Free Time,MCQ,Choose the correct sentence.,He likes playing football.,He like playing football.,He liking play football.,He likes play football.,He likes playing football.,'Likes playing' is grammatically correct.
+69,2,4,Hobbies and Free Time,MCQ,Which hobby involves growing plants?,Gardening,Painting,Reading,Singing,Gardening,Gardening involves growing plants.
+70,2,4,Hobbies and Free Time,MCQ,What do we use to take photographs as a hobby?,Camera,Pencil,Ball,Book,Camera,A camera is used for photography.
+71,2,4,Hobbies and Free Time,Fill in the blank,"""My hobby ___ drawing cartoons.""",is,are,am,be,is,'Is' agrees with the singular subject 'hobby'.
+72,2,4,Hobbies and Free Time,MCQ,Which of these is a team sport hobby?,Football,Reading,Painting,Stamp collecting,Football,Football is played in teams.
+73,2,4,Hobbies and Free Time,MCQ,What do we call making things with clay or paper?,Craft,Sport,Study,Chore,Craft,Making things with clay or paper is craft.
+74,2,4,Hobbies and Free Time,MCQ,Which hobby helps us relax and enjoy nature?,Fishing,Studying,Working,Cooking exams,Fishing,Fishing is a relaxing outdoor hobby in nature.
+75,2,4,Hobbies and Free Time,MCQ,"""We ___ badminton every weekend.""",play,plays,playing,played,play,'Play' is used with 'we'.
+76,2,4,Hobbies and Free Time,MCQ,Which hobby involves solving puzzles?,Jigsaw puzzles,Swimming,Singing,Cycling,Jigsaw puzzles,Jigsaw puzzles are a puzzle-solving hobby.
+77,2,4,Hobbies and Free Time,MCQ,Choose the correct question about hobbies.,What is your hobby?,What is your food?,Where is your house?,Who is your teacher?,What is your hobby?,This question specifically asks about a hobby.
+78,2,4,Hobbies and Free Time,MCQ,Which is a hobby that improves drawing skills?,Sketching,Running,Swimming,Cooking,Sketching,Sketching improves drawing skills.
+79,2,4,Hobbies and Free Time,MCQ,Which hobby involves reading stories for fun?,Reading,Fishing,Cycling,Cooking,Reading,Reading stories for fun is a reading hobby.
+80,2,4,Hobbies and Free Time,MCQ,What do we call playing games on a free day?,Leisure activity,Work,Study,Chore,Leisure activity,Games played in free time are leisure activities.
+81,2,5,Shopping and Money,MCQ,What do we use to pay for things?,Money,Leaves,Stones,Paper clips,Money,Money is used to pay for goods.
+82,2,5,Shopping and Money,MCQ,Where do we go to buy groceries?,Supermarket,Hospital,Library,Mosque,Supermarket,Groceries are bought at a supermarket.
+83,2,5,Shopping and Money,MCQ,"""How much ___ this shirt cost?""",do,does,is,are,does,'Does' is correct with 'this shirt'.
+84,2,5,Shopping and Money,MCQ,What do we get back if we pay more than the price?,Change,Receipt,Bag,Basket,Change,We receive change if we overpay.
+85,2,5,Shopping and Money,Fill in the blank,"""This pen ___ two ringgit.""",cost,costs,costing,costed,costs,'Costs' agrees with the singular subject 'pen'.
+86,2,5,Shopping and Money,MCQ,What is a piece of paper showing what we bought and paid?,Receipt,Ticket,Letter,Menu,Receipt,A receipt shows purchase details.
+87,2,5,Shopping and Money,MCQ,Which coin or note has the smallest value in Malaysia?,5 sen,50 sen,1 ringgit,10 ringgit,5 sen,"Among the options, 5 sen has the smallest value."
+88,2,5,Shopping and Money,MCQ,Choose the correct sentence.,The shoes are expensive.,The shoes is expensive.,The shoes am expensive.,The shoes be expensive.,The shoes are expensive.,'Are' agrees with the plural subject 'shoes'.
+89,2,5,Shopping and Money,MCQ,What do we call something that costs a lot of money?,Expensive,Cheap,Free,Small,Expensive,'Expensive' means costing a lot.
+90,2,5,Shopping and Money,MCQ,What do we call something that costs very little money?,Cheap,Expensive,Heavy,Big,Cheap,'Cheap' means costing very little.
+91,2,5,Shopping and Money,MCQ,Where do we push a trolley to carry items?,Supermarket,Library,Cinema,School,Supermarket,Trolleys are used to carry items in supermarkets.
+92,2,5,Shopping and Money,Fill in the blank,"""I want to ___ a new bag.""",buy,buys,buying,bought,buy,'Buy' is used with 'I' for present tense.
+93,2,5,Shopping and Money,MCQ,What do sellers give to show the price of an item?,Price tag,Ticket,Stamp,Card,Price tag,A price tag shows the price of an item.
+94,2,5,Shopping and Money,MCQ,Which word means to save money instead of spending?,Save,Spend,Waste,Lose,Save,'Save' means to keep money instead of spending it.
+95,2,5,Shopping and Money,MCQ,"""Can I ___ this in a bigger size?""",have,has,having,had,have,'Have' is correct for a polite present request.
+96,2,5,Shopping and Money,MCQ,What do we use to carry many items while shopping?,Basket,Umbrella,Pillow,Ladder,Basket,A basket is used to carry shopping items.
+97,2,5,Shopping and Money,MCQ,Choose the correct sentence.,She bought a new dress.,She buy a new dress.,She buys a new dress yesterday.,She buying a new dress.,She bought a new dress.,'Bought' is the correct past tense of 'buy'.
+98,2,5,Shopping and Money,MCQ,What is the Malaysian currency called?,Ringgit,Dollar,Peso,Rupiah,Ringgit,Malaysia's currency is called Ringgit.
+99,2,5,Shopping and Money,MCQ,Where do we usually pay before leaving a shop?,Cashier,Library,Playground,Bus stop,Cashier,We pay at the cashier counter.
+100,2,5,Shopping and Money,MCQ,Which word describes a shop selling many kinds of goods cheaply?,Discount store,Museum,Hospital,Mosque,Discount store,A discount store sells goods at low prices.
+101,2,6,Transport and Travel,MCQ,Which vehicle travels on water?,Boat,Car,Bus,Bicycle,Boat,A boat travels on water.
+102,2,6,Transport and Travel,MCQ,Which vehicle travels in the sky?,Aeroplane,Car,Boat,Train,Aeroplane,An aeroplane travels in the sky.
+103,2,6,Transport and Travel,MCQ,Which vehicle runs on rail tracks?,Train,Car,Boat,Bicycle,Train,A train runs on rail tracks.
+104,2,6,Transport and Travel,MCQ,What do we wear for safety in a car?,Seatbelt,Helmet,Gloves,Scarf,Seatbelt,A seatbelt is worn for safety in a car.
+105,2,6,Transport and Travel,MCQ,What do we wear for safety on a bicycle?,Helmet,Seatbelt,Scarf,Boots,Helmet,A helmet protects the head when cycling.
+106,2,6,Transport and Travel,Fill in the blank,"""We ___ to school by bus every day.""",go,goes,going,gone,go,'Go' is used with 'we'.
+107,2,6,Transport and Travel,MCQ,Which of these has two wheels?,Bicycle,Car,Bus,Train,Bicycle,A bicycle has two wheels.
+108,2,6,Transport and Travel,MCQ,Where do we wait to catch a train?,Train station,Airport,Bus stop,Harbour,Train station,Trains are caught at a train station.
+109,2,6,Transport and Travel,MCQ,Where do we wait to catch a flight?,Airport,Train station,Bus stop,Harbour,Airport,Flights are caught at an airport.
+110,2,6,Transport and Travel,MCQ,Choose the correct sentence.,The bus is coming.,The bus are coming.,The bus am coming.,The bus be coming.,The bus is coming.,'Is' agrees with the singular subject 'bus'.
+111,2,6,Transport and Travel,MCQ,Which vehicle is driven by a pilot?,Aeroplane,Car,Bicycle,Train,Aeroplane,A pilot drives an aeroplane.
+112,2,6,Transport and Travel,MCQ,Which vehicle is driven by a driver on the road?,Car,Aeroplane,Boat,Ship,Car,A car is driven by a driver on the road.
+113,2,6,Transport and Travel,Fill in the blank,"""The train ___ very fast.""",move,moves,moving,moved,moves,'Moves' agrees with the singular subject 'train'.
+114,2,6,Transport and Travel,MCQ,What do we call a place where ships stop?,Harbour,Airport,Train station,Bus stop,Harbour,Ships stop at a harbour.
+115,2,6,Transport and Travel,MCQ,Which is the fastest way to travel long distances?,Aeroplane,Bicycle,Walking,Boat,Aeroplane,An aeroplane is usually the fastest way to travel long distances.
+116,2,6,Transport and Travel,MCQ,What should we do before crossing the road?,Look both ways,Run quickly,Close our eyes,Shout loudly,Look both ways,We should look both ways before crossing the road for safety.
+117,2,6,Transport and Travel,MCQ,Which vehicle is good for short distances and exercise?,Bicycle,Aeroplane,Ship,Train,Bicycle,A bicycle is good for short distances and provides exercise.
+118,2,6,Transport and Travel,MCQ,Choose the correct sentence.,They travel by car.,They travels by car.,They traveling by car.,They traveled by car now.,They travel by car.,'Travel' is used with the plural subject 'they'.
+119,2,6,Transport and Travel,MCQ,What do we call a person who flies a plane?,Pilot,Driver,Captain of a ship,Conductor,Pilot,A pilot flies a plane.
+120,2,6,Transport and Travel,MCQ,What do we call a person who drives a bus?,Bus driver,Pilot,Sailor,Conductor,Bus driver,A bus driver drives a bus.
