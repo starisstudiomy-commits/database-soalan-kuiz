@@ -1,0 +1,121 @@
+id,tahun,bab,topik,jenis_soalan,soalan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,jawapan,penerangan
+1,1,1,Greetings and Introductions,MCQ,What do you say when you meet someone in the morning?,Good night,Good morning,Good evening,Goodbye,Good morning,'Good morning' is used to greet someone before noon.
+2,1,1,Greetings and Introductions,MCQ,Choose the correct greeting for the evening.,Good morning,Good afternoon,Good evening,Good day,Good evening,'Good evening' is used after sunset.
+3,1,1,Greetings and Introductions,MCQ,"""___ is your name?""",What,Who,How,When,What,'What' is used to ask for a name.
+4,1,1,Greetings and Introductions,Fill in the blank,My name ___ Aiman.,are,is,am,be,is,'Is' is used with singular subjects like 'My name'.
+5,1,1,Greetings and Introductions,MCQ,How do you politely ask someone's age?,How old are you?,How big are you?,How tall are you?,How fat are you?,How old are you?,This is the polite way to ask for age.
+6,1,1,Greetings and Introductions,MCQ,Which word means the same as 'Hello'?,Bye,Sorry,Hi,Thanks,Hi,'Hi' is an informal greeting like 'Hello'.
+7,1,1,Greetings and Introductions,MCQ,What do you say after someone helps you?,Sorry,Please,Thank you,Excuse me,Thank you,'Thank you' shows appreciation for help.
+8,1,1,Greetings and Introductions,MCQ,What do you say when you make a mistake?,Thank you,Sorry,Welcome,Hello,Sorry,'Sorry' is used to apologise.
+9,1,1,Greetings and Introductions,Fill in the blank,"""Nice to ___ you."" - meet",eat,meet,sit,run,meet,'Nice to meet you' is a common introduction phrase.
+10,1,1,Greetings and Introductions,MCQ,Which is a polite word to interrupt someone?,Hey,Excuse me,Stop,Wait,Excuse me,'Excuse me' is polite when interrupting.
+11,1,1,Greetings and Introductions,MCQ,What do you say before leaving?,Hello,Goodbye,Good morning,Thanks,Goodbye,'Goodbye' is said when leaving.
+12,1,1,Greetings and Introductions,MCQ,"""I ___ Sarah."" Complete with the correct word.",am,is,are,be,am,'Am' is used with 'I'.
+13,1,1,Greetings and Introductions,MCQ,Which greeting is used at night before sleeping?,Good morning,Good night,Good afternoon,Good evening,Good night,'Good night' is said before sleeping.
+14,1,1,Greetings and Introductions,MCQ,Choose the correct response to 'How are you?',I am fine,I am five,I am here,I am late,I am fine,'I am fine' is a common response about feeling.
+15,1,1,Greetings and Introductions,MCQ,What do you say when someone thanks you?,Sorry,You're welcome,Goodbye,Please,You're welcome,'You're welcome' is a polite reply to thanks.
+16,1,1,Greetings and Introductions,Fill in the blank,"""___ you.""  - Thank",Thank,Thanks,Thanking,Thanked,Thank,'Thank you' is the correct phrase.
+17,1,1,Greetings and Introductions,MCQ,Which word introduces a friend?,This,That,These,Those,This,'This is my friend' introduces someone nearby.
+18,1,1,Greetings and Introductions,MCQ,"""Where ___ you from?""",is,am,are,be,are,'Are' is used with 'you'.
+19,1,1,Greetings and Introductions,MCQ,Choose the polite way to ask for something.,Give me that,Please give me that,I want that,Now give me that,Please give me that,Adding 'please' makes a request polite.
+20,1,1,Greetings and Introductions,MCQ,What is the reply to 'Goodbye'?,Goodbye,Sorry,Please,Welcome,Goodbye,'Goodbye' is repeated as a farewell reply.
+21,1,2,My Family,MCQ,Who is your father's mother to you?,Aunt,Grandmother,Sister,Mother,Grandmother,Father's mother is called grandmother.
+22,1,2,My Family,MCQ,Who is your mother's husband?,Uncle,Brother,Father,Grandfather,Father,Mother's husband is the father.
+23,1,2,My Family,MCQ,What do you call your father's brother?,Uncle,Cousin,Nephew,Grandfather,Uncle,Father's brother is called uncle.
+24,1,2,My Family,MCQ,What do you call a boy sibling?,Sister,Brother,Cousin,Aunt,Brother,A male sibling is a brother.
+25,1,2,My Family,MCQ,What do you call a girl sibling?,Brother,Sister,Uncle,Mother,Sister,A female sibling is a sister.
+26,1,2,My Family,Fill in the blank,"""This is my ___.""  (mother's sister)",aunt,uncle,brother,father,aunt,Mother's sister is called aunt.
+27,1,2,My Family,MCQ,Who takes care of babies at home usually?,Teacher,Parents,Doctor,Driver,Parents,Parents usually take care of babies.
+28,1,2,My Family,MCQ,What is your father's father called?,Grandmother,Grandfather,Uncle,Cousin,Grandfather,Father's father is grandfather.
+29,1,2,My Family,MCQ,Choose the correct sentence.,I have one brother.,I has one brother.,I having one brother.,I brother one.,I have one brother.,'Have' is the correct verb with 'I'.
+30,1,2,My Family,MCQ,What do we call our parents' children other than ourselves?,Cousins,Siblings,Neighbours,Friends,Siblings,Our parents' other children are our siblings.
+31,1,2,My Family,MCQ,"""How many ___ are there in your family?""",people,person,peoples,persons,people,'People' is the plural form used here.
+32,1,2,My Family,MCQ,Who cooks food for the family usually?,Teacher,Mother,Driver,Doctor,Mother,Mother often cooks for the family in a home setting.
+33,1,2,My Family,Fill in the blank,"""She ___ my sister.""",am,is,are,be,is,'Is' agrees with singular 'she'.
+34,1,2,My Family,MCQ,What is a small family member called who is younger than you?,Younger sibling,Elder sibling,Grandparent,Parent,Younger sibling,A sibling younger than you is a younger sibling.
+35,1,2,My Family,MCQ,Choose the word that means 'family members'.,Relatives,Strangers,Neighbours,Friends,Relatives,Relatives are family members.
+36,1,2,My Family,MCQ,Who is your uncle's child to you?,Sibling,Cousin,Nephew,Aunt,Cousin,Your uncle's child is your cousin.
+37,1,2,My Family,MCQ,What do you call your father and mother together?,Siblings,Parents,Grandparents,Cousins,Parents,Father and mother together are called parents.
+38,1,2,My Family,MCQ,"""We ___ a happy family.""",is,am,are,be,are,'Are' is used with 'we'.
+39,1,2,My Family,MCQ,What do you call your mother's parents?,Uncle and Aunt,Grandparents,Cousins,Siblings,Grandparents,Mother's parents are grandparents.
+40,1,2,My Family,MCQ,Choose the correct sentence about family.,My family is big.,My family are big.,My family be big.,My family is bigs.,My family is big.,'Family' is treated as singular here.
+41,1,3,My Body and Health,MCQ,Which body part do we use to see?,Ears,Eyes,Nose,Mouth,Eyes,Eyes are used for seeing.
+42,1,3,My Body and Health,MCQ,Which body part do we use to hear?,Eyes,Ears,Nose,Hands,Ears,Ears are used for hearing.
+43,1,3,My Body and Health,MCQ,Which body part do we use to smell?,Nose,Mouth,Eyes,Ears,Nose,The nose is used for smelling.
+44,1,3,My Body and Health,MCQ,Which body part do we use to taste food?,Nose,Tongue,Ears,Eyes,Tongue,The tongue is used for tasting.
+45,1,3,My Body and Health,MCQ,How many fingers are there on one hand?,Four,Five,Six,Ten,Five,There are five fingers on one hand.
+46,1,3,My Body and Health,Fill in the blank,"""I brush my ___ every morning.""",teeth,hair,hands,feet,teeth,We brush our teeth to keep them clean.
+47,1,3,My Body and Health,MCQ,What should you do before eating?,Wash your hands,Sleep,Run,Shout,Wash your hands,Washing hands before eating keeps us clean and healthy.
+48,1,3,My Body and Health,MCQ,Which food is healthy to eat every day?,Fruits,Sweets,Chips,Soda,Fruits,Fruits are healthy and nutritious.
+49,1,3,My Body and Health,MCQ,How many eyes do we have?,One,Two,Three,Four,Two,We have two eyes.
+50,1,3,My Body and Health,MCQ,What do we use to walk?,Hands,Legs,Ears,Nose,Legs,Legs are used for walking.
+51,1,3,My Body and Health,MCQ,Choose the correct sentence.,I have two hands.,I has two hands.,I having two hands.,I hand two.,I have two hands.,'Have' agrees with 'I'.
+52,1,3,My Body and Health,MCQ,What should we do to stay healthy?,Exercise daily,Eat only sweets,Sleep all day,Skip meals,Exercise daily,Daily exercise keeps our body healthy.
+53,1,3,My Body and Health,MCQ,Which part of the body helps us to think?,Heart,Brain,Stomach,Lungs,Brain,The brain helps us think.
+54,1,3,My Body and Health,Fill in the blank,"""We ___ with our legs.""",eat,walk,see,hear,walk,We walk using our legs.
+55,1,3,My Body and Health,MCQ,What do we use to hold objects?,Feet,Hands,Ears,Eyes,Hands,Hands are used to hold objects.
+56,1,3,My Body and Health,MCQ,How many ears do we have?,One,Two,Three,Four,Two,We have two ears.
+57,1,3,My Body and Health,MCQ,What should you drink to stay healthy?,Water,Soda,Syrup,Coffee,Water,Water keeps our body hydrated and healthy.
+58,1,3,My Body and Health,MCQ,Which is a healthy habit?,Sleeping enough,Staying up late,Eating too much sugar,Skipping breakfast,Sleeping enough,Enough sleep is important for health.
+59,1,3,My Body and Health,MCQ,What covers our body?,Bones,Skin,Blood,Hair,Skin,Skin covers and protects our body.
+60,1,3,My Body and Health,MCQ,Which body part pumps blood?,Brain,Heart,Lungs,Stomach,Heart,The heart pumps blood around the body.
+61,1,4,School and Classroom,MCQ,Where do we go to learn every day?,Hospital,School,Market,Park,School,We go to school to learn.
+62,1,4,School and Classroom,MCQ,Who teaches us in the classroom?,Doctor,Teacher,Driver,Farmer,Teacher,A teacher teaches students in the classroom.
+63,1,4,School and Classroom,MCQ,What do we use to write?,Spoon,Pencil,Fork,Cup,Pencil,A pencil is used for writing.
+64,1,4,School and Classroom,MCQ,What do we carry our books in?,Basket,Schoolbag,Bottle,Box,Schoolbag,A schoolbag is used to carry books.
+65,1,4,School and Classroom,MCQ,Where do students sit in class?,Bed,Chair,Sofa,Floor,Chair,Students sit on chairs in class.
+66,1,4,School and Classroom,Fill in the blank,"""We ___ our books on the table.""",put,eat,drink,sleep,put,We put our books on the table.
+67,1,4,School and Classroom,MCQ,What do we use to erase pencil marks?,Ruler,Eraser,Sharpener,Stapler,Eraser,An eraser removes pencil marks.
+68,1,4,School and Classroom,MCQ,What do we use to draw a straight line?,Eraser,Ruler,Pencil case,Glue,Ruler,A ruler is used to draw straight lines.
+69,1,4,School and Classroom,MCQ,Where do we wash our hands in school?,Canteen,Toilet,Library,Field,Toilet,We wash our hands at the toilet or sink.
+70,1,4,School and Classroom,MCQ,What is the place where students read many books?,Canteen,Library,Field,Hall,Library,A library is where students read many books.
+71,1,4,School and Classroom,MCQ,Choose the correct sentence.,I go to school every day.,I goes to school every day.,I going to school every day.,I gone to school every day.,I go to school every day.,'Go' is correct with 'I'.
+72,1,4,School and Classroom,MCQ,Where do students buy food in school?,Library,Canteen,Office,Hall,Canteen,The canteen sells food in school.
+73,1,4,School and Classroom,MCQ,Who is the head of the school?,Teacher,Principal,Student,Clerk,Principal,The principal leads the school.
+74,1,4,School and Classroom,Fill in the blank,"""The teacher ___ us English.""",teach,teaches,teaching,taught,teaches,'Teaches' agrees with 'the teacher'.
+75,1,4,School and Classroom,MCQ,What do we sit at to write in class?,Bed,Desk,Sofa,Shelf,Desk,We sit at a desk to write.
+76,1,4,School and Classroom,MCQ,What do we play with during recess?,Books,Toys,Pencils,Erasers,Toys,Students often play with toys during recess.
+77,1,4,School and Classroom,MCQ,What do we use to stick paper together?,Scissors,Glue,Ruler,Stapler,Glue,Glue is used to stick paper together.
+78,1,4,School and Classroom,MCQ,What do we use to cut paper?,Glue,Scissors,Eraser,Ruler,Scissors,Scissors are used to cut paper.
+79,1,4,School and Classroom,MCQ,Where is the flag raised in school?,Classroom,Field,Canteen,Library,Field,The school flag is usually raised at the field.
+80,1,4,School and Classroom,MCQ,What is the first thing we say to the teacher in class?,Goodbye,Good morning,Sorry,Please,Good morning,Students greet the teacher with 'Good morning' at the start of class.
+81,1,5,Food and Drinks,MCQ,Which of these is a fruit?,Apple,Carrot,Bread,Milk,Apple,An apple is a fruit.
+82,1,5,Food and Drinks,MCQ,Which of these is a vegetable?,Banana,Carrot,Orange,Mango,Carrot,A carrot is a vegetable.
+83,1,5,Food and Drinks,MCQ,What do we drink when we are thirsty?,Water,Rice,Bread,Egg,Water,We drink water when thirsty.
+84,1,5,Food and Drinks,MCQ,Which meal do we eat in the morning?,Lunch,Breakfast,Dinner,Supper,Breakfast,Breakfast is eaten in the morning.
+85,1,5,Food and Drinks,MCQ,Which meal do we eat at night?,Breakfast,Lunch,Dinner,Snack,Dinner,Dinner is eaten at night.
+86,1,5,Food and Drinks,Fill in the blank,"I ___ rice for lunch.",eat,drink,wear,see,eat,"We eat rice, we don't drink it."
+87,1,5,Food and Drinks,MCQ,What do we use to eat rice with?,Spoon,Comb,Brush,Pencil,Spoon,A spoon is commonly used to eat rice.
+88,1,5,Food and Drinks,MCQ,Which drink comes from cows?,Juice,Milk,Water,Tea,Milk,Milk comes from cows.
+89,1,5,Food and Drinks,MCQ,Which food is made from wheat?,Bread,Fish,Egg,Milk,Bread,Bread is made from wheat flour.
+90,1,5,Food and Drinks,MCQ,Choose a healthy snack.,Fruit,Candy,Chips,Soda,Fruit,Fruit is a healthy snack choice.
+91,1,5,Food and Drinks,MCQ,What do bees make that we eat?,Milk,Honey,Butter,Cheese,Honey,Bees make honey.
+92,1,5,Food and Drinks,MCQ,Which of these is a drink?,Rice,Juice,Bread,Egg,Juice,Juice is a drink.
+93,1,5,Food and Drinks,Fill in the blank,"We ___ water when we are thirsty.",eat,drink,wear,ride,drink,"We drink water, not eat it."
+94,1,5,Food and Drinks,MCQ,Which of these comes from chickens?,Milk,Egg,Honey,Bread,Egg,Eggs come from chickens.
+95,1,5,Food and Drinks,MCQ,What should we do before eating?,Wash hands,Sleep,Shout,Run,Wash hands,We should wash our hands before eating.
+96,1,5,Food and Drinks,MCQ,Which is not a fruit?,Mango,Banana,Potato,Apple,Potato,"Potato is a vegetable, not a fruit."
+97,1,5,Food and Drinks,MCQ,Choose the correct sentence.,I like eating apples.,I likes eating apples.,I liking eating apples.,I like eat apples.,I like eating apples.,'Like eating' is the correct form.
+98,1,5,Food and Drinks,MCQ,What do we call the food eaten between meals?,Breakfast,Snack,Dinner,Lunch,Snack,Food eaten between meals is called a snack.
+99,1,5,Food and Drinks,MCQ,Which food gives us energy to play?,Rice,Candy,Soda,Chips,Rice,Rice provides energy needed for daily activities.
+100,1,5,Food and Drinks,MCQ,Which of these is a dairy product?,Cheese,Bread,Rice,Fish,Cheese,"Cheese is made from milk, a dairy product."
+101,1,6,Animals and Nature,MCQ,Which animal says 'moo'?,Cat,Cow,Dog,Duck,Cow,Cows make the 'moo' sound.
+102,1,6,Animals and Nature,MCQ,Which animal says 'meow'?,Cat,Cow,Duck,Goat,Cat,Cats make the 'meow' sound.
+103,1,6,Animals and Nature,MCQ,Which animal lives in water?,Cat,Fish,Dog,Cow,Fish,Fish live in water.
+104,1,6,Animals and Nature,MCQ,Which animal can fly?,Bird,Cow,Fish,Goat,Bird,Birds can fly using their wings.
+105,1,6,Animals and Nature,MCQ,Which animal has a long trunk?,Elephant,Cat,Dog,Cow,Elephant,Elephants have a long trunk.
+106,1,6,Animals and Nature,Fill in the blank,"""The dog can ___.""",bark,swim,fly,moo,bark,Dogs bark as their sound.
+107,1,6,Animals and Nature,MCQ,Which animal is known as man's best friend?,Cat,Dog,Goat,Duck,Dog,Dogs are often called man's best friend.
+108,1,6,Animals and Nature,MCQ,Which of these is a wild animal?,Cow,Lion,Cat,Dog,Lion,"A lion is a wild animal, unlike cow, cat, dog."
+109,1,6,Animals and Nature,MCQ,Which animal gives us milk?,Cow,Lion,Tiger,Snake,Cow,Cows give us milk.
+110,1,6,Animals and Nature,MCQ,Which plant part grows underground?,Leaf,Root,Flower,Stem,Root,Roots grow underground.
+111,1,6,Animals and Nature,MCQ,What do plants need to grow?,Sunlight and water,Toys and books,Sand and salt,Ice and snow,Sunlight and water,Plants need sunlight and water to grow.
+112,1,6,Animals and Nature,Fill in the blank,"""Birds can ___ in the sky.""",swim,fly,run,crawl,fly,Birds fly in the sky.
+113,1,6,Animals and Nature,MCQ,Which animal hops and lives near water?,Frog,Cow,Cat,Dog,Frog,Frogs hop and often live near water.
+114,1,6,Animals and Nature,MCQ,Which season is very hot?,Winter,Summer,Rainy,Cold,Summer,Summer is the hottest season.
+115,1,6,Animals and Nature,MCQ,Which season has a lot of rain?,Rainy season,Dry season,Hot season,Snow season,Rainy season,The rainy season has a lot of rain.
+116,1,6,Animals and Nature,MCQ,Which of these grows on trees?,Fruits,Fish,Milk,Eggs,Fruits,Fruits grow on trees.
+117,1,6,Animals and Nature,MCQ,Choose the correct sentence.,The bird can fly.,The bird can flies.,The bird can flying.,The bird cans fly.,The bird can fly.,'Can' is followed by the base verb 'fly'.
+118,1,6,Animals and Nature,MCQ,Which animal is the largest land animal?,Dog,Elephant,Cat,Rabbit,Elephant,The elephant is the largest land animal.
+119,1,6,Animals and Nature,MCQ,What do we call baby dogs?,Kitten,Puppy,Cub,Chick,Puppy,Baby dogs are called puppies.
+120,1,6,Animals and Nature,MCQ,What do we call baby cats?,Kitten,Puppy,Cub,Duckling,Kitten,Baby cats are called kittens.
