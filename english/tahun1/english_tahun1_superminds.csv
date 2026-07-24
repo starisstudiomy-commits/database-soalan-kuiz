@@ -1,0 +1,201 @@
+id,tahun,bab,topik,jenis_soalan,soalan,pilihan_a,pilihan_b,pilihan_c,pilihan_d,jawapan,penerangan
+1,1,0,Friends,MCQ,What do you say when you meet a new friend?,Hello,Goodbye,Sorry,Never mind,Hello,'Hello' is used to greet someone you just met.
+2,1,0,Friends,MCQ,"""What is your ___?"" - name",name,colour,house,food,name,We ask 'What is your name?' to know someone's name.
+3,1,0,Friends,MCQ,"""My name ___ Ali.""",is,are,am,be,is,'Is' agrees with the singular subject 'name'.
+4,1,0,Friends,MCQ,Choose the correct feeling word.,Happy,Table,Jump,Blue,Happy,'Happy' describes a feeling.
+5,1,0,Friends,Fill in the blank,"""I ___ happy today.""",am,is,are,be,am,'Am' is used with 'I'.
+6,1,0,Friends,MCQ,Which word means you are sad?,Happy,Sad,Excited,Funny,Sad,'Sad' describes feeling unhappy.
+7,1,0,Friends,MCQ,What do we say when we say goodbye to a friend?,Bye-bye,Hello,Please,Sorry,Bye-bye,'Bye-bye' is said when leaving.
+8,1,0,Friends,MCQ,"""This is ___ friend.""",my,I,me,mine is,my,'My' shows possession before a noun.
+9,1,0,Friends,MCQ,Choose the correct number word for 1.,One,Two,Three,Four,One,'One' is the word for the number 1.
+10,1,0,Friends,MCQ,Choose the correct number word for 2.,One,Two,Three,Four,Two,'Two' is the word for the number 2.
+11,1,0,Friends,MCQ,"""How ___ you?"" - are",is,am,are,be,are,'Are' is used with 'you'.
+12,1,0,Friends,MCQ,What colour is the sun usually drawn as?,Yellow,Blue,Black,Purple,Yellow,The sun is usually drawn as yellow.
+13,1,0,Friends,MCQ,Which is a colour word?,Red,Jump,Run,Sit,Red,'Red' is a colour word.
+14,1,0,Friends,Fill in the blank,"""She is my ___.""",friend,jump,run,fast,friend,'Friend' fits the sentence about a person.
+15,1,0,Friends,MCQ,Choose the polite word to use when asking for something.,Please,Now,Never,Stop,Please,'Please' is a polite word.
+16,1,0,Friends,MCQ,"""I am fine, ___ you.""",thank,thanks,thanking,thanked,thank,'Thank you' is the correct polite phrase.
+17,1,0,Friends,MCQ,Which is a greeting?,Hi,Table,Chair,Book,Hi,'Hi' is a greeting.
+18,1,0,Friends,MCQ,"""He ___ my friend.""",is,am,are,be,is,'Is' agrees with the singular subject 'he'.
+19,1,0,Friends,MCQ,Choose the number word for 3.,Two,Three,Four,Five,Three,'Three' is the word for the number 3.
+20,1,0,Friends,MCQ,What do we say when someone helps us?,Thank you,Sorry,Goodbye,Please,Thank you,'Thank you' shows appreciation.
+21,1,1,At School,MCQ,What do we use to write?,Pencil,Spoon,Fork,Cup,Pencil,A pencil is used for writing.
+22,1,1,At School,MCQ,Where do we sit in class?,Chair,Bed,Sofa,Floor,Chair,We sit on chairs in class.
+23,1,1,At School,MCQ,What do we carry books in?,Schoolbag,Basket,Bottle,Box,Schoolbag,A schoolbag is used to carry books.
+24,1,1,At School,MCQ,Who teaches us in class?,Teacher,Doctor,Driver,Farmer,Teacher,A teacher teaches us in class.
+25,1,1,At School,Fill in the blank,"""This is a ___.""  (used to write)",pencil,ball,cup,shoe,pencil,A pencil is used to write.
+26,1,1,At School,MCQ,What do we use to erase pencil marks?,Eraser,Ruler,Glue,Scissors,Eraser,An eraser removes pencil marks.
+27,1,1,At School,MCQ,What do we use to draw a straight line?,Ruler,Eraser,Pencil case,Book,Ruler,A ruler is used to draw straight lines.
+28,1,1,At School,MCQ,"""___ is a book.""",This,These,Those,They,This,'This' is used for one nearby object.
+29,1,1,At School,MCQ,Where do we keep pencils and erasers?,Pencil case,Schoolbag only,Basket,Cupboard,Pencil case,A pencil case holds pencils and erasers.
+30,1,1,At School,MCQ,What colour is often used for whiteboard writing?,Black,Yellow,Pink,Orange,Black,Black is a common colour for whiteboard markers.
+31,1,1,At School,MCQ,Choose the correct sentence.,I have a pencil.,I has a pencil.,I having a pencil.,I pencil have.,I have a pencil.,'Have' is correct with 'I'.
+32,1,1,At School,MCQ,What do we sit at to write in class?,Desk,Bed,Sofa,Shelf,Desk,We sit at a desk to write.
+33,1,1,At School,MCQ,"These are my ___. (many books)",books,book,a book,the book,books,"'Books' is plural, matching 'these'."
+34,1,1,At School,Fill in the blank,"""I ___ my school bag every day.""",bring,brings,bringing,brought,bring,'Bring' is used with 'I'.
+35,1,1,At School,MCQ,What do we use to stick paper together?,Glue,Scissors,Ruler,Eraser,Glue,Glue is used to stick paper together.
+36,1,1,At School,MCQ,What do we use to cut paper?,Scissors,Glue,Eraser,Ruler,Scissors,Scissors are used to cut paper.
+37,1,1,At School,MCQ,Where do students read many books together?,Library,Canteen,Field,Toilet,Library,A library is where students read many books.
+38,1,1,At School,MCQ,"""Open your ___, please.""",book,shoe,spoon,plate,book,'Book' fits the classroom instruction.
+39,1,1,At School,MCQ,What number of pencils is shown: I I I?,Three,Two,Four,One,Three,Three marks represent the number three.
+40,1,1,At School,MCQ,Choose the correct classroom instruction.,"Sit down, please.",Sit down never.,Sit down sorry.,Sit down bye.,"Sit down, please.",This is a correct polite classroom instruction.
+41,1,2,Let's Play!,MCQ,Which is a toy?,Ball,Spoon,Plate,Cup,Ball,A ball is a toy.
+42,1,2,Let's Play!,MCQ,What do we do with a ball?,Kick it,Eat it,Wear it,Read it,Kick it,We kick a ball to play.
+43,1,2,Let's Play!,MCQ,Which toy do you fly in the sky?,Kite,Doll,Ball,Car,Kite,A kite flies in the sky.
+44,1,2,Let's Play!,MCQ,"""I ___ with my kite.""",play,plays,playing,played,play,'Play' is used with 'I'.
+45,1,2,Let's Play!,Fill in the blank,"""We ___ hide and seek.""",play,plays,playing,played,play,'Play' is used with 'we'.
+46,1,2,Let's Play!,MCQ,Which toy has wheels?,Toy car,Ball,Kite,Doll,Toy car,A toy car has wheels.
+47,1,2,Let's Play!,MCQ,What do we call a toy shaped like a baby or person?,Doll,Ball,Kite,Car,Doll,A doll is shaped like a baby or person.
+48,1,2,Let's Play!,MCQ,Choose the correct sentence.,She likes playing with dolls.,She like playing with dolls.,She liking play with dolls.,She likes play with dolls.,She likes playing with dolls.,'Likes playing' is grammatically correct.
+49,1,2,Let's Play!,MCQ,Where do children often play outside?,Playground,Kitchen,Bathroom,Bedroom,Playground,A playground is a place for children to play outside.
+50,1,2,Let's Play!,MCQ,"""Can I ___ too?""",play,plays,playing,played,play,'Play' is used after 'can I' in the base form.
+51,1,2,Let's Play!,MCQ,What do we call taking turns nicely in a game?,Sharing,Fighting,Shouting,Ignoring,Sharing,Sharing means taking turns nicely.
+52,1,2,Let's Play!,MCQ,Which game uses a jumping rope?,Skipping,Chess,Reading,Painting,Skipping,Skipping uses a jumping rope.
+53,1,2,Let's Play!,MCQ,"""They are playing ___ the park.""",in,on,at,for,in,'In the park' is the correct phrase.
+54,1,2,Let's Play!,Fill in the blank,"""He ___ his toy car every day.""",play,plays,playing,played,plays,'Plays' agrees with the singular subject 'he'.
+55,1,2,Let's Play!,MCQ,Which toy do you build with blocks?,Building blocks,Ball,Kite,Doll,Building blocks,Building blocks are used for building.
+56,1,2,Let's Play!,MCQ,What do we say before starting a game together?,Let's play,Goodbye,Sorry,Stop,Let's play,'Let's play' invites others to join a game.
+57,1,2,Let's Play!,MCQ,Choose the correct sentence.,We are playing football.,We is playing football.,We am playing football.,We be playing football.,We are playing football.,'Are' agrees with the plural subject 'we'.
+58,1,2,Let's Play!,MCQ,Which toy spins around?,Spinning top,Ball,Doll,Kite,Spinning top,A spinning top spins around.
+59,1,2,Let's Play!,MCQ,What do we call the place with swings and slides?,Playground,Library,Canteen,Classroom,Playground,A playground has swings and slides.
+60,1,2,Let's Play!,MCQ,"""Whose ball is this?"" - ""It is ___ ball.""",my,I,me,mine is,my,'My' shows possession before the noun 'ball'.
+61,1,3,Pet Show,MCQ,Which animal says 'woof'?,Dog,Cat,Bird,Fish,Dog,Dogs say 'woof'.
+62,1,3,Pet Show,MCQ,Which animal says 'meow'?,Cat,Dog,Bird,Fish,Cat,Cats say 'meow'.
+63,1,3,Pet Show,MCQ,Which animal lives in a fish bowl?,Fish,Dog,Cat,Rabbit,Fish,Fish live in a fish bowl or tank.
+64,1,3,Pet Show,MCQ,"""I have a pet ___.""",cat,table,chair,spoon,cat,'Cat' is a common pet animal.
+65,1,3,Pet Show,Fill in the blank,"""My dog ___ every day.""",bark,barks,barking,barked,barks,'Barks' agrees with the singular subject 'dog'.
+66,1,3,Pet Show,MCQ,Which animal has long ears and hops?,Rabbit,Dog,Fish,Bird,Rabbit,A rabbit has long ears and hops.
+67,1,3,Pet Show,MCQ,Which animal can fly and sing?,Bird,Fish,Cat,Rabbit,Bird,Birds can fly and sing.
+68,1,3,Pet Show,MCQ,"""This is my ___ pet.""",favourite,favourites,favouriting,favours,favourite,'Favourite' describes the pet we like most.
+69,1,3,Pet Show,MCQ,What do we give a pet dog to eat?,Dog food,Fish food only,Cat food only,Bird seed only,Dog food,Dogs eat dog food.
+70,1,3,Pet Show,MCQ,What should we do to take care of a pet?,Feed it and keep it clean,Ignore it,Leave it outside always,Never play with it,Feed it and keep it clean,Taking care of a pet means feeding and cleaning it.
+71,1,3,Pet Show,MCQ,Choose the correct sentence.,I have two pets.,I has two pets.,I having two pets.,I pets two have.,I have two pets.,'Have' is correct with 'I'.
+72,1,3,Pet Show,MCQ,Which pet swims in water?,Fish,Dog,Rabbit,Bird,Fish,Fish swim in water.
+73,1,3,Pet Show,Fill in the blank,"""The rabbit ___ fast.""",hop,hops,hopping,hopped,hops,'Hops' agrees with the singular subject 'rabbit'.
+74,1,3,Pet Show,MCQ,What sound does a bird make?,Tweet,Woof,Meow,Moo,Tweet,Birds make a 'tweet' sound.
+75,1,3,Pet Show,MCQ,"""How many legs does a dog have?""",Four,Two,Six,Eight,Four,A dog has four legs.
+76,1,3,Pet Show,MCQ,Which pet has fur and whiskers and purrs?,Cat,Fish,Bird,Turtle,Cat,"A cat has fur, whiskers, and purrs."
+77,1,3,Pet Show,MCQ,Choose the correct sentence.,She likes her pet cat.,She like her pet cat.,She liking her pet cat.,She likes pet her cat.,She likes her pet cat.,'Likes' agrees with the singular subject 'she'.
+78,1,3,Pet Show,MCQ,Which small pet lives in a cage and likes carrots?,Rabbit,Fish,Cat,Dog,Rabbit,Rabbits like carrots and are kept in cages.
+79,1,3,Pet Show,MCQ,What does a pet need besides food?,Water,Toys only,Books,Shoes,Water,Pets need water in addition to food.
+80,1,3,Pet Show,MCQ,"""We ___ our pets every day.""",feed,feeds,feeding,fed,feed,'Feed' is used with 'we'.
+81,1,4,Lunchtime,MCQ,Which of these is a fruit?,Apple,Spoon,Plate,Chair,Apple,An apple is a fruit.
+82,1,4,Lunchtime,MCQ,What do we use to eat rice?,Spoon,Comb,Brush,Pencil,Spoon,A spoon is used to eat rice.
+83,1,4,Lunchtime,MCQ,What do we drink when thirsty?,Water,Rice,Bread,Egg,Water,We drink water when thirsty.
+84,1,4,Lunchtime,MCQ,"""I ___ rice for lunch.""",eat,eats,eating,ate,eat,'Eat' is used with 'I'.
+85,1,4,Lunchtime,Fill in the blank,"""She ___ an apple every day.""",eat,eats,eating,ate,eats,'Eats' agrees with the singular subject 'she'.
+86,1,4,Lunchtime,MCQ,Which meal do we eat at noon?,Lunch,Breakfast,Dinner,Supper,Lunch,Lunch is eaten at noon.
+87,1,4,Lunchtime,MCQ,What do we put food on?,Plate,Chair,Pencil,Bag,Plate,We put food on a plate.
+88,1,4,Lunchtime,MCQ,Which drink comes from cows?,Milk,Juice,Water,Tea,Milk,Milk comes from cows.
+89,1,4,Lunchtime,MCQ,Choose the correct sentence.,We eat lunch at noon.,We eats lunch at noon.,We eating lunch at noon.,We ate lunch at noon now.,We eat lunch at noon.,'Eat' agrees with the plural subject 'we'.
+90,1,4,Lunchtime,MCQ,What should we do before eating?,Wash our hands,Sleep,Shout,Run,Wash our hands,We should wash our hands before eating.
+91,1,4,Lunchtime,MCQ,Which of these is a vegetable?,Carrot,Apple,Banana,Mango,Carrot,A carrot is a vegetable.
+92,1,4,Lunchtime,MCQ,"""Do you ___ rice?"" - like",like,likes,liking,liked,like,'Like' is used with 'you'.
+93,1,4,Lunchtime,MCQ,What do we use to cut food sometimes?,Knife,Comb,Brush,Pencil,Knife,A knife is used to cut food.
+94,1,4,Lunchtime,Fill in the blank,"""I am ___ hungry now.""",very,many,much,every,very,'Very hungry' correctly describes strong hunger.
+95,1,4,Lunchtime,MCQ,Which food is made from wheat?,Bread,Fish,Egg,Milk,Bread,Bread is made from wheat.
+96,1,4,Lunchtime,MCQ,Choose a healthy food.,Fruit,Candy,Chips,Soda,Fruit,Fruit is a healthy food choice.
+97,1,4,Lunchtime,MCQ,What do we say before eating together?,Let's eat,Goodbye,Sorry,Stop,Let's eat,'Let's eat' is said before starting a meal together.
+98,1,4,Lunchtime,MCQ,Which of these comes from chickens?,Egg,Milk,Honey,Bread,Egg,Eggs come from chickens.
+99,1,4,Lunchtime,MCQ,"""This soup is ___ hot.""",too,much,many,every,too,'Too hot' describes an excessive amount of heat.
+100,1,4,Lunchtime,MCQ,What do we call the food eaten between meals?,Snack,Breakfast,Dinner,Lunch,Snack,Food eaten between meals is a snack.
+101,1,5,Free Time,MCQ,What do we call an activity we enjoy in our free time?,Hobby,Chore,Homework,Test,Hobby,A hobby is an enjoyable free-time activity.
+102,1,5,Free Time,MCQ,"""I like ___ books.""",read,reading,reads,readed,reading,'Like reading' is the correct verb form.
+103,1,5,Free Time,MCQ,Which is an outdoor free-time activity?,Cycling,Reading,Drawing,Watching TV,Cycling,Cycling is done outdoors.
+104,1,5,Free Time,MCQ,Which is an indoor free-time activity?,Drawing,Swimming,Cycling,Fishing,Drawing,Drawing is usually done indoors.
+105,1,5,Free Time,Fill in the blank,"""She enjoys ___ pictures.""",draw,draws,drawing,drew,drawing,'Enjoys drawing' is the correct verb form.
+106,1,5,Free Time,MCQ,Which hobby involves music?,Singing,Cycling,Gardening,Fishing,Singing,Singing is a music-related hobby.
+107,1,5,Free Time,MCQ,Choose the correct sentence.,He likes playing games.,He like playing games.,He liking play games.,He likes play games.,He likes playing games.,'Likes playing' is grammatically correct.
+108,1,5,Free Time,MCQ,What do we use to take photographs as a hobby?,Camera,Pencil,Ball,Book,Camera,A camera is used for photography.
+109,1,5,Free Time,MCQ,"""My hobby ___ dancing.""",is,are,am,be,is,'Is' agrees with the singular subject 'hobby'.
+110,1,5,Free Time,MCQ,Which of these is a team sport hobby?,Football,Reading,Painting,Stamp collecting,Football,Football is played in teams.
+111,1,5,Free Time,MCQ,What do we call making things with clay or paper?,Craft,Sport,Study,Chore,Craft,Making things with clay or paper is craft.
+112,1,5,Free Time,MCQ,Which hobby involves solving puzzles?,Jigsaw puzzles,Swimming,Singing,Cycling,Jigsaw puzzles,Jigsaw puzzles are a puzzle-solving hobby.
+113,1,5,Free Time,Fill in the blank,"""We ___ badminton every weekend.""",play,plays,playing,played,play,'Play' is used with 'we'.
+114,1,5,Free Time,MCQ,What do we call playing games on a free day?,Leisure activity,Work,Study,Chore,Leisure activity,Games played in free time are leisure activities.
+115,1,5,Free Time,MCQ,Which hobby helps us relax and enjoy nature?,Fishing,Studying,Working,Cleaning,Fishing,Fishing is a relaxing outdoor hobby in nature.
+116,1,5,Free Time,MCQ,Choose the correct question about hobbies.,What is your hobby?,What is your food?,Where is your house?,Who is your teacher?,What is your hobby?,This question specifically asks about a hobby.
+117,1,5,Free Time,MCQ,Which hobby involves growing plants?,Gardening,Painting,Reading,Singing,Gardening,Gardening involves growing plants.
+118,1,5,Free Time,MCQ,"""On Sundays, I ___ my bicycle.""",ride,rides,riding,rode,ride,'Ride' is used with 'I'.
+119,1,5,Free Time,MCQ,Which hobby involves colouring pictures?,Colouring,Cycling,Swimming,Singing,Colouring,Colouring is a hobby involving colouring pictures.
+120,1,5,Free Time,MCQ,What do we say when we invite a friend to play?,Let's play together,Goodbye,Sorry,Stop,Let's play together,This invites a friend to join in play.
+121,1,6,The Old House,MCQ,Where do we sleep in a house?,Bedroom,Kitchen,Garage,Garden,Bedroom,We sleep in the bedroom.
+122,1,6,The Old House,MCQ,Where do we cook food in a house?,Kitchen,Bedroom,Bathroom,Living room,Kitchen,We cook food in the kitchen.
+123,1,6,The Old House,MCQ,Where do we take a bath?,Bathroom,Kitchen,Bedroom,Garden,Bathroom,We take a bath in the bathroom.
+124,1,6,The Old House,MCQ,Where do we watch TV together?,Living room,Bathroom,Garage,Kitchen,Living room,We usually watch TV in the living room.
+125,1,6,The Old House,Fill in the blank,"""The cat is ___ the table.""",under,eating,jumping,walking,under,'Under' describes the cat's position relative to the table.
+126,1,6,The Old House,MCQ,What do we sleep on?,Bed,Table,Chair,Shelf,Bed,We sleep on a bed.
+127,1,6,The Old House,MCQ,What do we sit on in the living room?,Sofa,Bed,Sink,Oven,Sofa,We sit on a sofa in the living room.
+128,1,6,The Old House,MCQ,"""The ball is ___ the box.""",in,eating,running,jumping,in,'In' describes the ball's position inside the box.
+129,1,6,The Old House,MCQ,Where do we grow plants and flowers at home?,Garden,Kitchen,Bathroom,Bedroom,Garden,We grow plants in the garden.
+130,1,6,The Old House,MCQ,What do we keep our clothes in?,Wardrobe,Oven,Sink,Fridge,Wardrobe,We keep clothes in a wardrobe.
+131,1,6,The Old House,MCQ,Choose the correct sentence.,The book is on the table.,The book is in the table.,The book is under the table now.,The book table is on.,The book is on the table.,'On' correctly shows the book's position on the table.
+132,1,6,The Old House,MCQ,What do we use to cook food in the kitchen?,Stove,Bed,Sofa,Wardrobe,Stove,A stove is used to cook food.
+133,1,6,The Old House,Fill in the blank,"""There is a lamp ___ the table.""",on,eating,jumping,walking,on,'On' describes the lamp's position on the table.
+134,1,6,The Old House,MCQ,Where do we keep cold food and drinks?,Fridge,Wardrobe,Sofa,Bed,Fridge,A fridge keeps food and drinks cold.
+135,1,6,The Old House,MCQ,What do we call the room where the family gathers to eat?,Dining room,Bathroom,Garage,Garden,Dining room,The dining room is where the family gathers to eat.
+136,1,6,The Old House,MCQ,"""How many rooms ___ in your house?""",are there,is there,am there,be there,are there,'Are there' is correct for asking about plural rooms.
+137,1,6,The Old House,MCQ,What do we open and close to enter a house?,Door,Window,Roof,Wall,Door,A door is used to enter a house.
+138,1,6,The Old House,MCQ,What do we look through to see outside?,Window,Door,Wall,Floor,Window,A window lets us see outside.
+139,1,6,The Old House,MCQ,Choose the correct sentence.,The shoes are under the bed.,The shoes is under the bed.,The shoes am under the bed.,The shoes be under the bed.,The shoes are under the bed.,'Are' agrees with the plural subject 'shoes'.
+140,1,6,The Old House,MCQ,What covers the top of a house?,Roof,Floor,Door,Window,Roof,A roof covers the top of a house.
+141,1,7,Get Dressed,MCQ,What do we wear on our feet?,Shoes,Hat,Shirt,Gloves,Shoes,Shoes are worn on our feet.
+142,1,7,Get Dressed,MCQ,What do we wear on our head?,Hat,Shoes,Socks,Belt,Hat,A hat is worn on our head.
+143,1,7,Get Dressed,MCQ,What do we wear on our hands when it is cold?,Gloves,Shoes,Hat,Socks,Gloves,Gloves are worn on our hands.
+144,1,7,Get Dressed,MCQ,"""I am wearing a ___.""",shirt,run,jump,sit,shirt,'Shirt' is an item of clothing that fits the sentence.
+145,1,7,Get Dressed,Fill in the blank,"""She ___ a red dress today.""",wear,wears,wearing,wore,wears,'Wears' agrees with the singular subject 'she'.
+146,1,7,Get Dressed,MCQ,What do we wear under our shoes?,Socks,Gloves,Hat,Belt,Socks,Socks are worn under shoes.
+147,1,7,Get Dressed,MCQ,What do we wear when it is raining?,Raincoat,Swimsuit,Shorts,Sandals,Raincoat,A raincoat is worn in the rain.
+148,1,7,Get Dressed,MCQ,Choose the correct sentence.,He is wearing a blue shirt.,He is wear a blue shirt.,He wearing a blue shirt.,He wears a blue shirt now yesterday.,He is wearing a blue shirt.,'Is wearing' is the correct present continuous form.
+149,1,7,Get Dressed,MCQ,What do we wear around our waist to hold up trousers?,Belt,Hat,Gloves,Scarf,Belt,A belt is worn around the waist.
+150,1,7,Get Dressed,MCQ,What do we wear when it is cold?,Sweater,Swimsuit,Shorts,Sandals,Sweater,A sweater keeps us warm.
+151,1,7,Get Dressed,MCQ,"These are my ___. (footwear, plural)",shoes,shoe,a shoe,the shoe,shoes,"'Shoes' is plural, matching 'these'."
+152,1,7,Get Dressed,MCQ,What do we wear to swim?,Swimsuit,Sweater,Raincoat,Boots,Swimsuit,A swimsuit is worn for swimming.
+153,1,7,Get Dressed,Fill in the blank,"""We ___ our shoes before entering the house.""",take off,takes off,taking off,took off,take off,'Take off' is used with 'we'.
+154,1,7,Get Dressed,MCQ,What colour is a school uniform shirt usually in Malaysia?,White,Purple,Black,Pink,White,School uniform shirts in Malaysia are commonly white.
+155,1,7,Get Dressed,MCQ,What do we wear around our neck when it is cold?,Scarf,Belt,Socks,Gloves,Scarf,A scarf is worn around the neck.
+156,1,7,Get Dressed,MCQ,Choose the correct sentence.,I am putting on my shoes.,I am put on my shoes.,I putting on my shoes.,I puts on my shoes now.,I am putting on my shoes.,'Am putting' is the correct present continuous form.
+157,1,7,Get Dressed,MCQ,What do we wear on a sunny day to protect our eyes?,Sunglasses,Gloves,Socks,Scarf,Sunglasses,Sunglasses protect our eyes from the sun.
+158,1,7,Get Dressed,MCQ,"""This shirt is too ___ for me.""",big,run,jump,eat,big,'Big' describes the size of the shirt.
+159,1,7,Get Dressed,MCQ,What do we wear for sports and exercise?,Sportswear,Pyjamas,Swimsuit,Raincoat,Sportswear,Sportswear is worn during sports and exercise.
+160,1,7,Get Dressed,MCQ,What do we wear to sleep at night?,Pyjamas,Sportswear,Raincoat,Sweater,Pyjamas,Pyjamas are worn to sleep at night.
+161,1,8,The Robot,MCQ,"Which body part does a robot use to see, like our eyes?",Eyes,Wheels,Hands,Feet,Eyes,"Robots can have eyes to see, just like humans."
+162,1,8,The Robot,MCQ,"What do robots use to move around, similar to our legs?",Legs or wheels,Ears,Eyes,Nose,Legs or wheels,Robots move using legs or wheels.
+163,1,8,The Robot,MCQ,"""The robot ___ made of metal.""",is,are,am,be,is,'Is' agrees with the singular subject 'robot'.
+164,1,8,The Robot,MCQ,What do we call something that is not real but built by machine?,Robot,Animal,Plant,Human,Robot,"A robot is a machine, not a living thing."
+165,1,8,The Robot,Fill in the blank,"""The robot ___ and talks.""",walk,walks,walking,walked,walks,'Walks' agrees with the singular subject 'robot'.
+166,1,8,The Robot,MCQ,Which of these is a shape often used to describe a robot's head?,Square,Happy,Blue,Fast,Square,'Square' is a shape word.
+167,1,8,The Robot,MCQ,"What do robots need to work, similar to how we need food?",Batteries or electricity,Water only,Rice,Milk,Batteries or electricity,Robots need power such as batteries or electricity.
+168,1,8,The Robot,MCQ,Choose the correct sentence.,The robot can talk.,The robot can talks.,The robot can talking.,The robot cans talk.,The robot can talk.,'Can' is followed by the base verb 'talk'.
+169,1,8,The Robot,MCQ,What material are many robots made of?,Metal,Paper,Cotton,Wood,Metal,Many robots are made of metal.
+170,1,8,The Robot,MCQ,"""Is the robot big or ___?""",small,run,jump,sit,small,'Small' is the opposite of 'big' in size comparisons.
+171,1,8,The Robot,MCQ,What do we call the buttons used to control a robot?,Buttons,Shoes,Books,Plates,Buttons,Buttons are used to control a robot.
+172,1,8,The Robot,MCQ,Which shape is round like a robot's wheel?,Circle,Square,Triangle,Star,Circle,A circle is a round shape like a wheel.
+173,1,8,The Robot,Fill in the blank,"""This robot ___ very tall.""",is,are,am,be,is,'Is' agrees with the singular subject 'this robot'.
+174,1,8,The Robot,MCQ,Choose the correct sentence about size.,The big robot is strong.,The big robot are strong.,The big robot am strong.,The big robot be strong.,The big robot is strong.,'Is' agrees with the singular subject 'robot'.
+175,1,8,The Robot,MCQ,What colour are many toy robots often painted?,Silver,Green,Pink,Brown,Silver,Toy robots are often painted silver to look metallic.
+176,1,8,The Robot,MCQ,"""How many arms does the robot have?""",Two,One,Six,Zero,Two,Most robots are designed with two arms like humans.
+177,1,8,The Robot,MCQ,What do we call a robot that looks like a person?,Humanoid robot,Animal robot,Plant robot,Car robot,Humanoid robot,A robot that looks like a person is called a humanoid robot.
+178,1,8,The Robot,MCQ,Choose the opposite of 'fast' for a robot's movement.,Slow,Big,Small,Round,Slow,'Slow' is the opposite of 'fast'.
+179,1,8,The Robot,MCQ,"""The robot is standing ___ the door.""",next to,eating,jumping,running,next to,'Next to' shows the robot's position beside the door.
+180,1,8,The Robot,MCQ,What sound might a robot make when it moves?,Beep,Moo,Meow,Woof,Beep,Robots are often described as making a 'beep' sound.
+181,1,9,At the Beach,MCQ,What do we build with sand at the beach?,Sandcastle,Snowman,House,Bridge,Sandcastle,We build sandcastles with sand at the beach.
+182,1,9,At the Beach,MCQ,What do we wear to swim in the sea?,Swimsuit,Sweater,Raincoat,Boots,Swimsuit,A swimsuit is worn for swimming.
+183,1,9,At the Beach,MCQ,"""The sea is ___ blue.""",very,many,much,every,very,'Very blue' correctly describes the colour intensity.
+184,1,9,At the Beach,MCQ,What do we use to dig sand?,Spade,Spoon,Fork,Pencil,Spade,A spade is used to dig sand.
+185,1,9,At the Beach,Fill in the blank,"""We ___ in the sea every holiday.""",swim,swims,swimming,swam,swim,'Swim' is used with 'we'.
+186,1,9,At the Beach,MCQ,What do we wear to protect our eyes from the sun at the beach?,Sunglasses,Gloves,Socks,Scarf,Sunglasses,Sunglasses protect our eyes from the sun.
+187,1,9,At the Beach,MCQ,Which animal do we sometimes see swimming in the sea?,Fish,Cow,Chicken,Goat,Fish,Fish live and swim in the sea.
+188,1,9,At the Beach,MCQ,Choose the correct sentence.,They are swimming in the sea.,They is swimming in the sea.,They am swimming in the sea.,They be swimming in the sea.,They are swimming in the sea.,'Are' agrees with the plural subject 'they'.
+189,1,9,At the Beach,MCQ,What do we use to carry sand and water at the beach?,Bucket,Book,Pencil,Bag,Bucket,A bucket is used to carry sand and water.
+190,1,9,At the Beach,MCQ,What colour is the sand usually?,Yellow,Blue,Black,Purple,Yellow,Sand is usually yellow or light brown in colour.
+191,1,9,At the Beach,MCQ,"""The waves are ___ big.""",very,many,much,every,very,'Very big' correctly describes the size of the waves.
+192,1,9,At the Beach,MCQ,What do we wear on our feet at the beach sometimes?,Sandals,Boots,Gloves,Hat,Sandals,Sandals are commonly worn at the beach.
+193,1,9,At the Beach,Fill in the blank,"""I ___ shells on the beach yesterday.""",collect,collects,collected,collecting,collected,'Collected' is the correct simple past tense.
+194,1,9,At the Beach,MCQ,What do we call a small hard shell we find at the beach?,Seashell,Rock,Leaf,Flower,Seashell,A seashell is found at the beach.
+195,1,9,At the Beach,MCQ,Choose the correct sentence.,We built a sandcastle.,We build a sandcastle yesterday.,We building a sandcastle.,We builds a sandcastle yesterday.,We built a sandcastle.,'Built' is the correct past tense of 'build'.
+196,1,9,At the Beach,MCQ,What do we use to protect our skin from the strong sun?,Sunscreen,Soap,Shampoo,Toothpaste,Sunscreen,Sunscreen protects our skin from the sun.
+197,1,9,At the Beach,MCQ,What is the large body of salty water at the beach called?,Sea,River,Lake,Pond,Sea,The large body of salty water at the beach is the sea.
+198,1,9,At the Beach,MCQ,"""How many buckets ___ there on the sand?""",are,is,am,be,are,'Are' is correct for asking about plural buckets.
+199,1,9,At the Beach,MCQ,What do children like to fly at the beach on a windy day?,Kite,Ball,Doll,Car,Kite,A kite is flown on windy days at the beach.
+200,1,9,At the Beach,MCQ,Choose the correct sentence.,The sun is shining brightly.,The sun are shining brightly.,The sun am shining brightly.,The sun be shining brightly.,The sun is shining brightly.,'Is' agrees with the singular subject 'sun'.
